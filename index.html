@@ -1,0 +1,6413 @@
+<!DOCTYPE html><html><head><title>Deabru arena</title><meta http-equiv="content-type" content="text/html; charset=UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, minimal-ui=1"><meta charset="UTF-8"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="description" content=""><link rel="manifest" href="manifest.json"><link rel="icon" type="image/png" href="icon64.png"><link rel="apple-touch-icon" sizes="180x180" href="icon180.png"><link rel="icon" type="image/png" sizes="32x32" href="icon32.png"><link rel="icon" type="image/png" sizes="16x16" href="icon16.png"><style>html,body {
+  margin: 0;
+  padding: 0;
+  background-color: #000;
+  overflow:hidden;
+  font-family: Verdana;
+}
+.noselect {
+  -webkit-touch-callout: none;
+  -webkit-user-select: none;
+  -khtml-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+  user-select: none;
+}
+#canvaswrapper {
+  text-align: center ;
+}
+</style><style>@font-face { font-family: "BitCell" ; src: url("fonts/BitCell.ttf") format("truetype"); }</style><script>window.fonts = ["BitCell"]</script></head><body class="noselect custom-cursor" oncontextmenu="return false;"><div id="canvaswrapper"></div><script type="text/javascript">var resources = {"images":[{"file":"bestiario0.png","version":1,"size":589,"properties":{}},{"file":"bestiario1.png","version":1,"size":388,"properties":{}},{"file":"bestiario2.png","version":1,"size":650,"properties":{}},{"file":"bicho0.png","version":3,"size":362,"properties":{"frames":1,"fps":5}},{"file":"bicho1.png","version":3,"size":363,"properties":{"frames":1,"fps":5}},{"file":"bomber0.png","version":1,"size":866,"properties":{}},{"file":"bomber1.png","version":1,"size":918,"properties":{}},{"file":"boss0.png","version":1,"size":4331,"properties":{}},{"file":"boss1.png","version":1,"size":4354,"properties":{}},{"file":"boss2.png","version":1,"size":4460,"properties":{}},{"file":"boss3.png","version":1,"size":4666,"properties":{}},{"file":"boss4.png","version":1,"size":4192,"properties":{}},{"file":"boss5.png","version":1,"size":4377,"properties":{}},{"file":"coin0.png","version":1,"size":190,"properties":{}},{"file":"devilbasico0.png","version":1,"size":435,"properties":{}},{"file":"devilbasico1.png","version":1,"size":439,"properties":{}},{"file":"devilbasico2.png","version":1,"size":442,"properties":{}},{"file":"devilnobasico0.png","version":1,"size":466,"properties":{}},{"file":"devilnobasico1.png","version":1,"size":467,"properties":{}},{"file":"devilnobasico2.png","version":3,"size":476,"properties":{"frames":1,"fps":5}},{"file":"dinosaurio0.png","version":1,"size":3454,"properties":{}},{"file":"dinosaurio1.png","version":1,"size":3554,"properties":{}},{"file":"dinosaurio2.png","version":1,"size":3461,"properties":{}},{"file":"dinosaurio3.png","version":1,"size":3510,"properties":{}},{"file":"dinosaurio4.png","version":1,"size":3175,"properties":{}},{"file":"dios0.png","version":7,"size":358,"properties":{"frames":1,"fps":5}},{"file":"dios1.png","version":4,"size":359,"properties":{"frames":1,"fps":5}},{"file":"dios2.png","version":4,"size":389,"properties":{"frames":1,"fps":5}},{"file":"dios3.png","version":5,"size":359,"properties":{"frames":1,"fps":5}},{"file":"hegalari0.png","version":1,"size":2534,"properties":{}},{"file":"hegalari1.png","version":1,"size":2445,"properties":{}},{"file":"hegalari2.png","version":1,"size":2332,"properties":{}},{"file":"hegalari3.png","version":1,"size":2335,"properties":{}},{"file":"icon.png","version":25,"size":388,"properties":{"frames":1,"fps":5}},{"file":"laba0.png","version":1,"size":408,"properties":{}},{"file":"ogro0.png","version":1,"size":1137,"properties":{}},{"file":"ogro1.png","version":1,"size":1187,"properties":{}},{"file":"ogro2.png","version":1,"size":1263,"properties":{}},{"file":"ogro3.png","version":1,"size":1220,"properties":{}},{"file":"ogrotocho0.png","version":1,"size":1212,"properties":{}},{"file":"ogrotocho1.png","version":1,"size":1251,"properties":{}},{"file":"ogrotocho2.png","version":1,"size":1377,"properties":{}},{"file":"ogrotocho3.png","version":1,"size":1338,"properties":{}},{"file":"pared.png","version":13,"size":432,"properties":{"frames":1,"fps":5}},{"file":"pocion0.png","version":1,"size":244,"properties":{}},{"file":"sniper0.png","version":1,"size":924,"properties":{}},{"file":"sniper1.png","version":1,"size":946,"properties":{}},{"file":"sniper2.png","version":1,"size":940,"properties":{}},{"file":"sprite.png","version":18,"size":207,"properties":{"frames":1,"fps":5}},{"file":"sprite_2.png","version":1,"size":400,"properties":{}},{"file":"sprite_3.png","version":1,"size":364,"properties":{}},{"file":"sua0.png","version":1,"size":1247,"properties":{}},{"file":"sua1.png","version":1,"size":1281,"properties":{}},{"file":"sua2.png","version":1,"size":1300,"properties":{}},{"file":"sua3.png","version":1,"size":1306,"properties":{}},{"file":"sua4.png","version":1,"size":1287,"properties":{}},{"file":"suicida0.png","version":1,"size":942,"properties":{}},{"file":"suicida1.png","version":1,"size":947,"properties":{}},{"file":"suicida2.png","version":1,"size":952,"properties":{}},{"file":"suicida3.png","version":1,"size":976,"properties":{}},{"file":"suicida4.png","version":1,"size":962,"properties":{}},{"file":"suicida5.png","version":1,"size":973,"properties":{}},{"file":"tirachinas.png","version":1,"size":225,"properties":{}}],"assets":[],"maps":{"map":"{\"width\":24,\"height\":16,\"block_width\":1,\"block_height\":1,\"sprites\":[0,\"sprite:0,0\",\"sprite:1,0\",\"sprite:0,1\"],\"data\":[1,1,1,1,1,1,1,1,1,1,1,1,1,2,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,3,3,3,1,1,1,1,2,1,1,1,1,1,1,2,2,1,1,1,1,2,1,1,3,3,3,3,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,3,1,1,2,2,1,1,1,1,1,1,1,1,1,1,1,1,1,1,2,1,1,1,1,1,1,1,1,1,1,1,1,1,3,3,3,1,1,1,1,3,3,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,3,3,1,1,1,1,3,3,3,1,1,1,1,1,1,1,1,1,1,2,2,1,1,1,1,1,1,1,1,1,1,3,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,3,1,1,1,1,1,1,1,1,1,1,1,1,3,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,2,2,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,3,3,1,1,1,1,1,1,1,1,1,1,1,1,1,3,3,1,1,1,1,1,1,1,3,1,1,1,1,1,1,1,1,1,1,3,1,1,3,3,3,3,1,1,2,1,1,1,1,1,1,1,1,1,1,1,3,3,3,3,1,1,1,3,1,1,1,1,1,1,1,1,1,1,1,2,1,1,1,1,1,1,1,3,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1]}"},"sounds":[],"music":[]};
+var graphics = "M1";
+
+</script><script type="text/javascript">var orientation = 'any' ;
+var aspect = '16x9' ;
+var ms_libs = [] ;
+window.skip_service_worker = true;
+window.exported_project = true;
+window.ms_use_server = false ;
+</script><script src="compiler.js"></script><script src="parser.js"></script><script src="processor.js"></script><script src="program.js"></script><script src="routine.js"></script><script src="runner.js"></script><script src="token.js"></script><script src="tokenizer.js"></script><script src="transpiler.js"></script><script src="microengine.js"></script></body><script type="text/javascript">//
+//
+// The game is started with the code below.
+// Once you have received the "started" signal (see below),
+// you can do the following:
+// 1) Inject functions or objects into the global context of the microStudio engine, example:
+//
+//   window.player.setGlobal("special_callback",function(x) { console.info(x) }) ;
+//   // Your microScript code can now call the "special_callback" function
+//
+// 2) Call microScript global functions from your JavaScript code, example:
+//
+//   window.player.call("call_me_from_javascript",[10,1000]) ;
+//   // arguments to the function call are provided as an array
+//
+// 3) Run a microScript code snippet from your JavaScript code, example:
+//
+//   window.player.exec("player.position_x = 50",function(result) { console.log(result) ; }) ;
+//
+
+window.addEventListener("load",function() {
+  window.player = new Player(function(event) {
+    if (event.name == "started") {
+      // signal that the game is started
+    }
+    else if (event.name == "log") {
+      // console.info(event.data) ;
+    }
+  }) ;
+  document.body.focus() ;
+}) ;
+
+</script><script id="code" type="text/x-microscript">
+
+
+// file: bestiario.ms
+function()
+iniciar_bestiario = function()
+  en_bestiario = false
+  bestiario_idx = 0
+  bestiario_anim_estado = "cerrado"
+  bestiario_anim_timer = 0
+  
+  lista_fichas_bestiario = [
+    object
+      clave = "bicho"
+      sprite = "bicho0"
+      tam = 30
+      vida = "100"
+      dano = "1+"
+      nombre_eu = "BICHO (PROTAGONISTA)"
+      nombre_es = "BICHO (PROTAGONISTA)"
+      nombre_en = "BICHO (HERO)"
+      desc_eu = "Arenako borrokalaria. Ukabilkadak eta tirachinasa erabiltzen ditu."
+      desc_es = "El luchador de la arena. Usa sus punos y tirachinas."
+      desc_en = "The arena fighter. Uses his fists and slingshot."
+    end,
+    object
+      clave = "bicho_dios"
+      sprite = "dios0"
+      tam = 32
+      vida = "200"
+      dano = "MAX"
+      nombre_eu = "BICHO MODO DIOS"
+      nombre_es = "BICHO MODO DIOS"
+      nombre_en = "BICHO GOD MODE"
+      desc_eu = "25. mailan esnatzen den forma gorena, indar eta abiadura izugarriarekin."
+      desc_es = "Forma suprema que despierta en el nivel 25 con poder absoluto."
+      desc_en = "Supreme form awakened at level 25 with immense power."
+    end,
+    object
+      clave = "devil"
+      sprite = "devilbasico0"
+      tam = 28
+      vida = "3"
+      dano = "25"
+      nombre_eu = "DEABRU TXIKIA"
+      nombre_es = "DEMONIO BASICO"
+      nombre_en = "BASIC DEVIL"
+      desc_eu = "Azkarra eta taldeka erasotzen du."
+      desc_es = "Rapido y ataca en grupo."
+      desc_en = "Fast and attacks in swarms."
+    end,
+    object
+      clave = "ogro"
+      sprite = "ogro0"
+      tam = 32
+      vida = "8"
+      dano = "35"
+      nombre_eu = "OGROA"
+      nombre_es = "OGRO"
+      nombre_en = "OGRE"
+      desc_eu = "Motela baina makilakada gogorra du."
+      desc_es = "Lento pero con un garrotazo brutal."
+      desc_en = "Slow but packs a heavy club swing."
+    end,
+    object
+      clave = "sniper"
+      sprite = "sniper0"
+      tam = 28
+      vida = "10"
+      dano = "25"
+      nombre_eu = "FRANKOTIRATZAILEA"
+      nombre_es = "FRANCOTIRADOR"
+      nombre_en = "SNIPER"
+      desc_eu = "Harriak botatzen ditu; tirachinasa uzten du."
+      desc_es = "Dispara piedras; suelta su tirachinas."
+      desc_en = "Shoots rocks; drops a slingshot."
+    end,
+    object
+      clave = "hegalaria"
+      sprite = "hegalari2"
+      tam = 28
+      vida = "14"
+      dano = "15"
+      nombre_eu = "DEABRU HEGALARIA"
+      nombre_es = "DEMONIO VOLADOR"
+      nombre_en = "FLYING DEVIL"
+      desc_eu = "Airean ezin da jo; lurreratzean eraso!"
+      desc_es = "Invulnerable en el aire; ataca al aterrizar!"
+      desc_en = "Untouchable mid-air; strike when it lands!"
+    end,
+    object
+      clave = "suicida"
+      sprite = "suicida0"
+      tam = 28
+      vida = "4"
+      dano = "35"
+      nombre_eu = "BONBA-DEABRUA"
+      nombre_es = "DEMONIO SUICIDA"
+      nombre_en = "SUICIDE BOMBER"
+      desc_eu = "Jo ezazu pizteko eta besteetara bultzatzeko!"
+      desc_es = "Golpealo para encenderlo y lanzarlo!"
+      desc_en = "Hit it to ignite and knock into enemies!"
+    end,
+    object
+      clave = "bomber"
+      sprite = "bomber0"
+      tam = 28
+      vida = "14"
+      dano = "30"
+      nombre_eu = "BONBARI HEGALARIA"
+      nombre_es = "BOMBARDERO"
+      nombre_en = "BOMBER"
+      desc_eu = "Bonbak jaurtitzen ditu; jo bonba bueltatzeko!"
+      desc_es = "Lanza bombas; golpea la bomba para devolverla!"
+      desc_en = "Drops bombs; punch bomb to deflect it!"
+    end,
+    object
+      clave = "minidino"
+      sprite = "dinosaurio0"
+      tam = 28
+      vida = "10"
+      dano = "14"
+      nombre_eu = "LURPEKO KUMEA"
+      nombre_es = "CRIA SUBTERRANEA"
+      nombre_en = "BURROWER CUB"
+      desc_eu = "Lur azpitik mugitzen da eta ateratzen da."
+      desc_es = "Se mueve bajo tierra y emerge por sorpresa."
+      desc_en = "Tunnels underground and ambushes."
+    end,
+    object
+      clave = "sua"
+      sprite = "sua0"
+      tam = 28
+      vida = "12"
+      dano = "12"
+      nombre_eu = "SUAREN MAGOA"
+      nombre_es = "MAGO DE FUEGO"
+      nombre_en = "FIRE MAGE"
+      desc_eu = "Pasabideak labaz ixten ditu; pozioa uzten du."
+      desc_es = "Bloquea pasillos con lava; suelta pocion."
+      desc_en = "Seals corridors with lava; drops potion."
+    end,
+    object
+      clave = "devilnobasico"
+      sprite = "devilnobasico0"
+      tam = 30
+      vida = "13"
+      dano = "40"
+      nombre_eu = "DEABRU ELITEA"
+      nombre_es = "DEMONIO ELITE"
+      nombre_en = "ELITE DEVIL"
+      desc_eu = "Deabru arrunta baino askoz gogorragoa."
+      desc_es = "Mucho mas resistente y letal que el normal."
+      desc_en = "Far tougher and deadlier than basic devil."
+    end,
+    object
+      clave = "ogrotocho"
+      sprite = "ogrotocho0"
+      tam = 32
+      vida = "43"
+      dano = "50"
+      nombre_eu = "OGRO ERRALDOIA"
+      nombre_es = "OGRO COLOSAL"
+      nombre_en = "COLOSSAL OGRE"
+      desc_eu = "Bizitza izugarria du eta 50 min egiten du."
+      desc_es = "Vida altisima y su garrote quita 50 de vida."
+      desc_en = "Massive HP and a devastating 50-dmg club."
+    end,
+    object
+      clave = "boss1"
+      sprite = "boss0"
+      tam = 34
+      vida = "80"
+      dano = "Minions"
+      nombre_eu = "BOSS 1: ERREGE OGROA"
+      nombre_es = "BOSS 1: REY OGRO"
+      nombre_en = "BOSS 1: OGRE KING"
+      desc_eu = "5. maila. Hil morroiak ezkutua apurtzeko!"
+      desc_es = "Nivel 5. Mata esbirros para romper escudo!"
+      desc_en = "Level 5. Defeat minions to break shield!"
+    end,
+    object
+      clave = "boss2"
+      sprite = "devilbasico0"
+      tam = 32
+      vida = "130"
+      dano = "25-30"
+      nombre_eu = "BOSS 2: DEABRU ERRALDOIA"
+      nombre_es = "BOSS 2: DEMONIO GIGANTE"
+      nombre_en = "BOSS 2: GIANT DEVIL"
+      desc_eu = "10. maila. Dash bortitzak eta salto lurrikarak."
+      desc_es = "Nivel 10. Embestidas y saltos con onda."
+      desc_en = "Level 10. Fierce dashes and shockwave leaps."
+    end,
+    object
+      clave = "boss3"
+      sprite = "dinosaurio0"
+      tam = 32
+      vida = "200"
+      dano = "20"
+      nombre_eu = "BOSS 3: LURPEKO PIZTIA"
+      nombre_es = "BOSS 3: BESTIA SUBTERRANEA"
+      nombre_en = "BOSS 3: SUBTERRANEAN BEAST"
+      desc_eu = "15. maila. Harrapatzean sakatu A eta D azkar!"
+      desc_es = "Nivel 15. Si te muerde, pulsa A y D rapido!"
+      desc_en = "Level 15. If bitten, mash A and D fast!"
+    end,
+    object
+      clave = "boss4"
+      sprite = "sua0"
+      tam = 32
+      vida = "190"
+      dano = "12"
+      nombre_eu = "BOSS 4: SUAREN JAUNA"
+      nombre_es = "BOSS 4: SENOR DEL FUEGO"
+      nombre_en = "BOSS 4: FIRE LORD"
+      desc_eu = "20. maila. Aliatuak deitu eta sendatzen ditu."
+      desc_es = "Nivel 20. Invoca aliados y los cura."
+      desc_en = "Level 20. Summons allies and heals them."
+    end,
+    object
+      clave = "boss5"
+      sprite = "boss5"
+      tam = 34
+      vida = "240+220"
+      dano = "35-45"
+      nombre_eu = "AZKEN BOSSA: ERREGE OGROA"
+      nombre_es = "BOSS FINAL: REY OGRO"
+      nombre_en = "FINAL BOSS: OGRE KING"
+      desc_eu = "25. maila. 2 fase eta Modo Dios esnatzen du!"
+      desc_es = "Nivel 25. 2 fases y despierta Modo Dios!"
+      desc_en = "Level 25. 2 phases and awakens God Mode!"
+    end
+  ]
+end
+
+abrir_bestiario_animado = function()
+  en_bestiario = true
+  bestiario_anim_estado = "abriendo"
+  bestiario_anim_timer = 0
+  soinua_bestiario_ireki()
+end
+
+cerrar_bestiario_animado = function()
+  bestiario_anim_estado = "cerrando"
+  bestiario_anim_timer = 0
+  soinua_bestiario_ireki()
+end
+
+detectar_bestiario_en_partida = function()
+  desbloquear_bestiario("bicho")
+  if bicho_modo_dios then desbloquear_bestiario("bicho_dios") end
+  if lista_devil.length > 0 then desbloquear_bestiario("devil") end
+  if lista_ogro.length > 0 then desbloquear_bestiario("ogro") end
+  if lista_sniper.length > 0 then desbloquear_bestiario("sniper") end
+  if lista_hegalari.length > 0 then desbloquear_bestiario("hegalaria") end
+  if lista_suicida.length > 0 then desbloquear_bestiario("suicida") end
+  if lista_bomber.length > 0 then desbloquear_bestiario("bomber") end
+  if lista_minidino.length > 0 then desbloquear_bestiario("minidino") end
+  if lista_sua.length > 0 then desbloquear_bestiario("sua") end
+  if lista_devilnobasico.length > 0 then desbloquear_bestiario("devilnobasico") end
+  if lista_ogrotocho.length > 0 then desbloquear_bestiario("ogrotocho") end
+  if boss_aktibo then
+    desbloquear_bestiario("boss" + boss_mota)
+  end
+end
+
+actualizar_bestiario = function()
+  if bestiario_anim_estado == "abriendo" then
+    bestiario_anim_timer += 1
+    if bestiario_anim_timer >= 24 then
+      bestiario_anim_estado = "abierto"
+      bestiario_anim_timer = 0
+    end
+    return
+  elsif bestiario_anim_estado == "cerrando" then
+    bestiario_anim_timer += 1
+    if bestiario_anim_timer >= 20 then
+      bestiario_anim_estado = "cerrado"
+      en_bestiario = false
+    end
+    return
+  end
+
+  if keyboard.press.LEFT or keyboard.press.A then
+    bestiario_idx = (bestiario_idx - 1 + lista_fichas_bestiario.length) % lista_fichas_bestiario.length
+    soinua_bestiario_orria()
+  end
+  if keyboard.press.RIGHT or keyboard.press.D then
+    bestiario_idx = (bestiario_idx + 1) % lista_fichas_bestiario.length
+    soinua_bestiario_orria()
+  end
+  if keyboard.press.ESCAPE then
+    cerrar_bestiario_animado()
+  end
+  
+  if mouse.press then
+    if abs(mouse.x - (-142)) < 18 and abs(mouse.y - 0) < 24 then
+      bestiario_idx = (bestiario_idx - 1 + lista_fichas_bestiario.length) % lista_fichas_bestiario.length
+      soinua_bestiario_orria()
+    end
+    if abs(mouse.x - 142) < 18 and abs(mouse.y - 0) < 24 then
+      bestiario_idx = (bestiario_idx + 1) % lista_fichas_bestiario.length
+      soinua_bestiario_orria()
+    end
+    if abs(mouse.x - 0) < 50 and abs(mouse.y - (-88)) < 11 then
+      cerrar_bestiario_animado()
+    end
+  end
+end
+
+marraztu_bestiario_testua = function(testua, kolorea)
+  local palabras = testua.split(" ")
+  local lerroak = ["", "", "", ""]
+  local idx = 0
+  for p in palabras
+if lerroak[idx] == "" then
+lerroak[idx] = p
+elsif lerroak[idx].length + p.length + 1 <= 20 then
+lerroak[idx] += " " + p
+elsif idx < 3 then
+idx += 1
+lerroak[idx] = p
+end
+end
+screen.drawText(lerroak[0], 56, 2, 5.5, kolorea)
+screen.drawText(lerroak[1], 56, -7, 5.5, kolorea)
+screen.drawText(lerroak[2], 56, -16, 5.5, kolorea)
+screen.drawText(lerroak[3], 56, -25, 5.5, kolorea)
+end
+dibujar_bestiario = function()
+dibujar_mapa()
+screen.fillRect(0, 0, 320, 208, "rgba(8, 10, 16, 0.88)")
+if bestiario_anim_estado == "abriendo" then
+local p = bestiario_anim_timer / 24
+local zoom_tam = 48 + p * 315
+if bestiario_anim_timer < 9 then
+screen.drawSprite("bestiario0", 0, -2, zoom_tam, zoom_tam * 0.72)
+elsif bestiario_anim_timer < 17 then
+screen.drawSprite("bestiario1", 0, -2, zoom_tam, zoom_tam * 0.72)
+else
+screen.drawSprite("bestiario2", 0, -2, zoom_tam, zoom_tam * 0.72)
+end
+return
+elsif bestiario_anim_estado == "cerrando" then
+local p = 1 - (bestiario_anim_timer / 20)
+local zoom_tam = 48 + p * 315
+if bestiario_anim_timer < 7 then
+screen.drawSprite("bestiario2", 0, -2, zoom_tam, zoom_tam * 0.72)
+elsif bestiario_anim_timer < 14 then
+screen.drawSprite("bestiario1", 0, -2, zoom_tam, zoom_tam * 0.72)
+else
+screen.drawSprite("bestiario0", 0, -2, zoom_tam, zoom_tam * 0.72)
+end
+return
+end
+local desc_kop = 0
+for f in lista_fichas_bestiario
+if bestiario_desbloqueado[f.clave] then desc_kop += 1 end
+end
+screen.drawText(txt("bestiario") + " (" + desc_kop + "/" + lista_fichas_bestiario.length + ")", 0, 90, 10, "rgb(255, 225, 80)")
+screen.drawSprite("bestiario2", 0, -2, 360, 255)
+screen.fillRect(-142, 0, 18, 30, "rgb(45, 25, 65)")
+screen.drawRect(-142, 0, 18, 30, "rgb(255, 220, 120)")
+screen.drawText("<", -142, 0, 13, "rgb(255, 255, 255)")
+screen.fillRect(142, 0, 18, 30, "rgb(45, 25, 65)")
+screen.drawRect(142, 0, 18, 30, "rgb(255, 220, 120)")
+screen.drawText(">", 142, 0, 13, "rgb(255, 255, 255)")
+local ficha = lista_fichas_bestiario[bestiario_idx]
+local desbloqueado = bestiario_desbloqueado[ficha.clave]
+screen.drawText((bestiario_idx + 1) + "/" + lista_fichas_bestiario.length, 76, 36, 6, "rgb(85, 65, 30)")
+if desbloqueado then
+screen.drawSprite(ficha.sprite, -56, 14, ficha.tam, ficha.tam)
+screen.drawText(txt("vida") + ": " + ficha.vida, -56, -12, 7, "rgb(140, 25, 25)")
+screen.drawText(txt("dano") + ": " + ficha.dano, -56, -24, 7, "rgb(150, 70, 10)")
+local nom = ficha.nombre_en
+local desc = ficha.desc_en
+if idioma == "eu" then
+nom = ficha.nombre_eu
+desc = ficha.desc_eu
+elsif idioma == "es" then
+nom = ficha.nombre_es
+desc = ficha.desc_es
+end
+screen.drawText(nom, 56, 20, 6, "rgb(55, 20, 75)")
+screen.drawLine(22, 12, 90, 12, "rgba(90, 70, 30, 0.45)")
+marraztu_bestiario_testua(desc, "rgb(45, 35, 20)")
+else
+screen.fillRound(-56, 14, 26, 26, "rgb(40, 34, 28)")
+screen.drawText("?", -56, 14, 15, "rgb(200, 190, 140)")
+screen.drawText(txt("vida") + ": ???", -56, -12, 7, "rgb(90, 75, 50)")
+screen.drawText(txt("dano") + ": ???", -56, -24, 7, "rgb(90, 75, 50)")
+screen.drawText(txt("desconocido"), 56, 20, 9, "rgb(70, 55, 35)")
+screen.drawLine(22, 12, 90, 12, "rgba(90, 70, 30, 0.45)")
+marraztu_bestiario_testua(txt("pista_bloqueado"), "rgb(80, 60, 30)")
+end
+screen.fillRect(0, -88, 95, 18, "rgb(150, 40, 40)")
+screen.drawRect(0, -88, 95, 18, "rgb(255, 255, 255)")
+screen.drawText(txt("volver"), 0, -88, 8, "rgb(255, 255, 255)")
+end
+end()
+
+
+
+// file: bomber.ms
+function()
+iniciar_bomber = function()
+  lista_bomber = []
+  lista_bonbak = []
+end
+
+gehitu_bomber = function(px, py)
+  local b = object
+    x = px
+    y = py
+    altuera = 28
+    vida = 14
+    dir = 1
+    frame = 0
+    anim_timer = 0
+    bonba_timer = 90
+    golpeado = 0
+  end
+  lista_bomber.push(b)
+end
+
+sortu_leherketa_bonba = function(lx, ly)
+  local l = object
+    x = lx
+    y = ly
+    timer = 18
+  end
+  lista_leherketak.push(l)
+  
+  // Bakarrik Bicho-ri min egin (beste etsaiei EZ!)
+  if sqrt((bicho_x - lx)^2 + (bicho_y - ly)^2) < 42 and bicho_invulnerable == 0 then
+    bicho_vida -= 30
+    bicho_invulnerable = 50
+    local ang = atan2d(bicho_y - ly, bicho_x - lx)
+    bicho_x += cosd(ang) * 28
+    bicho_y += sind(ang) * 28
+    if bicho_vida <= 0 then
+      bicho_vida = 0
+      juego_terminado = true
+    end
+  end
+end
+
+actualizar_bomber = function()
+  for i = lista_bomber.length - 1 to 0 by -1
+    local b = lista_bomber[i]
+    local dx = bicho_x - b.x
+    local dy = bicho_y - b.y
+    local distancia = sqrt(dx * dx + dy * dy)
+    local angulo = atan2d(dy, dx)
+    
+    if dx < 0 then b.dir = -1 else b.dir = 1 end
+    
+    b.anim_timer += 1
+    if b.anim_timer >= 10 then
+      b.frame = (b.frame + 1) % 2
+      b.anim_timer = 0
+    end
+    
+    if distancia > 16 then
+      b.x += cosd(angulo) * 0.95
+      b.y += sind(angulo) * 0.95
+    end
+    
+    if b.x < -135 then b.x = -135 end
+    if b.x > 135 then b.x = 135 end
+    if b.y < -78 then b.y = -78 end
+    if b.y > 78 then b.y = 78 end
+    
+    b.bonba_timer -= 1
+    if b.bonba_timer <= 0 then
+      b.bonba_timer = 155
+      local bo = object
+        x = b.x
+        y = b.y
+        altuera = b.altuera
+        timer = 110
+        itzulita = false
+        helburua_x = b.x
+        helburua_y = b.y
+      end
+      lista_bonbak.push(bo)
+    end
+    
+    if b.golpeado > 0 then
+      b.golpeado -= 1
+    end
+    
+    if b.vida <= 0 then
+      soltar_botin(b.x, b.y)
+      soltar_botin(b.x + 8, b.y)
+      lista_bomber.removeAt(i)
+    end
+  end
+  
+  for i = lista_bonbak.length - 1 to 0 by -1
+    local bo = lista_bonbak[i]
+    
+    if not bo.itzulita then
+      if bo.altuera > 0 then
+        bo.altuera -= 2.2
+        if bo.altuera < 0 then bo.altuera = 0 end
+      else
+        bo.timer -= 1
+        
+        if atacando and temporizador_ataque >= 8 then
+          if sqrt((bicho_x - bo.x)^2 + (bicho_y - bo.y)^2) < 28 then
+            bo.itzulita = true
+            if lista_bomber.length > 0 then
+              local helmuga = lista_bomber
+              local min_d = 9999
+              for b in lista_bomber
+                local d = sqrt((b.x - bo.x)^2 + (b.y - bo.y)^2)
+                if d < min_d then
+                  min_d = d
+                  helmuga = b
+                end
+              end
+              bo.helburua_x = helmuga.x
+              bo.helburua_y = helmuga.y
+            else
+              bo.helburua_x = bo.x
+              bo.helburua_y = bo.y + 40
+            end
+          end
+        end
+        
+        if bo.timer <= 0 then
+          sortu_leherketa_bonba(bo.x, bo.y)
+          lista_bonbak.removeAt(i)
+        end
+      end
+    else
+      local dx_h = bo.helburua_x - bo.x
+      local dy_h = bo.helburua_y - bo.y
+      local dist_h = sqrt(dx_h * dx_h + dy_h * dy_h)
+      
+      if dist_h > 4 then
+        local ang_h = atan2d(dy_h, dx_h)
+        bo.x += cosd(ang_h) * 4.5
+        bo.y += sind(ang_h) * 4.5
+      end
+      bo.altuera += 1.8
+      
+      if bo.altuera >= 28 then
+        local l = object x = bo.x y = bo.y + bo.altuera timer = 18 end
+        lista_leherketak.push(l)
+        
+        for j = lista_bomber.length - 1 to 0 by -1
+          local b = lista_bomber[j]
+          if sqrt((b.x - bo.x)^2 + (b.y - bo.y)^2) < 42 then
+            b.vida -= 7
+            b.golpeado = 14
+            if b.vida <= 0 then
+              soltar_botin(b.x, b.y)
+              soltar_botin(b.x + 8, b.y)
+              lista_bomber.removeAt(j)
+            end
+          end
+        end
+        lista_bonbak.removeAt(i)
+      end
+    end
+  end
+end
+
+dibujar_bomber = function()
+  for bo in lista_bonbak
+    if not bo.itzulita then
+      local erradioa = 38
+      local alfa = 0.15
+      if bo.timer < 40 and (bo.timer % 8 < 4) then
+        alfa = 0.35
+      end
+      screen.fillRound(bo.x, bo.y, erradioa * 2, erradioa * 1.4, "rgba(255, 40, 40, " + alfa + ")")
+      screen.drawRound(bo.x, bo.y, erradioa * 2, erradioa * 1.4, "rgba(255, 90, 90, 0.5)")
+    end
+    
+    // Bonba KARRATUA marraztu!
+    local bonba_y = bo.y + bo.altuera
+    local kolorea = "rgb(25, 25, 30)"
+    if bo.timer < 40 and (bo.timer % 8 < 4) then
+      kolorea = "rgb(230, 40, 40)"
+    end
+    screen.fillRect(bo.x, bonba_y, 12, 12, kolorea)
+    screen.drawRect(bo.x, bonba_y, 12, 12, "rgb(255, 255, 255)")
+    
+    // Metxa eta txinparta goian
+    screen.drawLine(bo.x, bonba_y + 6, bo.x + 3, bonba_y + 10, "rgb(220, 200, 160)")
+    if (bo.timer % 6) < 3 then
+      screen.fillRect(bo.x + 3, bonba_y + 11, 3, 3, "rgb(255, 230, 60)")
+    else
+      screen.fillRect(bo.x + 3, bonba_y + 11, 3, 3, "rgb(255, 100, 30)")
+    end
+  end
+  
+  for b in lista_bomber
+    screen.fillRound(b.x, b.y - 6, 22, 10, "rgba(0, 0, 0, 0.35)")
+    
+    if b.golpeado == 0 or (b.golpeado % 4 < 2) then
+      screen.setDrawScale(b.dir, 1)
+      screen.drawSprite("bomber" + b.frame, b.x, b.y + b.altuera, 36, 36)
+      screen.setDrawScale(1, 1)
+    end
+  end
+end
+
+end()
+
+
+
+// file: boss.ms
+function()
+iniciar_boss = function()
+  boss_aktibo = false
+  boss_mota = 1
+  boss_x = 0
+  boss_y = 60
+  boss_vida_max = 80
+  boss_vida = 80
+  boss_angulo = 0
+  boss_frame = 0
+  boss_indice = 0
+  boss_timer = 0
+  boss_golpeado = 0
+  boss_deia_eginda = false
+  boss_ezkutua = true
+  boss_ezkutu_timer = 0
+  boss_inbokatu_behar = true
+  boss_egoera = "jarraitu"
+  boss_egoera_timer = 0
+  boss_ataque_cooldown = 0
+  boss_azken_erasoa = ""
+  boss_dash_vx = 0
+  boss_dash_vy = 0
+  boss_altuera = 0
+  
+  boss_lurpe_modua = false
+  boss_mordisco_timer = 0
+  boss_askatu_puntuak = 0
+  boss_azken_tekla = ""
+  boss_tekla_anim = 0
+  boss_saihesbide_x = 1
+  boss_saihesbide_y = 1
+  bicho_harrapatuta = false
+  lista_lur_partikulak = []
+  lista_lur_arrastoa = []
+  
+  boss_inbokatu_cooldown = 0
+  boss_sendatu_cooldown = 0
+  boss_tp_cooldown = 0
+  boss_helburu_x = 0
+  boss_helburu_y = 60
+  boss_sendatu_x = 0
+  boss_sendatu_y = 0
+  boss_sendatu_aktibo = false
+  lista_su_txinpartak = []
+  
+  boss_fasea = 1
+  boss_salto_kop = 0
+  boss_salto_x = 0
+  boss_salto_y = 0
+  boss_habilitate_timer = 0
+  boss_dash_ang = 0
+  boss_sendatu_eginda = false
+  boss_uhin_erradioa = 0
+  boss_uhin_x = 0
+  boss_uhin_y = 0
+  boss_dardara = 0
+  boss_inbokatu2_timer = 0
+  boss_aurreko_devil_kop = 0
+  jokoa_irabazita = false
+end
+
+sortu_boss = function()
+  boss_aktibo = true
+  boss_x = 0
+  boss_y = 65
+  boss_golpeado = 0
+  boss_deia_eginda = false
+  boss_altuera = 0
+  boss_ataque_cooldown = 0
+  boss_azken_erasoa = ""
+  boss_saihesbide_x = 1
+  boss_saihesbide_y = 1
+  bicho_harrapatuta = false
+  lista_lur_partikulak = []
+  lista_lur_arrastoa = []
+  lista_su_txinpartak = []
+  boss_sendatu_aktibo = false
+  boss_fasea = 1
+  boss_salto_kop = 0
+  boss_habilitate_timer = 150
+  boss_sendatu_eginda = false
+  boss_uhin_erradioa = 0
+  boss_dardara = 0
+  boss_inbokatu2_timer = 240
+  boss_aurreko_devil_kop = 0
+  
+  if maila_aktuala == 5 then
+    boss_mota = 1
+    boss_vida_max = 80
+    boss_vida = 80
+    boss_frame = 0
+    boss_ezkutua = true
+    boss_ezkutu_timer = 0
+    boss_inbokatu_behar = true
+  elsif maila_aktuala == 10 then
+    boss_mota = 2
+    boss_vida_max = 130
+    boss_vida = 130
+    boss_egoera = "jarraitu"
+    boss_egoera_timer = 130
+  elsif maila_aktuala == 15 then
+    boss_mota = 3
+    boss_vida_max = 200
+    boss_vida = 200
+    boss_lurpe_modua = false
+    boss_egoera = "jarraitu"
+    boss_egoera_timer = 0
+    boss_frame = 0
+    boss_indice = 0
+    boss_timer = 0
+    boss_mordisco_timer = 0
+    boss_askatu_puntuak = 0
+    boss_azken_tekla = ""
+    boss_tekla_anim = 0
+  elsif maila_aktuala == 20 then
+    boss_mota = 4
+    boss_vida_max = 190
+    boss_vida = 190
+    boss_egoera = "posizionatu"
+    boss_egoera_timer = 40
+    boss_frame = 0
+    boss_timer = 0
+    boss_angulo = -1
+    boss_inbokatu_cooldown = 45
+    boss_sendatu_cooldown = 95
+    boss_tp_cooldown = 90
+    boss_helburu_x = 0
+    boss_helburu_y = 65
+  elsif maila_aktuala >= 25 then
+    boss_mota = 5
+    boss_fasea = 1
+    boss_vida_max = 240
+    boss_vida = 240
+    boss_frame = 0
+    boss_angulo = 1
+    boss_ezkutua = true
+    boss_ezkutu_timer = 0
+    boss_inbokatu_behar = true
+    boss_egoera = "inbokatu"
+  else
+    boss_mota = 2
+    boss_vida_max = 130
+    boss_vida = 130
+    boss_egoera = "jarraitu"
+    boss_egoera_timer = 130
+  end
+end
+
+soltar_botin_boss = function(px, py, txanpon_kop, pozio_kop)
+  for k = 0 to txanpon_kop - 1
+    local ang = k * (360 / txanpon_kop) + (k % 3) * 11
+    local dist = 16 + (k % 5) * 8
+    local tx = px + cosd(ang) * dist
+    local ty = py + sind(ang) * dist
+    if tx < -135 then tx = -135 end
+    if tx > 135 then tx = 135 end
+    if ty < -75 then ty = -75 end
+    if ty > 75 then ty = 75 end
+    local txanpon = object tipo = "moneda" x = tx y = ty end
+    lista_objetos.push(txanpon)
+  end
+  
+  for p = 0 to pozio_kop - 1
+    local ang_p = p * (360 / pozio_kop) + 30
+    local pox = px + cosd(ang_p) * 22
+    local poy = py + sind(ang_p) * 22
+    if pox < -135 then pox = -135 end
+    if pox > 135 then pox = 135 end
+    if poy < -75 then poy = -75 end
+    if poy > 75 then poy = 75 end
+    local pozioa = object tipo = "pocion" x = pox y = poy end
+    lista_objetos.push(pozioa)
+  end
+end
+
+horma_barrukoa = function(px, py)
+  if boss_aktibo and boss_mota == 5 and boss_fasea == 2 then return false end
+  if abs(px - 60) < 22 and abs(py - 5) < 34 then return true end
+  if abs(px - (-67)) < 22 and abs(py - (-28)) < 34 then return true end
+  return false
+end
+
+hormarekin_talka_boss = function(px, py)
+  if horma_barrukoa(px, py) then return true end
+  if abs(px) > 135 or abs(py) > 78 then return true end
+  return false
+end
+
+bilatu_toki_librea = function(px, py)
+  local rx = px
+  local ry = py
+  if rx < -125 then rx = -125 end
+  if rx > 125 then rx = 125 end
+  if ry < -68 then ry = -68 end
+  if ry > 68 then ry = 68 end
+  
+  if horma_barrukoa(rx, ry) then
+    if rx > 0 then
+      rx = 28
+    else
+      rx = -34
+    end
+  end
+  return object x = rx y = ry end
+end
+
+mugitu_boss_oinez = function(abiadura)
+  local dx = bicho_x - boss_x
+  local dy = bicho_y - boss_y
+  local ang = atan2d(dy, dx)
+  local vx = cosd(ang) * abiadura
+  local vy = sind(ang) * abiadura
+  
+  local bloqueado_x = horma_barrukoa(boss_x + vx, boss_y)
+  local bloqueado_y = horma_barrukoa(boss_x, boss_y + vy)
+  
+  if not bloqueado_x and not bloqueado_y then
+    boss_x += vx
+    boss_y += vy
+    if dy < 0 then boss_saihesbide_y = -1 else boss_saihesbide_y = 1 end
+    if dx < 0 then boss_saihesbide_x = -1 else boss_saihesbide_x = 1 end
+  elsif bloqueado_x then
+    if abs(dy) > 8 then
+      if dy < 0 then boss_saihesbide_y = -1 else boss_saihesbide_y = 1 end
+    end
+    boss_y += boss_saihesbide_y * abiadura
+  elsif bloqueado_y then
+    if abs(dx) > 8 then
+      if dx < 0 then boss_saihesbide_x = -1 else boss_saihesbide_x = 1 end
+    end
+    boss_x += boss_saihesbide_x * abiadura
+  end
+  
+  if boss_x < -135 then boss_x = -135 end
+  if boss_x > 135 then boss_x = 135 end
+  if boss_y < -78 then boss_y = -78 end
+  if boss_y > 78 then boss_y = 78 end
+end
+
+mugitu_boss_puntura = function(tx, ty, abiadura)
+  local dx = tx - boss_x
+  local dy = ty - boss_y
+  local dist = sqrt(dx * dx + dy * dy)
+  if dist > 4 then
+    local ang = atan2d(dy, dx)
+    local vx = cosd(ang) * abiadura
+    local vy = sind(ang) * abiadura
+    if vx < 0 then boss_angulo = -1 else boss_angulo = 1 end
+    
+    local bloq_x = horma_barrukoa(boss_x + vx, boss_y)
+    local bloq_y = horma_barrukoa(boss_x, boss_y + vy)
+    if not bloq_x and not bloq_y then
+      boss_x += vx
+      boss_y += vy
+      if dy < 0 then boss_saihesbide_y = -1 else boss_saihesbide_y = 1 end
+      if dx < 0 then boss_saihesbide_x = -1 else boss_saihesbide_x = 1 end
+    elsif bloq_x then
+      if abs(dy) > 8 then
+        if dy < 0 then boss_saihesbide_y = -1 else boss_saihesbide_y = 1 end
+      end
+      boss_y += boss_saihesbide_y * abiadura
+    elsif bloq_y then
+      if abs(dx) > 8 then
+        if dx < 0 then boss_saihesbide_x = -1 else boss_saihesbide_x = 1 end
+      end
+      boss_x += boss_saihesbide_x * abiadura
+    end
+    
+    if boss_x < -130 then boss_x = -130 end
+    if boss_x > 130 then boss_x = 130 end
+    if boss_y < -72 then boss_y = -72 end
+    if boss_y > 72 then boss_y = 72 end
+  end
+end
+
+actualizar_boss = function()
+  if boss_aktibo then
+    if boss_mota == 1 then
+      actualizar_boss_ogro()
+    elsif boss_mota == 2 then
+      actualizar_boss_devil()
+    elsif boss_mota == 3 then
+      actualizar_boss_dinosaurio()
+    elsif boss_mota == 4 then
+      actualizar_boss_suaren_jauna()
+    elsif boss_mota == 5 then
+      actualizar_boss_final_ogro()
+    end
+  end
+end
+
+actualizar_boss_ogro = function()
+  local dx = bicho_x - boss_x
+  local dy = bicho_y - boss_y
+  local distancia = sqrt(dx * dx + dy * dy)
+  
+  if boss_ezkutua then
+    if boss_inbokatu_behar then
+      boss_inbokatu_behar = false
+      boss_frame = 1
+      boss_timer = 45
+      gehitu_devil(-110, 50)
+      gehitu_devil(110, 50)
+      gehitu_devil(0, -65)
+      gehitu_ogro(-95, -55)
+      gehitu_ogro(95, -55)
+    end
+    
+    if boss_timer > 0 then
+      boss_timer -= 1
+      boss_frame = 1
+    else
+      boss_frame = 0
+    end
+    
+    if lista_devil.length == 0 and lista_ogro.length == 0 then
+      boss_ezkutua = false
+      boss_ezkutu_timer = 600
+      boss_frame = 0
+    end
+  else
+    boss_frame = 0
+    boss_ezkutu_timer -= 1
+    if boss_ezkutu_timer <= 0 then
+      boss_ezkutua = true
+      boss_inbokatu_behar = true
+    end
+  end
+  
+  if boss_golpeado > 0 then
+    boss_golpeado -= 1
+  elsif not boss_ezkutua and atacando and temporizador_ataque >= 8 and distancia < 38 then
+    boss_vida -= bicho_indarra
+    boss_golpeado = 15
+    if boss_vida <= 0 then
+      boss_vida = 0
+      boss_aktibo = false
+      soltar_botin_boss(boss_x, boss_y, 20, 3)
+    end
+  end
+end
+
+actualizar_boss_devil = function()
+  local dx = bicho_x - boss_x
+  local dy = bicho_y - boss_y
+  local distancia = sqrt(dx * dx + dy * dy)
+  
+  if boss_ataque_cooldown > 0 then boss_ataque_cooldown -= 1 end
+  
+  if not boss_deia_eginda and boss_vida <= boss_vida_max / 2 then
+    boss_deia_eginda = true
+    gehitu_devil(-115, 65)
+    gehitu_devil(115, 65)
+  end
+  
+  boss_timer += 1
+  if boss_timer >= 5 then
+    boss_indice = (boss_indice + 1) % 4
+    boss_timer = 0
+  end
+  
+  if boss_egoera == "jarraitu" then
+    boss_angulo = atan2d(dy, dx)
+    mugitu_boss_oinez(1.15)
+    
+    if distancia < 26 and not atacando and bicho_invulnerable == 0 and boss_ataque_cooldown == 0 then
+      bicho_vida -= 25
+      bicho_invulnerable = 45
+      boss_ataque_cooldown = 75
+      bicho_x += cosd(boss_angulo) * 25
+      bicho_y += sind(boss_angulo) * 25
+      if bicho_vida <= 0 then
+        bicho_vida = 0
+        juego_terminado = true
+      end
+    end
+    
+    boss_egoera_timer -= 1
+    if boss_egoera_timer <= 0 then
+      if boss_azken_erasoa != "dash" and random.next() < 0.22 then
+        boss_egoera = "prestatu_dash"
+        boss_egoera_timer = 90
+boss_angulo = atan2d(dy, dx)
+boss_azken_erasoa = "dash"
+else
+boss_egoera = "tiro"
+boss_egoera_timer = 35
+boss_azken_erasoa = "tiro"
+end
+end
+elsif boss_egoera == "prestatu_dash" then
+if boss_egoera_timer > 40 then
+boss_angulo = atan2d(dy, dx)
+end
+boss_egoera_timer -= 1
+if boss_egoera_timer <= 0 then
+boss_egoera = "dash"
+boss_dash_vx = cosd(boss_angulo) * 4.8
+boss_dash_vy = sind(boss_angulo) * 4.8
+end
+elsif boss_egoera == "dash" then
+boss_x += boss_dash_vx
+boss_y += boss_dash_vy
+if distancia < 28 and bicho_invulnerable == 0 and boss_ataque_cooldown == 0 then
+bicho_vida -= 30
+bicho_invulnerable = 50
+boss_ataque_cooldown = 75
+bicho_x += boss_dash_vx * 5
+bicho_y += boss_dash_vy * 5
+if bicho_vida <= 0 then
+bicho_vida = 0
+juego_terminado = true
+end
+end
+if horma_barrukoa(boss_x, boss_y) then
+while horma_barrukoa(boss_x, boss_y)
+boss_x -= boss_dash_vx * 0.5
+boss_y -= boss_dash_vy * 0.5
+end
+boss_egoera = "zorabiatuta"
+boss_egoera_timer = 150
+elsif abs(boss_x) > 185 or abs(boss_y) > 130 then
+boss_egoera = "kanpoan"
+boss_egoera_timer = 60
+end
+elsif boss_egoera == "zorabiatuta" then
+boss_egoera_timer -= 1
+if boss_egoera_timer <= 0 then
+boss_egoera = "jarraitu"
+boss_egoera_timer = 120
+end
+elsif boss_egoera == "kanpoan" then
+boss_egoera_timer -= 1
+if boss_egoera_timer <= 0 then
+boss_x = 0
+boss_y = 0
+boss_altuera = 130
+boss_egoera = "salto"
+end
+elsif boss_egoera == "salto" then
+boss_altuera -= 3.8
+boss_angulo += 18
+if boss_altuera <= 0 then
+boss_altuera = 0
+boss_angulo = 90
+if sqrt(bicho_x * bicho_x + bicho_y * bicho_y) < 42 and bicho_invulnerable == 0 then
+bicho_vida -= 30
+bicho_invulnerable = 50
+boss_ataque_cooldown = 75
+local ang_uhin = atan2d(bicho_y, bicho_x)
+bicho_x += cosd(ang_uhin) * 35
+bicho_y += sind(ang_uhin) * 35
+if bicho_vida <= 0 then
+bicho_vida = 0
+juego_terminado = true
+end
+end
+boss_egoera = "jarraitu"
+boss_egoera_timer = 120
+end
+elsif boss_egoera == "tiro" then
+boss_angulo = atan2d(dy, dx)
+boss_egoera_timer -= 1
+if boss_egoera_timer == 18 then
+for offset in [-22, 0, 22]
+local t_ang = boss_angulo + offset
+local h = object
+x = boss_x
+y = boss_y
+vx = cosd(t_ang) * 2.6
+vy = sind(t_ang) * 2.6
+nirea = false
+end
+lista_harriak.push(h)
+end
+elsif boss_egoera_timer <= 0 then
+boss_egoera = "jarraitu"
+boss_egoera_timer = 115
+end
+end
+if boss_golpeado > 0 then
+boss_golpeado -= 1
+elsif boss_egoera != "kanpoan" and boss_altuera <= 5 and atacando and temporizador_ataque >= 8 and distancia < 42 then
+boss_vida -= bicho_indarra
+boss_golpeado = 15
+if boss_vida <= 0 then
+boss_vida = 0
+boss_aktibo = false
+soltar_botin_boss(boss_x, boss_y, 20, 3)
+end
+end
+end
+actualizar_boss_dinosaurio = function()
+local dx = bicho_x - boss_x
+local dy = bicho_y - boss_y
+local distancia = sqrt(dx * dx + dy * dy)
+if boss_ataque_cooldown > 0 then boss_ataque_cooldown -= 1 end
+for i = lista_lur_arrastoa.length - 1 to 0 by -1
+local a = lista_lur_arrastoa[i]
+a.timer -= 1
+if a.timer <= 0 then
+lista_lur_arrastoa.removeAt(i)
+end
+end
+for i = lista_lur_partikulak.length - 1 to 0 by -1
+local p = lista_lur_partikulak[i]
+p.x += p.vx
+p.y += p.vy
+p.vy -= 0.14
+p.timer -= 1
+if p.timer <= 0 then
+lista_lur_partikulak.removeAt(i)
+end
+end
+if boss_egoera == "jarraitu" then
+if dx < 0 then boss_angulo = 1 else boss_angulo = -1 end
+local berriro_lurpera = false
+if boss_lurpe_modua then
+boss_egoera_timer -= 1
+if boss_egoera_timer <= 0 then
+berriro_lurpera = true
+end
+end
+if berriro_lurpera then
+boss_egoera = "lurperatzen"
+boss_egoera_timer = 60
+boss_frame = 4
+else
+if distancia > 21 then
+mugitu_boss_oinez(1.15)
+boss_timer += 1
+if boss_timer >= 8 then
+boss_indice = (boss_indice + 1) % 4
+if boss_indice == 0 then boss_frame = 0 end
+if boss_indice == 1 then boss_frame = 1 end
+if boss_indice == 2 then boss_frame = 0 end
+if boss_indice == 3 then boss_frame = 2 end
+boss_timer = 0
+end
+else
+if boss_ataque_cooldown == 0 and bicho_invulnerable == 0 then
+if random.next() < 0.35 then
+boss_egoera = "mordisco"
+boss_frame = 3
+bicho_harrapatuta = true
+boss_mordisco_timer = 0
+boss_askatu_puntuak = 0
+boss_azken_tekla = ""
+boss_tekla_anim = 0
+else
+boss_egoera = "eraso_normala"
+boss_egoera_timer = 24
+boss_frame = 3
+boss_ataque_cooldown = 60
+if not atacando then
+bicho_vida -= 20
+bicho_invulnerable = 45
+local ang_b = atan2d(dy, dx)
+local nx = bicho_x + cosd(ang_b) * 28
+local ny = bicho_y + sind(ang_b) * 28
+if abs(nx) < 140 then bicho_x = nx end
+if abs(ny) < 82 then bicho_y = ny end
+if bicho_vida <= 0 then
+bicho_vida = 0
+juego_terminado = true
+end
+end
+end
+else
+boss_frame = 0
+end
+end
+end
+elsif boss_egoera == "eraso_normala" then
+boss_frame = 3
+boss_egoera_timer -= 1
+if boss_egoera_timer <= 0 then
+if boss_lurpe_modua then
+boss_egoera = "lurperatzen"
+boss_egoera_timer = 60
+boss_frame = 4
+else
+boss_egoera = "jarraitu"
+boss_frame = 0
+end
+end
+elsif boss_egoera == "mordisco" then
+boss_tekla_anim += 1
+if boss_tekla_anim % 14 < 7 then
+boss_frame = 3
+else
+boss_frame = 0
+end
+if dx < 0 then boss_angulo = 1 else boss_angulo = -1 end
+bicho_x = boss_x - boss_angulo * 22
+bicho_y = boss_y - 2
+boss_mordisco_timer += 1
+if boss_mordisco_timer >= 25 then
+bicho_vida -= 5
+boss_mordisco_timer = 0
+if bicho_vida <= 0 then
+bicho_vida = 0
+bicho_harrapatuta = false
+juego_terminado = true
+end
+end
+if keyboard.press.A or keyboard.press.LEFT then
+if boss_azken_tekla != "A" then
+boss_askatu_puntuak += 2
+else
+boss_askatu_puntuak += 1
+end
+boss_azken_tekla = "A"
+end
+if keyboard.press.D or keyboard.press.RIGHT then
+if boss_azken_tekla != "D" then
+boss_askatu_puntuak += 2
+else
+boss_askatu_puntuak += 1
+end
+boss_azken_tekla = "D"
+end
+if boss_askatu_puntuak >= 14 then
+bicho_harrapatuta = false
+bicho_invulnerable = 45
+boss_ataque_cooldown = 80
+bicho_x -= boss_angulo * 34
+if bicho_x < -140 then bicho_x = -140 end
+if bicho_x > 140 then bicho_x = 140 end
+if boss_lurpe_modua then
+boss_egoera = "lurperatzen"
+boss_egoera_timer = 60
+boss_frame = 4
+else
+boss_egoera = "jarraitu"
+boss_frame = 0
+end
+end
+elsif boss_egoera == "lurperatzen" then
+boss_frame = 4
+boss_egoera_timer -= 1
+if boss_egoera_timer % 4 == 0 then
+local a = object
+x = boss_x
+y = boss_y - 8
+ox = (random.next() - 0.5) * 4
+oy = (random.next() - 0.5) * 4
+timer = 55
+end
+lista_lur_arrastoa.push(a)
+for k = 0 to 1
+local p = object
+x = boss_x + (random.next() - 0.5) * 20
+y = boss_y - 6
+vx = (random.next() - 0.5) * 2.4
+vy = 1.1 + random.next() * 1.4
+timer = 16
+harria = (random.next() < 0.35)
+end
+lista_lur_partikulak.push(p)
+end
+end
+if boss_egoera_timer <= 0 then
+boss_egoera = "lurpean"
+boss_egoera_timer = 240
+end
+elsif boss_egoera == "lurpean" then
+local ang = atan2d(dy, dx)
+local vx = cosd(ang) * 2.15
+local vy = sind(ang) * 2.15
+local hurrengo_x = boss_x + vx
+local hurrengo_y = boss_y + vy
+local horma_talka = false
+if abs(hurrengo_x - 60) < 18 and abs(hurrengo_y - 5) < 28 then horma_talka = true end
+if abs(hurrengo_x - (-67)) < 18 and abs(hurrengo_y - (-28)) < 28 then horma_talka = true end
+if horma_talka then
+while horma_barrukoa(boss_x, boss_y)
+boss_x -= vx * 0.5
+boss_y -= vy * 0.5
+end
+for k = 0 to 6
+local p = object
+x = boss_x + (random.next() - 0.5) * 20
+y = boss_y - 6
+vx = (random.next() - 0.5) * 2.8
+vy = 1.3 + random.next() * 1.5
+timer = 18
+harria = true
+end
+lista_lur_partikulak.push(p)
+end
+boss_egoera = "zorabiatuta"
+boss_egoera_timer = 140
+boss_frame = 4
+else
+if abs(hurrengo_x) < 135 then boss_x = hurrengo_x end
+if abs(hurrengo_y) < 78 then boss_y = hurrengo_y end
+if boss_egoera_timer % 2 == 0 then
+local a = object
+x = boss_x
+y = boss_y - 8
+ox = (random.next() - 0.5) * 4
+oy = (random.next() - 0.5) * 4
+timer = 55
+end
+lista_lur_arrastoa.push(a)
+end
+if boss_egoera_timer % 4 == 0 then
+for k = 0 to 1
+local p = object
+x = boss_x + (random.next() - 0.5) * 20
+y = boss_y - 6
+vx = (random.next() - 0.5) * 2.4
+vy = 1.1 + random.next() * 1.4
+timer = 16
+harria = (random.next() < 0.35)
+end
+lista_lur_partikulak.push(p)
+end
+end
+boss_egoera_timer -= 1
+if (boss_egoera_timer <= 0 or distancia < 16) and not horma_barrukoa(boss_x, boss_y) then
+boss_egoera = "prestatu_atera"
+boss_egoera_timer = 45
+end
+end
+elsif boss_egoera == "zorabiatuta" then
+boss_frame = 4
+boss_egoera_timer -= 1
+if boss_egoera_timer <= 0 then
+boss_egoera = "jarraitu"
+boss_frame = 0
+boss_egoera_timer = 140
+boss_ataque_cooldown = 15
+end
+elsif boss_egoera == "prestatu_atera" then
+boss_egoera_timer -= 1
+if boss_egoera_timer % 3 == 0 then
+for k = 0 to 1
+local p = object
+x = boss_x + (random.next() - 0.5) * 20
+y = boss_y - 6
+vx = (random.next() - 0.5) * 2.4
+vy = 1.1 + random.next() * 1.4
+timer = 16
+harria = (random.next() < 0.35)
+end
+lista_lur_partikulak.push(p)
+end
+end
+if boss_egoera_timer <= 0 then
+boss_egoera = "ateratzen"
+boss_egoera_timer = 26
+boss_frame = 4
+local a = object
+x = boss_x
+y = boss_y - 8
+ox = 0
+oy = 0
+timer = 55
+end
+lista_lur_arrastoa.push(a)
+for k = 0 to 5
+local p = object
+x = boss_x + (random.next() - 0.5) * 20
+y = boss_y - 6
+vx = (random.next() - 0.5) * 2.4
+vy = 1.1 + random.next() * 1.4
+timer = 16
+harria = (random.next() < 0.35)
+end
+lista_lur_partikulak.push(p)
+end
+if dx < 0 then boss_angulo = 1 else boss_angulo = -1 end
+if distancia < 27 and bicho_invulnerable == 0 then
+bicho_vida -= 20
+bicho_invulnerable = 45
+local ang_b = atan2d(dy, dx)
+local nx = bicho_x + cosd(ang_b) * 32
+local ny = bicho_y + sind(ang_b) * 32
+if abs(nx) < 140 then bicho_x = nx end
+if abs(ny) < 82 then bicho_y = ny end
+if bicho_vida <= 0 then
+bicho_vida = 0
+juego_terminado = true
+end
+end
+end
+elsif boss_egoera == "ateratzen" then
+boss_frame = 4
+boss_egoera_timer -= 1
+if boss_egoera_timer <= 0 then
+boss_egoera = "jarraitu"
+boss_frame = 0
+boss_ataque_cooldown = 15
+boss_egoera_timer = 140
+end
+end
+if boss_golpeado > 0 then
+boss_golpeado -= 1
+elsif (boss_egoera == "jarraitu" or boss_egoera == "eraso_normala" or boss_egoera == "mordisco" or boss_egoera == "ateratzen" or boss_egoera == "zorabiatuta") and atacando and temporizador_ataque >= 8 and distancia < 36 then
+boss_vida -= bicho_indarra
+boss_golpeado = 14
+if boss_vida > 0 and boss_vida <= boss_vida_max / 2 and not boss_lurpe_modua then
+boss_lurpe_modua = true
+bicho_harrapatuta = false
+boss_egoera = "lurperatzen"
+boss_egoera_timer = 60
+boss_frame = 4
+end
+if boss_vida <= 0 then
+boss_vida = 0
+boss_aktibo = false
+bicho_harrapatuta = false
+soltar_botin_boss(boss_x, boss_y, 30, 3)
+end
+end
+end
+aukeratu_posizio_segurua_boss4 = function()
+local puntuak_x = [-115, 115, -115, 115, 0, 0]
+local puntuak_y = [65, 65, -65, -65, 70, -70]
+local onena_puntu = -99999
+local onena_idx = 0
+for idx = 0 to 5
+local px = puntuak_x[idx]
+local py = puntuak_y[idx]
+local p = 0
+local d_bicho = sqrt((bicho_x - px) * (bicho_x - px) + (bicho_y - py) * (bicho_y - py))
+p += d_bicho * 1.5
+local erdi_x = (bicho_x + px) / 2
+local erdi_y = (bicho_y + py) / 2
+if horma_barrukoa(erdi_x, erdi_y) then
+p += 70
+end
+for s in lista_sua
+if sqrt((s.x - px) * (s.x - px) + (s.y - py) * (s.y - py)) < 85 then p += 30 end
+end
+for md in lista_minidino
+if sqrt((md.x - px) * (md.x - px) + (md.y - py) * (md.y - py)) < 85 then p += 30 end
+end
+if p > onena_puntu then
+onena_puntu = p
+onena_idx = idx
+end
+end
+boss_helburu_x = puntuak_x[onena_idx]
+boss_helburu_y = puntuak_y[onena_idx]
+end
+actualizar_boss_suaren_jauna = function()
+local dx = bicho_x - boss_x
+local dy = bicho_y - boss_y
+local distancia = sqrt(dx * dx + dy * dy)
+if boss_inbokatu_cooldown > 0 then boss_inbokatu_cooldown -= 1 end
+if boss_sendatu_cooldown > 0 then boss_sendatu_cooldown -= 1 end
+if boss_tp_cooldown > 0 then boss_tp_cooldown -= 1 end
+if boss_ataque_cooldown > 0 then boss_ataque_cooldown -= 1 end
+for i = lista_su_txinpartak.length - 1 to 0 by -1
+local t = lista_su_txinpartak[i]
+t.x += t.vx
+t.y += t.vy
+t.timer -= 1
+if t.timer <= 0 then
+lista_su_txinpartak.removeAt(i)
+end
+end
+local aliatu_kop = lista_sua.length + lista_minidino.length
+if boss_egoera == "posizionatu" then
+boss_sendatu_aktibo = false
+if distancia < 34 and boss_tp_cooldown == 0 then
+boss_egoera = "teletransportatu"
+boss_egoera_timer = 22
+boss_frame = 4
+sortu_laba_putzua(boss_x, boss_y, 998)
+for k = 0 to 12
+local ang_t = k * 30
+local txp = object
+x = boss_x
+y = boss_y
+vx = cosd(ang_t) * 2.2
+vy = sind(ang_t) * 2.2
+timer = 22
+end
+lista_su_txinpartak.push(txp)
+end
+elsif boss_inbokatu_cooldown == 0 and aliatu_kop < 2 then
+boss_egoera = "inbokatu"
+boss_egoera_timer = 55
+boss_frame = 4
+elsif boss_sendatu_cooldown == 0 and (aliatu_kop > 0 or boss_vida < 90) then
+local zauriturik = false
+for s in lista_sua
+if s.vida < 12 then zauriturik = true end
+end
+for md in lista_minidino
+if md.vida < 10 then zauriturik = true end
+end
+if zauriturik or (boss_vida < 90 and aliatu_kop > 0) then
+boss_egoera = "sendatu"
+boss_egoera_timer = 50
+boss_frame = 4
+else
+boss_sendatu_cooldown = 95
+end
+else
+boss_egoera_timer -= 1
+if boss_egoera_timer <= 0 then
+aukeratu_posizio_segurua_boss4()
+boss_egoera_timer = 65
+end
+if boss_ataque_cooldown == 0 then
+sortu_laba_putzua(boss_x, boss_y, 998)
+boss_ataque_cooldown = 135
+end
+local d_helburu = sqrt((boss_helburu_x - boss_x) * (boss_helburu_x - boss_x) + (boss_helburu_y - boss_y) * (boss_helburu_y - boss_y))
+if d_helburu > 8 then
+mugitu_boss_puntura(boss_helburu_x, boss_helburu_y, 1.0)
+boss_timer += 1
+if boss_timer >= 8 then
+if boss_frame == 2 then boss_frame = 3 else boss_frame = 2 end
+boss_timer = 0
+end
+else
+if dx < 0 then boss_angulo = -1 else boss_angulo = 1 end
+boss_timer += 1
+if boss_timer >= 14 then
+if boss_frame == 0 then boss_frame = 1 else boss_frame = 0 end
+boss_timer = 0
+end
+end
+end
+elsif boss_egoera == "inbokatu" then
+boss_frame = 4
+boss_egoera_timer -= 1
+if boss_egoera_timer == 25 then
+local p1 = bilatu_toki_librea(-bicho_x * 0.65 + 40, -bicho_y * 0.65 + 25)
+local p2 = bilatu_toki_librea(-bicho_x * 0.65 - 40, -bicho_y * 0.65 - 25)
+gehitu_sua(p1.x, p1.y)
+gehitu_minidino(p2.x, p2.y)
+for k = 0 to 10
+local txp = object
+x = boss_x + (random.next() - 0.5) * 30
+y = boss_y + (random.next() - 0.5) * 30
+vx = (random.next() - 0.5) * 2
+vy = 1.2 + random.next() * 1.5
+timer = 22
+end
+lista_su_txinpartak.push(txp)
+end
+elsif boss_egoera_timer <= 0 then
+boss_egoera = "posizionatu"
+boss_inbokatu_cooldown = 660
+boss_frame = 0
+end
+elsif boss_egoera == "sendatu" then
+boss_frame = 4
+boss_egoera_timer -= 1
+local min_vida = 999
+local aliatu_aurkitua = false
+for s in lista_sua
+if s.vida < min_vida then
+min_vida = s.vida
+boss_sendatu_x = s.x
+boss_sendatu_y = s.y
+aliatu_aurkitua = true
+end
+end
+for md in lista_minidino
+if md.vida < min_vida then
+min_vida = md.vida
+boss_sendatu_x = md.x
+boss_sendatu_y = md.y
+aliatu_aurkitua = true
+end
+end
+boss_sendatu_aktibo = aliatu_aurkitua
+if boss_egoera_timer == 20 then
+for s in lista_sua
+if s.vida < 12 then
+s.vida += 5
+if s.vida > 12 then s.vida = 12 end
+end
+end
+for md in lista_minidino
+if md.vida < 10 then
+md.vida += 5
+if md.vida > 10 then md.vida = 10 end
+end
+end
+if boss_vida < 90 and aliatu_kop > 0 then
+boss_vida += 12
+if boss_vida > boss_vida_max then boss_vida = boss_vida_max end
+end
+elsif boss_egoera_timer <= 0 then
+boss_sendatu_aktibo = false
+boss_egoera = "posizionatu"
+boss_sendatu_cooldown = 300
+boss_frame = 0
+end
+elsif boss_egoera == "teletransportatu" then
+boss_egoera_timer -= 1
+if boss_egoera_timer <= 0 then
+aukeratu_posizio_segurua_boss4()
+boss_x = boss_helburu_x
+boss_y = boss_helburu_y
+for k = 0 to 12
+local ang_t = k * 30
+local txp = object
+x = boss_x
+y = boss_y
+vx = cosd(ang_t) * 2.2
+vy = sind(ang_t) * 2.2
+timer = 22
+end
+lista_su_txinpartak.push(txp)
+end
+boss_egoera = "posizionatu"
+boss_tp_cooldown = 480
+boss_frame = 0
+end
+end
+if boss_golpeado > 0 then
+boss_golpeado -= 1
+elsif boss_egoera != "teletransportatu" and atacando and temporizador_ataque >= 8 and distancia < 38 then
+boss_vida -= bicho_indarra
+boss_golpeado = 14
+if boss_vida <= 0 then
+boss_vida = 0
+boss_aktibo = false
+soltar_botin_boss(boss_x, boss_y, 50, 4)
+end
+end
+end
+// --- BOSS 5: ERREGE OGROA (25. MAILA - 1. FASEA + BELAUNIKO + MODO DIOS + 2. FASEA HORMARIK GABE) ---
+actualizar_boss_final_ogro = function()
+local dx = bicho_x - boss_x
+local dy = bicho_y - boss_y
+local distancia = sqrt(dx * dx + dy * dy)
+if boss_ataque_cooldown > 0 then boss_ataque_cooldown -= 1 end
+if boss_dardara > 0 then boss_dardara -= 1 end
+if boss_uhin_erradioa > 0 then
+boss_uhin_erradioa += 4.5
+if boss_uhin_erradioa > 75 then
+boss_uhin_erradioa = 0
+end
+end
+for i = lista_su_txinpartak.length - 1 to 0 by -1
+local t = lista_su_txinpartak[i]
+t.x += t.vx
+t.y += t.vy
+t.timer -= 1
+if t.timer <= 0 then
+lista_su_txinpartak.removeAt(i)
+end
+end
+// ==================== 1. FASEA: 5. MAILEKO KODE BERBERA (EZKUTUA + GELDIRIK) ====================
+if boss_fasea == 1 then
+if boss_egoera == "belauniko_prestatu" then
+boss_frame = 5
+boss_dardara = 3
+boss_egoera_timer -= 1
+if boss_egoera_timer % 5 == 0 then
+local txp = object
+x = boss_x + (random.next() - 0.5) * 34
+y = boss_y + (random.next() - 0.5) * 34
+vx = (random.next() - 0.5) * 2.2
+vy = 1.0 + random.next() * 1.4
+timer = 20
+end
+lista_su_txinpartak.push(txp)
+end
+if boss_egoera_timer <= 0 then
+boss_fasea = 2
+boss_vida_max = 220
+boss_vida = 220
+boss_egoera = "salto_kanpora"
+boss_egoera_timer = 45
+boss_frame = 3
+boss_altuera = 0
+boss_salto_kop = 1
+boss_habilitate_timer = 150
+boss_sendatu_eginda = false
+boss_inbokatu2_timer = 240
+boss_aurreko_devil_kop = 0
+limites_paredes = []
+ireki_modo_dios_denda()
+end
+return
+end
+if boss_ezkutua then
+if boss_inbokatu_behar then
+boss_inbokatu_behar = false
+boss_frame = 1
+boss_timer = 45
+local p1 = bilatu_toki_librea(-105, 55)
+local p2 = bilatu_toki_librea(105, 55)
+local p3 = bilatu_toki_librea(-105, -55)
+local p4 = bilatu_toki_librea(105, -55)
+local p5 = bilatu_toki_librea(0, -68)
+local p6 = bilatu_toki_librea(-45, 65)
+local p7 = bilatu_toki_librea(45, 65)
+gehitu_devil(p1.x, p1.y)
+gehitu_ogro(p2.x, p2.y)
+gehitu_hegalari(p3.x, p3.y)
+gehitu_minidino(p4.x, p4.y)
+gehitu_sua(p5.x, p5.y)
+gehitu_devilnobasico(p6.x, p6.y)
+gehitu_ogrotocho(p7.x, p7.y)
+end
+if boss_timer > 0 then
+boss_timer -= 1
+boss_frame = 1
+else
+boss_frame = 0
+end
+if lista_devil.length == 0 and lista_ogro.length == 0 and lista_hegalari.length == 0 and lista_minidino.length == 0 and lista_sua.length == 0 and lista_devilnobasico.length == 0 and lista_ogrotocho.length == 0 then
+boss_ezkutua = false
+boss_ezkutu_timer = 600
+boss_frame = 0
+end
+else
+boss_frame = 0
+boss_ezkutu_timer -= 1
+if boss_ezkutu_timer <= 0 then
+boss_ezkutua = true
+boss_inbokatu_behar = true
+end
+end
+if boss_golpeado > 0 then
+boss_golpeado -= 1
+elsif not boss_ezkutua and atacando and temporizador_ataque >= 8 and distancia < 38 then
+boss_vida -= bicho_indarra
+boss_golpeado = 10
+if boss_vida <= 0 then
+boss_vida = 0
+boss_egoera = "belauniko_prestatu"
+boss_egoera_timer = 90
+boss_frame = 5
+end
+end
+// ==================== 2. FASEA: HORMARIK GABE + DEVILBASICO (%100 POZIMA) ====================
+elsif boss_fasea == 2 then
+// Horma ikusezinen talka-koordenatuak ere ezabatu (jokalariak zeharkatu ditzan!)
+if limites_paredes.length > 0 then
+limites_paredes = []
+end
+if not atacando and not bicho_harrapatuta then
+if keyboard.LEFT or keyboard.A then
+if bicho_x > -140 then bicho_x -= velocidad * 0.65 end
+end
+if keyboard.RIGHT or keyboard.D then
+if bicho_x < 140 then bicho_x += velocidad * 0.65 end
+end
+if keyboard.UP or keyboard.W then
+if bicho_y < 82 then bicho_y += velocidad * 0.65 end
+end
+if keyboard.DOWN or keyboard.S then
+if bicho_y > -82 then bicho_y -= velocidad * 0.65 end
+end
+end
+// devilbasico bat hiltzen bada, %100 pozima bat sortu!
+if lista_devil.length < boss_aurreko_devil_kop then
+local hil_kop = boss_aurreko_devil_kop - lista_devil.length
+for h = 0 to hil_kop - 1
+local px = (random.next() - 0.5) * 210
+local py = (random.next() - 0.5) * 120
+local pozioa = object tipo = "pocion" x = px y = py end
+lista_objetos.push(pozioa)
+end
+end
+boss_aurreko_devil_kop = lista_devil.length
+// Noizean behin devilbasico normal bat agertu (gehienez 2 aldi berean)
+if boss_egoera != "hiltzen" then
+boss_inbokatu2_timer -= 1
+if boss_inbokatu2_timer <= 0 then
+if lista_devil.length < 2 then
+local sx = -120
+local sy = 62
+if random.next() < 0.5 then sx = 120 end
+if random.next() < 0.5 then sy = -62 end
+gehitu_devil(sx, sy)
+boss_aurreko_devil_kop = lista_devil.length
+for k = 0 to 8
+local txp = object
+x = sx + (random.next() - 0.5) * 20
+y = sy + (random.next() - 0.5) * 20
+vx = (random.next() - 0.5) * 1.5
+vy = 1.0 + random.next() * 1.2
+timer = 18
+end
+lista_su_txinpartak.push(txp)
+end
+end
+boss_inbokatu2_timer = 550
+end
+end
+// Su-txinpartak bere oinetatik igotzen
+if boss_egoera != "zeruan" and (boss_egoera_timer % 3 == 0) then
+local txp = object
+x = boss_x + (random.next() - 0.5) * 40
+y = boss_y + boss_altuera - 24
+vx = (random.next() - 0.5) * 0.7
+vy = 1.0 + random.next() * 1.1
+timer = 18
+end
+lista_su_txinpartak.push(txp)
+end
+if boss_egoera == "salto_kanpora" then
+boss_altuera += 4.5
+boss_frame = 3
+boss_egoera_timer -= 1
+if boss_egoera_timer <= 0 then
+boss_egoera = "zeruan"
+boss_egoera_timer = 45
+boss_salto_x = bicho_x
+boss_salto_y = bicho_y
+if boss_salto_x < -120 then boss_salto_x = -120 end
+if boss_salto_x > 120 then boss_salto_x = 120 end
+if boss_salto_y < -65 then boss_salto_y = -65 end
+if boss_salto_y > 65 then boss_salto_y = 65 end
+end
+elsif boss_egoera == "zeruan" then
+boss_salto_x += (bicho_x - boss_salto_x) * 0.08
+boss_salto_y += (bicho_y - boss_salto_y) * 0.08
+boss_egoera_timer -= 1
+if boss_egoera_timer <= 0 then
+boss_x = boss_salto_x
+boss_y = boss_salto_y
+boss_altuera = 140
+boss_egoera = "erortzen"
+boss_frame = 4
+end
+elsif boss_egoera == "erortzen" then
+boss_altuera -= 5.2
+boss_frame = 4
+if boss_altuera <= 0 then
+boss_altuera = 0
+boss_dardara = 22
+boss_uhin_x = boss_x
+boss_uhin_y = boss_y - 18
+boss_uhin_erradioa = 12
+sortu_laba_putzua(boss_x - 16, boss_y - 10, 997)
+sortu_laba_putzua(boss_x + 16, boss_y - 10, 997)
+for k = 0 to 16
+local ang_t = k * (360 / 16)
+local txp = object
+x = boss_x
+y = boss_y - 14
+vx = cosd(ang_t) * 2.8
+vy = sind(ang_t) * 2.8
+timer = 22
+end
+lista_su_txinpartak.push(txp)
+end
+local d_talka = sqrt((bicho_x - boss_x)^2 + (bicho_y - boss_y)^2)
+if d_talka < 48 and bicho_invulnerable == 0 then
+bicho_vida -= 40
+bicho_invulnerable = 45
+boss_vida += 12
+if boss_vida > boss_vida_max then boss_vida = boss_vida_max end
+local ang_u = atan2d(bicho_y - boss_y, bicho_x - boss_x)
+local nx = bicho_x + cosd(ang_u) * 36
+local ny = bicho_y + sind(ang_u) * 36
+if abs(nx) < 138 and abs(ny) < 80 then
+bicho_x = nx
+bicho_y = ny
+end
+if bicho_vida <= 0 then
+bicho_vida = 0
+juego_terminado = true
+end
+end
+boss_salto_kop -= 1
+if boss_salto_kop > 0 then
+boss_egoera = "salto_kanpora"
+boss_egoera_timer = 28
+else
+boss_egoera = "jarraitu"
+boss_egoera_timer = 750
+boss_habilitate_timer = 140
+boss_frame = 0
+end
+end
+elsif boss_egoera == "jarraitu" then
+if dx < 0 then boss_angulo = -1 else boss_angulo = 1 end
+boss_egoera_timer -= 1
+boss_habilitate_timer -= 1
+if not boss_sendatu_eginda and boss_vida <= 110 then
+boss_sendatu_eginda = true
+boss_egoera = "sendatu_magma"
+boss_egoera_timer = 45
+boss_frame = 1
+elsif boss_egoera_timer <= 0 then
+boss_egoera = "salto_kanpora"
+boss_egoera_timer = 35
+boss_salto_kop = 1
+elsif boss_habilitate_timer <= 0 then
+local r = random.next()
+if r < 0.36 then
+boss_egoera = "prestatu_dash"
+boss_egoera_timer = 65
+boss_dash_ang = atan2d(dy, dx)
+boss_frame = 0
+elsif r < 0.72 then
+boss_egoera = "tiro_harriak"
+boss_egoera_timer = 32
+boss_dash_ang = atan2d(dy, dx)
+boss_frame = 1
+else
+sortu_laba_putzua(bicho_x + 22, bicho_y, 997)
+sortu_laba_putzua(bicho_x - 22, bicho_y, 997)
+sortu_laba_putzua(bicho_x, bicho_y + 22, 997)
+boss_habilitate_timer = 155
+end
+elsif distancia > 34 then
+mugitu_boss_oinez(0.78)
+boss_timer += 1
+if boss_timer >= 10 then
+if boss_frame == 2 then boss_frame = 3 else boss_frame = 2 end
+boss_timer = 0
+end
+else
+if boss_ataque_cooldown == 0 then
+boss_egoera = "eraso_aizkora"
+boss_egoera_timer = 34
+boss_frame = 0
+else
+boss_frame = 0
+end
+end
+elsif boss_egoera == "eraso_aizkora" then
+boss_egoera_timer -= 1
+if boss_egoera_timer > 20 then
+boss_frame = 0
+else
+boss_frame = 4
+end
+if boss_egoera_timer == 18 then
+boss_dardara = 10
+boss_uhin_x = boss_x + boss_angulo * 18
+boss_uhin_y = boss_y - 16
+boss_uhin_erradioa = 10
+for k = 0 to 10
+local ang_t = k * 36
+local txp = object
+x = boss_uhin_x
+y = boss_uhin_y
+vx = cosd(ang_t) * 2.2
+vy = sind(ang_t) * 2.2
+timer = 16
+end
+lista_su_txinpartak.push(txp)
+end
+if distancia < 46 and not atacando and bicho_invulnerable == 0 then
+bicho_vida -= 45
+bicho_invulnerable = 45
+boss_vida += 15
+if boss_vida > boss_vida_max then boss_vida = boss_vida_max end
+local ang_b = atan2d(dy, dx)
+local nx = bicho_x + cosd(ang_b) * 34
+local ny = bicho_y + sind(ang_b) * 34
+if abs(nx) < 138 and abs(ny) < 80 then
+bicho_x = nx
+bicho_y = ny
+end
+if bicho_vida <= 0 then
+bicho_vida = 0
+juego_terminado = true
+end
+end
+elsif boss_egoera_timer <= 0 then
+boss_egoera = "jarraitu"
+boss_ataque_cooldown = 32
+boss_frame = 0
+end
+elsif boss_egoera == "prestatu_dash" then
+boss_frame = 0
+if boss_egoera_timer > 30 then
+boss_dash_ang = atan2d(dy, dx)
+if dx < 0 then boss_angulo = -1 else boss_angulo = 1 end
+end
+boss_egoera_timer -= 1
+if boss_egoera_timer <= 0 then
+boss_egoera = "dash"
+boss_egoera_timer = 36
+boss_dash_vx = cosd(boss_dash_ang) * 4.4
+boss_dash_vy = sind(boss_dash_ang) * 4.4
+boss_frame = 2
+end
+elsif boss_egoera == "dash" then
+boss_egoera_timer -= 1
+if (boss_egoera_timer % 4) < 2 then
+boss_frame = 2
+else
+boss_frame = 3
+end
+local nx = boss_x + boss_dash_vx
+local ny = boss_y + boss_dash_vy
+if abs(nx) > 134 or abs(ny) > 74 or boss_egoera_timer <= 0 then
+boss_egoera = "jarraitu"
+boss_habilitate_timer = 165
+boss_frame = 0
+else
+boss_x = nx
+boss_y = ny
+if distancia < 32 and bicho_invulnerable == 0 and boss_ataque_cooldown == 0 then
+boss_dardara = 14
+bicho_vida -= 35
+bicho_invulnerable = 45
+boss_ataque_cooldown = 60
+boss_vida += 12
+if boss_vida > boss_vida_max then boss_vida = boss_vida_max end
+bicho_x += boss_dash_vx * 4
+bicho_y += boss_dash_vy * 4
+if bicho_vida <= 0 then
+bicho_vida = 0
+juego_terminado = true
+end
+end
+end
+elsif boss_egoera == "tiro_harriak" then
+boss_frame = 1
+boss_egoera_timer -= 1
+if boss_egoera_timer == 16 then
+for offset in [-22, 0, 22]
+local t_ang = boss_dash_ang + offset
+local h = object
+x = boss_x
+y = boss_y
+vx = cosd(t_ang) * 2.6
+vy = sind(t_ang) * 2.6
+nirea = false
+end
+lista_harriak.push(h)
+end
+elsif boss_egoera_timer <= 0 then
+boss_egoera = "jarraitu"
+boss_habilitate_timer = 155
+boss_frame = 0
+end
+elsif boss_egoera == "sendatu_magma" then
+boss_frame = 1
+boss_egoera_timer -= 1
+if boss_egoera_timer == 20 then
+boss_vida += 20
+if boss_vida > boss_vida_max then boss_vida = boss_vida_max end
+elsif boss_egoera_timer <= 0 then
+boss_egoera = "jarraitu"
+boss_frame = 0
+end
+elsif boss_egoera == "hiltzen" then
+boss_frame = 5
+boss_dardara = 4
+boss_egoera_timer -= 1
+if boss_egoera_timer % 5 == 0 then
+local txp = object
+x = boss_x + (random.next() - 0.5) * 36
+y = boss_y + (random.next() - 0.5) * 36
+vx = (random.next() - 0.5) * 2.5
+vy = 1.0 + random.next() * 1.8
+timer = 20
+end
+lista_su_txinpartak.push(txp)
+end
+if boss_egoera_timer <= 0 then
+boss_dardara = 28
+sortu_leherketa(boss_x, boss_y)
+sortu_leherketa(boss_x - 18, boss_y + 10)
+sortu_leherketa(boss_x + 18, boss_y - 10)
+boss_aktibo = false
+jokoa_irabazita = true
+soltar_botin_boss(boss_x, boss_y, 100, 5)
+end
+end
+if boss_golpeado > 0 then
+boss_golpeado -= 1
+elsif boss_egoera != "hiltzen" and boss_egoera != "zeruan" and boss_altuera <= 6 and atacando and temporizador_ataque >= 8 and distancia < 38 then
+boss_vida -= bicho_indarra
+boss_golpeado = 10
+if boss_vida <= 0 then
+boss_vida = 0
+boss_egoera = "hiltzen"
+boss_egoera_timer = 95
+boss_frame = 5
+end
+end
+end
+end
+dibujar_escena_mordisco = function()
+local z = 2.15
+local cam_x = (boss_x + bicho_x) / 2
+local cam_y = (boss_y + bicho_y) / 2
+local dardara_x = (random.next() - 0.5) * 10
+local dardara_y = (random.next() - 0.5) * 10
+screen.drawMap("map", -cam_x * z + dardara_x, -cam_y * z + dardara_y, 320 * z, 208 * z)
+local bx = (boss_x - cam_x) * z + dardara_x
+local pos_y = (boss_y - cam_y) * z + dardara_y
+local px = (bicho_x - cam_x) * z + dardara_x
+local py = (bicho_y - cam_y) * z + dardara_y
+screen.fillRound(bx, pos_y - 18 * z, 44 * z, 14 * z, "rgba(0, 0, 0, 0.4)")
+screen.setDrawScale(boss_angulo * z, z)
+screen.drawSprite("dinosaurio" + boss_frame, bx, pos_y, 64, 64)
+screen.setDrawScale(direccion * z, z)
+screen.drawSprite(sprite_actual, px, py, 32, 32)
+screen.setDrawScale(1, 1)
+local argi_a = (boss_tekla_anim % 16) < 8
+local y_tekla = 54
+if argi_a then
+screen.fillRect(-24, y_tekla - 2, 26, 26, "rgb(180, 130, 0)")
+screen.fillRect(-24, y_tekla + 1, 26, 24, "rgb(255, 230, 60)")
+screen.drawRect(-24, y_tekla + 1, 26, 24, "rgb(255, 255, 255)")
+screen.drawText("A", -24, y_tekla + 1, 14, "rgb(20, 15, 0)")
+else
+screen.fillRect(-24, y_tekla, 26, 26, "rgb(35, 35, 45)")
+screen.drawRect(-24, y_tekla, 26, 26, "rgb(140, 140, 160)")
+screen.drawText("A", -24, y_tekla, 13, "rgb(180, 180, 190)")
+end
+if not argi_a then
+screen.fillRect(24, y_tekla - 2, 26, 26, "rgb(180, 130, 0)")
+screen.fillRect(24, y_tekla + 1, 26, 24, "rgb(255, 230, 60)")
+screen.drawRect(24, y_tekla + 1, 26, 24, "rgb(255, 255, 255)")
+screen.drawText("D", 24, y_tekla + 1, 14, "rgb(20, 15, 0)")
+else
+screen.fillRect(24, y_tekla, 26, 26, "rgb(35, 35, 45)")
+screen.drawRect(24, y_tekla, 26, 26, "rgb(140, 140, 160)")
+screen.drawText("D", 24, y_tekla, 13, "rgb(180, 180, 190)")
+end
+dibujar_barra_boss("LURPEKO PIZTIA", "rgb(180, 40, 40)")
+end
+dibujar_boss = function()
+if boss_aktibo then
+if boss_mota == 1 then
+if boss_golpeado == 0 or (boss_golpeado % 4 < 2) then
+screen.drawSprite("boss" + boss_frame, boss_x, boss_y, 72, 72)
+end
+if boss_ezkutua then
+screen.fillRound(boss_x, boss_y, 76, 76, "rgba(60, 170, 255, 0.25)")
+screen.drawRound(boss_x, boss_y, 76, 76, "rgb(90, 210, 255)")
+screen.drawText("EZKUTUA AKTIBO! Hil etsaiak apurtzeko", 0, 22, 8, "rgb(110, 215, 255)")
+else
+local segundoak = ceil(boss_ezkutu_timer / 60)
+screen.drawText("JIPOITU ORAIN! Ezkutua " + segundoak + "s barru...", 0, 22, 8, "rgb(120, 255, 140)")
+end
+dibujar_barra_boss("ERREGE OGROA", "rgb(220, 40, 40)")
+elsif boss_mota == 2 then
+if boss_egoera == "salto" then
+local itzal = 55 - (boss_altuera * 0.3)
+screen.fillRound(0, 0, itzal, itzal * 0.6, "rgba(255, 40, 40, 0.4)")
+end
+if boss_egoera == "prestatu_dash" then
+local luzera = 420
+local zentro_x = boss_x + cosd(boss_angulo) * (luzera / 2)
+local zentro_y = boss_y + sind(boss_angulo) * (luzera / 2)
+screen.setDrawRotation(boss_angulo)
+screen.fillRect(zentro_x, zentro_y, luzera, 26, "rgba(255, 40, 40, 0.25)")
+screen.drawRect(zentro_x, zentro_y, luzera, 26, "rgba(255, 90, 90, 0.7)")
+screen.setDrawRotation(0)
+end
+if boss_egoera != "kanpoan" then
+local draw_x = boss_x
+if boss_egoera == "prestatu_dash" then
+draw_x += (random.next() - 0.5) * 7
+end
+screen.fillRound(draw_x, boss_y + boss_altuera, 54, 54, "rgba(255, 30, 30, 0.25)")
+if boss_golpeado == 0 or (boss_golpeado % 4 < 2) then
+local frame_actual = 0
+if boss_indice == 0 then frame_actual = 1 end
+if boss_indice == 2 then frame_actual = 2 end
+screen.setDrawRotation(boss_angulo)
+screen.drawSprite("devilbasico" + frame_actual, draw_x, boss_y + boss_altuera, 64, 64)
+screen.setDrawRotation(0)
+end
+if boss_egoera == "zorabiatuta" then
+for k = 0 to 2
+local ang_karratu = (boss_egoera_timer * 6) + (k * 120)
+local kx = boss_x + cosd(ang_karratu) * 18
+local ky = boss_y + 28 + sind(ang_karratu) * 7
+screen.fillRect(kx, ky, 5, 5, "rgb(255, 240, 80)")
+screen.drawRect(kx, ky, 5, 5, "rgb(180, 120, 0)")
+end
+end
+end
+dibujar_barra_boss("DEABRU ERRALDOIA", "rgb(255, 70, 20)")
+elsif boss_mota == 3 then
+for a in lista_lur_arrastoa
+local tam = 14
+if a.timer < 15 then tam = 10 end
+if a.timer < 7 then tam = 6 end
+local ax = a.x + a.ox
+local ay = a.y + a.oy
+screen.fillRect(ax, ay - 2, tam + 4, tam - 2, "rgb(72, 46, 26)")
+screen.fillRect(ax, ay, tam, tam - 2, "rgb(112, 74, 42)")
+screen.fillRect(ax - 2, ay + 2, tam - 4, 4, "rgb(150, 102, 58)")
+end
+if boss_egoera == "lurpean" or boss_egoera == "prestatu_atera" then
+local pos_x = boss_x
+local pos_y = boss_y - 6
+if boss_egoera == "prestatu_atera" then
+pos_x += (random.next() - 0.5) * 4
+screen.fillRound(boss_x, boss_y - 4, 64, 42, "rgba(255, 45, 45, 0.3)")
+screen.drawRound(boss_x, boss_y - 4, 64, 42, "rgba(255, 90, 90, 0.85)")
+end
+screen.fillRect(pos_x, pos_y - 3, 24, 6, "rgb(68, 42, 22)")
+screen.fillRect(pos_x, pos_y, 20, 8, "rgb(115, 76, 42)")
+screen.fillRect(pos_x, pos_y + 4, 12, 4, "rgb(155, 106, 62)")
+screen.fillRect(pos_x - 4, pos_y + 2, 4, 4, "rgb(180, 130, 78)")
+else
+screen.fillRound(boss_x, boss_y - 18, 44, 14, "rgba(0, 0, 0, 0.4)")
+if boss_golpeado == 0 or (boss_golpeado % 4 < 2) then
+screen.setDrawScale(boss_angulo, 1)
+screen.drawSprite("dinosaurio" + boss_frame, boss_x, boss_y, 64, 64)
+screen.setDrawScale(1, 1)
+end
+if boss_egoera == "zorabiatuta" then
+for k = 0 to 2
+local ang_karratu = (boss_egoera_timer * 6) + (k * 120)
+local kx = boss_x + cosd(ang_karratu) * 18
+local ky = boss_y + 22 + sind(ang_karratu) * 7
+screen.fillRect(kx, ky, 5, 5, "rgb(255, 240, 80)")
+screen.drawRect(kx, ky, 5, 5, "rgb(180, 120, 0)")
+end
+end
+end
+for p in lista_lur_partikulak
+if p.harria then
+screen.fillRect(p.x, p.y, 4, 4, "rgb(95, 90, 85)")
+screen.fillRect(p.x, p.y + 2, 2, 2, "rgb(145, 140, 135)")
+else
+screen.fillRect(p.x, p.y, 4, 4, "rgb(90, 58, 32)")
+screen.fillRect(p.x, p.y + 2, 4, 2, "rgb(145, 98, 54)")
+end
+end
+dibujar_barra_boss("LURPEKO PIZTIA", "rgb(180, 40, 40)")
+elsif boss_mota == 4 then
+if boss_egoera == "inbokatu" then
+screen.fillRound(boss_x, boss_y - 16, 76, 32, "rgba(255, 90, 0, 0.3)")
+screen.drawRound(boss_x, boss_y - 16, 76, 32, "rgb(255, 200, 60)")
+elsif boss_egoera == "sendatu" then
+screen.fillRound(boss_x, boss_y - 16, 76, 32, "rgba(90, 255, 130, 0.28)")
+screen.drawRound(boss_x, boss_y - 16, 76, 32, "rgb(120, 255, 150)")
+if boss_sendatu_aktibo then
+screen.drawLine(boss_x, boss_y + 8, boss_sendatu_x, boss_sendatu_y, "rgb(120, 255, 140)")
+screen.fillRound(boss_sendatu_x, boss_sendatu_y, 26, 26, "rgba(100, 255, 140, 0.35)")
+end
+end
+if boss_egoera != "teletransportatu" then
+screen.fillRound(boss_x, boss_y - 20, 44, 14, "rgba(0, 0, 0, 0.45)")
+screen.fillRound(boss_x, boss_y, 58, 58, "rgba(255, 90, 0, 0.18)")
+if boss_golpeado == 0 or (boss_golpeado % 4 < 2) then
+screen.setDrawScale(boss_angulo, 1)
+screen.drawSprite("sua" + boss_frame, boss_x, boss_y, 64, 64)
+screen.setDrawScale(1, 1)
+end
+end
+for t in lista_su_txinpartak
+screen.fillRect(t.x, t.y, 4, 4, "rgb(255, 220, 60)")
+screen.fillRect(t.x + 1, t.y + 1, 2, 2, "rgb(255, 110, 20)")
+end
+dibujar_barra_boss("SUAREN JAUNA", "rgb(255, 110, 20)")
+elsif boss_mota == 5 then
+local shk_x = 0
+local shk_y = 0
+if boss_dardara > 0 then
+shk_x = (random.next() - 0.5) * 8
+shk_y = (random.next() - 0.5) * 8
+end
+if boss_uhin_erradioa > 0 then
+screen.drawRound(boss_uhin_x + shk_x, boss_uhin_y + shk_y, boss_uhin_erradioa * 2, boss_uhin_erradioa, "rgba(255, 120, 40, 0.85)")
+screen.drawRound(boss_uhin_x + shk_x, boss_uhin_y + shk_y, boss_uhin_erradioa * 1.4, boss_uhin_erradioa * 0.7, "rgba(255, 220, 80, 0.7)")
+end
+if boss_egoera == "eraso_aizkora" and boss_egoera_timer > 18 then
+screen.fillRound(boss_x + boss_angulo * 18, boss_y - 14, 52, 28, "rgba(255, 40, 40, 0.3)")
+screen.drawRound(boss_x + boss_angulo * 18, boss_y - 14, 52, 28, "rgba(255, 90, 90, 0.85)")
+end
+if boss_egoera == "prestatu_dash" then
+local luzera = 420
+local zentro_x = boss_x + cosd(boss_dash_ang) * (luzera / 2)
+local zentro_y = boss_y + sind(boss_dash_ang) * (luzera / 2)
+screen.setDrawRotation(boss_dash_ang)
+screen.fillRect(zentro_x, zentro_y, luzera, 26, "rgba(255, 40, 40, 0.25)")
+screen.drawRect(zentro_x, zentro_y, luzera, 26, "rgba(255, 90, 90, 0.7)")
+screen.setDrawRotation(0)
+end
+if boss_egoera == "sendatu_magma" then
+screen.fillRound(boss_x, boss_y - 20, 76, 32, "rgba(90, 255, 130, 0.3)")
+screen.drawRound(boss_x, boss_y - 20, 76, 32, "rgb(120, 255, 150)")
+end
+if boss_egoera == "zeruan" or boss_egoera == "erortzen" then
+local ix = boss_x
+local iy = boss_y - 22
+if boss_egoera == "zeruan" then
+ix = boss_salto_x
+iy = boss_salto_y - 22
+end
+screen.fillRound(ix, iy, 74, 38, "rgba(255, 35, 35, 0.4)")
+screen.drawRound(ix, iy, 74, 38, "rgba(255, 90, 90, 0.95)")
+end
+if boss_egoera != "zeruan" then
+local draw_x = boss_x + shk_x
+local draw_y = boss_y + shk_y
+if boss_egoera == "hiltzen" or boss_egoera == "prestatu_dash" or boss_egoera == "belauniko_prestatu" then
+draw_x += (random.next() - 0.5) * 6
+end
+if boss_altuera <= 20 then
+if boss_fasea == 2 then
+screen.fillRound(draw_x, draw_y - 28, 56, 18, "rgba(255, 70, 20, 0.45)")
+else
+screen.fillRound(draw_x, draw_y - 26, 52, 16, "rgba(0, 0, 0, 0.5)")
+end
+end
+if boss_fasea == 1 then
+screen.drawSprite("boss" + boss_frame, draw_x, draw_y, 76, 76)
+else
+screen.setDrawScale(boss_angulo, 1)
+screen.drawSprite("boss" + boss_frame, draw_x, draw_y + boss_altuera, 84, 84)
+screen.setDrawScale(1, 1)
+end
+if boss_golpeado > 0 then
+screen.fillRound(draw_x, draw_y + boss_altuera - 24, 52, 16, "rgba(255, 60, 60, 0.55)")
+end
+if boss_fasea == 1 and boss_egoera != "belauniko_prestatu" then
+if boss_ezkutua then
+screen.fillRound(boss_x, boss_y, 82, 82, "rgba(60, 170, 255, 0.25)")
+screen.drawRound(boss_x, boss_y, 82, 82, "rgb(90, 210, 255)")
+screen.drawText("EZKUTUA AKTIBO! Hil etsaiak apurtzeko", 0, 22, 8, "rgb(110, 215, 255)")
+else
+local segundoak = ceil(boss_ezkutu_timer / 60)
+screen.drawText("JIPOITU ORAIN! Ezkutua " + segundoak + "s barru...", 0, 22, 8, "rgb(120, 255, 140)")
+end
+end
+end
+for t in lista_su_txinpartak
+screen.fillRect(t.x, t.y, 4, 4, "rgb(255, 220, 60)")
+screen.fillRect(t.x + 1, t.y + 1, 2, 2, "rgb(255, 80, 20)")
+end
+dibujar_barra_boss("ERREGE OGROA", "rgb(220, 40, 40)")
+end
+end
+end
+dibujar_barra_boss = function(izena, kolorea)
+local ancho_max = 160
+local ancho_actual = (boss_vida / boss_vida_max) * ancho_max
+screen.fillRect(0, -88, ancho_max, 11, "rgb(35, 10, 10)")
+if ancho_actual > 0 then
+local desp = (ancho_max - ancho_actual) / 2
+screen.fillRect(0 - desp, -88, ancho_actual, 11, kolorea)
+end
+screen.drawRect(0, -88, ancho_max, 11, "rgb(255, 255, 255)")
+screen.drawText(izena + ": " + boss_vida + " / " + boss_vida_max, 0, -88, 7, "rgb(255, 255, 255)")
+end
+
+end()
+
+
+
+// file: devilnobasico.ms
+function()
+iniciar_devilnobasico = function()
+  lista_devilnobasico = []
+end
+
+gehitu_devilnobasico = function(px, py)
+  local d = object
+    x = px
+    y = py
+    velocidad = 1.35
+    angulo = 0
+    vida = 13
+    indice_paso = 0
+    temporizador = 0
+    golpeado = 0
+    saihes_x = 1
+    saihes_y = 1
+  end
+  lista_devilnobasico.push(d)
+end
+
+horma_talka_devilnobasico = function(px, py)
+  if abs(px - 60) < 22 and abs(py - 5) < 34 then return true end
+  if abs(px - (-67)) < 22 and abs(py - (-28)) < 34 then return true end
+  if abs(px) > 136 or abs(py) > 78 then return true end
+  return false
+end
+
+soltar_botin_devilnobasico = function(px, py)
+  local m1 = object tipo = "moneda" x = px - 5 y = py end
+  local m2 = object tipo = "moneda" x = px + 5 y = py end
+  lista_objetos.push(m1)
+  lista_objetos.push(m2)
+  
+  if random.next() < 0.10 then
+    local p = object tipo = "pocion" x = px y = py + 6 end
+    lista_objetos.push(p)
+  end
+end
+
+actualizar_devilnobasico = function()
+  for i = lista_devilnobasico.length - 1 to 0 by -1
+    local d = lista_devilnobasico[i]
+    local dx = bicho_x - d.x
+    local dy = bicho_y - d.y
+    local distancia = sqrt(dx * dx + dy * dy)
+    
+    d.angulo = atan2d(dy, dx)
+    
+    if distancia > 16 then
+      local vx = cosd(d.angulo) * d.velocidad
+      local vy = sind(d.angulo) * d.velocidad
+      local bloq_x = horma_talka_devilnobasico(d.x + vx, d.y)
+      local bloq_y = horma_talka_devilnobasico(d.x, d.y + vy)
+      
+      if not bloq_x and not bloq_y then
+        d.x += vx
+        d.y += vy
+        if dy < 0 then d.saihes_y = -1 else d.saihes_y = 1 end
+        if dx < 0 then d.saihes_x = -1 else d.saihes_x = 1 end
+      elsif bloq_x then
+        if abs(dy) > 8 then
+          if dy < 0 then d.saihes_y = -1 else d.saihes_y = 1 end
+        end
+        if not horma_talka_devilnobasico(d.x, d.y + d.saihes_y * d.velocidad) then
+          d.y += d.saihes_y * d.velocidad
+        else
+          d.saihes_y = -d.saihes_y
+        end
+      elsif bloq_y then
+        if abs(dx) > 8 then
+          if dx < 0 then d.saihes_x = -1 else d.saihes_x = 1 end
+        end
+        if not horma_talka_devilnobasico(d.x + d.saihes_x * d.velocidad, d.y) then
+          d.x += d.saihes_x * d.velocidad
+        else
+          d.saihes_x = -d.saihes_x
+        end
+      end
+    end
+    
+    // Beste devilnobasico batengandik urrundu (horma errespetatuz!)
+    for otro in lista_devilnobasico
+      if otro != d then
+        local ox = d.x - otro.x
+        local oy = d.y - otro.y
+        local dist_otro = sqrt(ox * ox + oy * oy)
+        if dist_otro > 0 and dist_otro < 20 then
+          local bx = d.x + (ox / dist_otro) * 0.6
+          local by_pos = d.y + (oy / dist_otro) * 0.6
+          if not horma_talka_devilnobasico(bx, d.y) then d.x = bx end
+          if not horma_talka_devilnobasico(d.x, by_pos) then d.y = by_pos end
+        elsif dist_otro == 0 then
+          if not horma_talka_devilnobasico(d.x + 0.5, d.y) then d.x += 0.5 end
+        end
+      end
+    end
+    
+    d.temporizador += 1
+    if d.temporizador >= 5 then
+      d.indice_paso = (d.indice_paso + 1) % 4
+      d.temporizador = 0
+    end
+    
+    if distancia < 17 and not atacando and bicho_invulnerable == 0 then
+      bicho_vida -= 40
+      bicho_invulnerable = 45
+      local nx = bicho_x + cosd(d.angulo) * 24
+      local ny = bicho_y + sind(d.angulo) * 24
+      if not horma_talka_devilnobasico(nx, ny) then
+        bicho_x = nx
+        bicho_y = ny
+      end
+      if bicho_vida <= 0 then
+        bicho_vida = 0
+        juego_terminado = true
+      end
+    end
+    
+    if d.golpeado > 0 then
+      d.golpeado -= 1
+    elsif atacando and temporizador_ataque >= 8 and distancia < 27 then
+      d.vida -= bicho_indarra
+      d.golpeado = 15
+      local kx = d.x - cosd(d.angulo) * 14
+      local ky = d.y - sind(d.angulo) * 14
+      if not horma_talka_devilnobasico(kx, d.y) then d.x = kx end
+      if not horma_talka_devilnobasico(d.x, ky) then d.y = ky end
+      
+      if d.vida <= 0 then
+        soltar_botin_devilnobasico(d.x, d.y)
+        lista_devilnobasico.removeAt(i)
+      end
+    end
+  end
+end
+
+dibujar_devilnobasico = function()
+  for d in lista_devilnobasico
+    if d.golpeado == 0 or (d.golpeado % 4 < 2) then
+      local frame_actual = 0
+      if d.indice_paso == 1 then frame_actual = 1 end
+      if d.indice_paso == 3 then frame_actual = 2 end
+      screen.setDrawRotation(d.angulo)
+      screen.drawSprite("devilnobasico" + frame_actual, d.x, d.y, 35, 35)
+      screen.setDrawRotation(0)
+    end
+  end
+end
+
+end()
+
+
+
+// file: enemigo.ms
+function()
+iniciar_enemigo = function()
+  lista_devil = []
+  devil_pasos = [0, 1, 0, 2]
+end
+
+gehitu_devil = function(px, py)
+  local d = object
+    x = px
+    y = py
+    velocidad = 1.15
+    angulo = 0
+    vida = 3
+    indice_paso = 0
+    temporizador = 0
+    golpeado = 0
+  end
+  lista_devil.push(d)
+end
+
+actualizar_enemigo = function()
+  for i = lista_devil.length - 1 to 0 by -1
+    local d = lista_devil[i]
+    local dx = bicho_x - d.x
+    local dy = bicho_y - d.y
+    local distancia = sqrt(dx * dx + dy * dy)
+    
+    d.angulo = atan2d(dy, dx)
+    
+    if distancia > 14 then
+      d.x += cosd(d.angulo) * d.velocidad
+      d.y += sind(d.angulo) * d.velocidad
+    end
+    
+    // Beste devilbasico batengandik urrundu
+    for otro in lista_devil
+      if otro != d then
+        local ox = d.x - otro.x
+        local oy = d.y - otro.y
+        local dist_otro = sqrt(ox * ox + oy * oy)
+        if dist_otro > 0 and dist_otro < 18 then
+          d.x += (ox / dist_otro) * 0.6
+          d.y += (oy / dist_otro) * 0.6
+        elsif dist_otro == 0 then
+          d.x += 0.5
+        end
+      end
+    end
+    
+    // Ogroengandik urrundu
+    for o in lista_ogro
+      local ox = d.x - o.x
+      local oy = d.y - o.y
+      local dist_o = sqrt(ox * ox + oy * oy)
+      if dist_o > 0 and dist_o < 22 then
+        d.x += (ox / dist_o) * 0.7
+        d.y += (oy / dist_o) * 0.7
+      end
+    end
+    
+    d.temporizador += 1
+    if d.temporizador >= 6 then
+      d.indice_paso = (d.indice_paso + 1) % 4
+      d.temporizador = 0
+    end
+    
+    if distancia < 16 and not atacando and bicho_invulnerable == 0 then
+      bicho_vida -= 25
+      bicho_invulnerable = 45
+      bicho_x += cosd(d.angulo) * 22
+      bicho_y += sind(d.angulo) * 22
+      if bicho_vida <= 0 then
+        bicho_vida = 0
+        juego_terminado = true
+      end
+    end
+    
+    if d.golpeado > 0 then
+      d.golpeado -= 1
+    elsif atacando and temporizador_ataque >= 8 and distancia < 26 then
+      d.vida -= bicho_indarra
+      d.golpeado = 15
+      d.x -= cosd(d.angulo) * 18
+      d.y -= sind(d.angulo) * 18
+      
+      if d.vida <= 0 then
+        soltar_botin(d.x, d.y)
+        lista_devil.removeAt(i)
+      end
+    end
+  end
+end
+
+dibujar_enemigo = function()
+  for d in lista_devil
+    local frame_actual = devil_pasos[d.indice_paso]
+    screen.setDrawRotation(d.angulo)
+    screen.drawSprite("devilbasico" + frame_actual, d.x, d.y, 32, 32)
+    screen.setDrawRotation(0)
+  end
+end
+
+end()
+
+
+
+// file: guardado_y_idiomas.ms
+function()
+iniciar_guardado_y_idiomas = function()
+  idioma = storage.get("deabru_idioma")
+  if not idioma then idioma = "en" end
+  
+  nivel_maximo = storage.get("deabru_nivel_max")
+  if not nivel_maximo then nivel_maximo = 1 end
+  
+  bestiario_desbloqueado = storage.get("deabru_bestiario")
+  if not bestiario_desbloqueado then
+    bestiario_desbloqueado = object
+      bicho = true
+      bicho_dios = false
+      devil = false
+      ogro = false
+      sniper = false
+      hegalaria = false
+      suicida = false
+      bomber = false
+      minidino = false
+      sua = false
+      devilnobasico = false
+      ogrotocho = false
+      boss1 = false
+      boss2 = false
+      boss3 = false
+      boss4 = false
+      boss5 = false
+    end
+  end
+  // Aurreko bertsio bateko gordetzea badago, bicho beti desblokeatuta egon dadila
+  bestiario_desbloqueado.bicho = true
+end
+
+desbloquear_bestiario = function(clave)
+  if not bestiario_desbloqueado[clave] then
+    bestiario_desbloqueado[clave] = true
+    storage.set("deabru_bestiario", bestiario_desbloqueado)
+  end
+end
+
+guardar_respawn_en_storage = function()
+  local datos_respawn = object
+    aktibatuta = true
+    maila = respawn_maila
+    monedas = respawn_monedas
+    indarra = respawn_indarra
+    abiadura = respawn_abiadura
+    cooldown = respawn_cooldown
+    prezio_indarra = respawn_prezio_indarra
+    prezio_abiadura = respawn_prezio_abiadura
+  end
+  storage.set("deabru_respawn", datos_respawn)
+end
+
+cargar_respawn_de_storage = function()
+  local datos = storage.get("deabru_respawn")
+  if datos and datos.aktibatuta then
+    respawn_aktibatuta = true
+    respawn_maila = datos.maila
+    respawn_monedas = datos.monedas
+    respawn_indarra = datos.indarra
+    respawn_abiadura = datos.abiadura
+    respawn_cooldown = datos.cooldown
+    respawn_prezio_indarra = datos.prezio_indarra
+    respawn_prezio_abiadura = datos.prezio_abiadura
+  end
+end
+
+cambiar_idioma = function()
+  if idioma == "en" then
+    idioma = "eu"
+  elsif idioma == "eu" then
+    idioma = "es"
+  else
+    idioma = "en"
+  end
+  storage.set("deabru_idioma", idioma)
+end
+
+txt = function(clave)
+  if idioma == "eu" then
+    if clave == "jugar" then return "JOLASTU (1. MAILA)" end
+    if clave == "continuar" then return "JARRAITU (" + respawn_maila + ". MAILA)" end
+    if clave == "bestiario" then return "BESTIARIOA" end
+    if clave == "controles" then return "WASD: Mugitu | Space: Jipoitu | E/Klik: Tiro" end
+    if clave == "idioma_nombre" then return "HIZKUNTZA: EUSKARA" end
+    if clave == "volver" then return "ITZULI" end
+    if clave == "desconocido" then return "???" end
+    if clave == "pista_bloqueado" then return "Aurkitu pertsonaia hau jokoan desblokeatzeko!" end
+    if clave == "vida" then return "Bizitza" end
+    if clave == "dano" then return "Mina" end
+    if clave == "nivel" then return maila_aktuala + ". MAILA" end
+    if clave == "tienda_titulo" then return "DENDA - " + maila_aktuala + ". MAILA OSATUTA!" end
+    if clave == "ir_nivel" then return (maila_aktuala + 1) + ". MAILARA JOAN" end
+    if clave == "game_over" then return "GAME OVER" end
+    if clave == "reintentar_respawn" then return "Sakatu 'R' gordetako mailatik jarraitzeko (" + respawn_maila + ". maila)" end
+    if clave == "reintentar_cero" then return "Sakatu 'N' 1. mailatik berriro hasteko" end
+    if clave == "reintentar_normal" then return "Sakatu 'R' berriro hasteko" end
+    if clave == "victoria" then return "Zorionak, amaitu duzu!" end
+    if clave == "menu_inicio" then return "HASIERAKO MENURA" end
+    if clave == "espera_tienda" then return "Hartu sariak! Denda " + ceil(denda_itxaron_timer / 60) + "s barru..." end
+    if clave == "espera_victoria" then return "ERREGE OGROA GARATUTA! Bildu saria (" + ceil(garaipen_itxaron_timer / 60) + "s)..." end
+    if clave == "curar" then return "+40 Bizitza" end
+    if clave == "monedas_2" then return "2 Txanpon" end
+    if clave == "fuerza" then return "+1 Indarra" end
+    if clave == "velocidad" then return "+Abiadura" end
+    if clave == "monedas_word" then return "Txanpon" end
+    if clave == "gordeta" then return "Aurrerapena gordeta!" end
+    if clave == "msg_curado" then return "Bizitza berreskuratuta!" end
+    if clave == "msg_sin_curar" then return "Txanpon falta edo bizitza beteta" end
+    if clave == "msg_sin_monedas" then return "Ez duzu nahikoa txanpon" end
+    if clave == "msg_fuerza" then return "Indarra igo da! (" + bicho_indarra + ")" end
+    if clave == "msg_velocidad" then return "Abiadura + eraso azkarragoak!" end
+  elsif idioma == "es" then
+    if clave == "jugar" then return "JUGAR (NIVEL 1)" end
+    if clave == "continuar" then return "CONTINUAR (NIVEL " + respawn_maila + ")" end
+    if clave == "bestiario" then return "BESTIARIO" end
+    if clave == "controles" then return "WASD: Mover | Space: Golpear | E/Clic: Disparar" end
+    if clave == "idioma_nombre" then return "IDIOMA: ESPAÑOL" end
+    if clave == "volver" then return "VOLVER" end
+    if clave == "desconocido" then return "???" end
+    if clave == "pista_bloqueado" then return "¡Encuentra a este personaje en partida para desbloquearlo!" end
+    if clave == "vida" then return "Vida" end
+    if clave == "dano" then return "Daño" end
+    if clave == "nivel" then return "NIVEL " + maila_aktuala end
+    if clave == "tienda_titulo" then return "TIENDA - ¡NIVEL " + maila_aktuala + " COMPLETADO!" end
+    if clave == "ir_nivel" then return "IR AL NIVEL " + (maila_aktuala + 1) end
+    if clave == "game_over" then return "GAME OVER" end
+    if clave == "reintentar_respawn" then return "Pulsa 'R' para continuar desde nivel guardado (Nivel " + respawn_maila + ")" end
+    if clave == "reintentar_cero" then return "Pulsa 'N' para reiniciar desde el nivel 1" end
+    if clave == "reintentar_normal" then return "Pulsa 'R' para volver a empezar" end
+    if clave == "victoria" then return "¡Felicidades, te lo has pasado!" end
+    if clave == "menu_inicio" then return "MENÚ PRINCIPAL" end
+    if clave == "espera_tienda" then return "¡Recoge el botín! Tienda en " + ceil(denda_itxaron_timer / 60) + "s..." end
+    if clave == "espera_victoria" then return "¡REY OGRO DERROTADO! Recoge el botín (" + ceil(garaipen_itxaron_timer / 60) + "s)..." end
+    if clave == "curar" then return "+40 Vida" end
+    if clave == "monedas_2" then return "2 Monedas" end
+    if clave == "fuerza" then return "+1 Fuerza" end
+    if clave == "velocidad" then return "+Velocidad" end
+    if clave == "monedas_word" then return "Monedas" end
+    if clave == "gordeta" then return "¡Progreso guardado!" end
+    if clave == "msg_curado" then return "¡Vida recuperada!" end
+    if clave == "msg_sin_curar" then return "Faltan monedas o vida llena" end
+    if clave == "msg_sin_monedas" then return "No tienes suficientes monedas" end
+    if clave == "msg_fuerza" then return "¡Fuerza aumentada! (" + bicho_indarra + ")" end
+    if clave == "msg_velocidad" then return "¡Velocidad + ataques más rápidos!" end
+  else
+    if clave == "jugar" then return "PLAY (LEVEL 1)" end
+    if clave == "continuar" then return "CONTINUE (LEVEL " + respawn_maila + ")" end
+    if clave == "bestiario" then return "BESTIARY" end
+    if clave == "controles" then return "WASD: Move | Space: Punch | E/Click: Shoot" end
+    if clave == "idioma_nombre" then return "LANGUAGE: ENGLISH" end
+    if clave == "volver" then return "BACK" end
+    if clave == "desconocido" then return "???" end
+    if clave == "pista_bloqueado" then return "Encounter this character in-game to unlock!" end
+    if clave == "vida" then return "HP" end
+    if clave == "dano" then return "Damage" end
+    if clave == "nivel" then return "LEVEL " + maila_aktuala end
+    if clave == "tienda_titulo" then return "SHOP - LEVEL " + maila_aktuala + " CLEARED!" end
+    if clave == "ir_nivel" then return "GO TO LEVEL " + (maila_aktuala + 1) end
+    if clave == "game_over" then return "GAME OVER" end
+    if clave == "reintentar_respawn" then return "Press 'R' to continue from saved level (Level " + respawn_maila + ")" end
+    if clave == "reintentar_cero" then return "Press 'N' to restart from Level 1" end
+    if clave == "reintentar_normal" then return "Press 'R' to restart" end
+    if clave == "victoria" then return "Congratulations, you beat the game!" end
+    if clave == "menu_inicio" then return "MAIN MENU" end
+    if clave == "espera_tienda" then return "Grab the loot! Shop in " + ceil(denda_itxaron_timer / 60) + "s..." end
+    if clave == "espera_victoria" then return "OGRE KING DEFEATED! Collect loot (" + ceil(garaipen_itxaron_timer / 60) + "s)..." end
+    if clave == "curar" then return "+40 HP" end
+    if clave == "monedas_2" then return "2 Coins" end
+    if clave == "fuerza" then return "+1 Strength" end
+    if clave == "velocidad" then return "+Speed" end
+    if clave == "monedas_word" then return "Coins" end
+    if clave == "gordeta" then return "Progress saved!" end
+    if clave == "msg_curado" then return "Health restored!" end
+    if clave == "msg_sin_curar" then return "Not enough coins or full HP" end
+    if clave == "msg_sin_monedas" then return "Not enough coins" end
+    if clave == "msg_fuerza" then return "Strength increased! (" + bicho_indarra + ")" end
+    if clave == "msg_velocidad" then return "Speed + faster attacks!" end
+  end
+  return clave
+end
+
+end()
+
+
+
+// file: hegalaria.ms
+function()
+iniciar_hegalaria = function()
+  lista_hegalari = []
+end
+
+gehitu_hegalari = function(px, py)
+  local h = object
+    x = px
+    y = py
+    velocidad = 1.25
+    vida = 14
+    egoera = "airean"
+    altuera = 20
+    angulo = 0
+    dir = 1
+    frame = 2
+    temporizador = 0
+    timer_egoera = 0
+    golpeado = 0
+    atacando = false
+    timer_ataque = 0
+  end
+  lista_hegalari.push(h)
+end
+
+soltar_botin_hegalari = function(px, py)
+  for k = 1 to 2
+    local txanpon = object
+      tipo = "moneda"
+      x = px + (k * 14 - 21)
+      y = py
+    end
+    lista_objetos.push(txanpon)
+  end
+  
+  if random.next() < 0.20 then
+    local pozioa = object
+      tipo = "pocion"
+      x = px
+      y = py + 8
+    end
+    lista_objetos.push(pozioa)
+  end
+end
+
+hormarekin_talka_hegalari = function(px, py)
+  if abs(px - (-55)) < 18 and abs(py - 0) < 38 then return true end
+  if abs(px - 55) < 18 and abs(py - 0) < 38 then return true end
+  return false
+end
+
+actualizar_hegalaria = function()
+  for i = lista_hegalari.length - 1 to 0 by -1
+    local h = lista_hegalari[i]
+    local dx = bicho_x - h.x
+    local dy = bicho_y - h.y
+    local distancia = sqrt(dx * dx + dy * dy)
+    h.angulo = atan2d(dy, dx)
+    
+    for otro in lista_hegalari
+      if otro != h then
+        local ox = h.x - otro.x
+        local oy = h.y - otro.y
+        local dist_o = sqrt(ox * ox + oy * oy)
+        if dist_o > 0 and dist_o < 22 then
+          h.x += (ox / dist_o) * 0.5
+          h.y += (oy / dist_o) * 0.5
+        end
+      end
+    end
+    
+    if h.egoera == "airean" then
+      if h.altuera < 20 then h.altuera += 1 end
+      
+      if distancia > 24 or hormarekin_talka_hegalari(h.x, h.y) then
+        h.x += cosd(h.angulo) * h.velocidad
+        h.y += sind(h.angulo) * h.velocidad
+      else
+        h.egoera = "lurrean"
+        h.timer_egoera = 140
+        h.atacando = true
+        h.timer_ataque = 0
+        h.frame = 0
+      end
+      
+      h.temporizador += 1
+      if h.temporizador >= 8 then
+        if h.frame == 2 then h.frame = 3 else h.frame = 2 end
+        h.temporizador = 0
+      end
+    else
+      if h.altuera > 0 then h.altuera -= 2 end
+      if h.altuera < 0 then h.altuera = 0 end
+      
+      // Spriteak berez ezkerrera begira daude: ezkerrera = 1, eskuinera = -1
+      if dx < 0 then h.dir = 1 else h.dir = -1 end
+      
+      if h.atacando then
+        h.timer_ataque += 1
+        if h.timer_ataque < 36 then
+          h.frame = 0
+        elsif h.timer_ataque < 52 then
+          h.frame = 1
+          o_golpe_hegalari(h, distancia)
+        else
+          h.atacando = false
+          h.timer_ataque = 0
+          h.frame = 0
+        end
+      else
+        h.frame = 0
+      end
+      
+      h.timer_egoera -= 1
+      if h.timer_egoera <= 0 and not h.atacando then
+        h.egoera = "airean"
+        h.frame = 2
+      end
+    end
+    
+    if h.golpeado > 0 then
+      h.golpeado -= 1
+    elsif h.egoera == "lurrean" and h.altuera <= 4 and atacando and temporizador_ataque >= 8 and distancia < 28 then
+      h.vida -= bicho_indarra
+      h.golpeado = 15
+      
+      local nx = h.x - cosd(h.angulo) * 10
+      local ny = h.y - sind(h.angulo) * 10
+      if not hormarekin_talka_hegalari(nx, ny) and abs(nx) < 140 and abs(ny) < 82 then
+        h.x = nx
+        h.y = ny
+      end
+      
+      if h.vida <= 0 then
+        soltar_botin_hegalari(h.x, h.y)
+        lista_hegalari.removeAt(i)
+      end
+    end
+  end
+end
+
+o_golpe_hegalari = function(h, distancia)
+  if h.timer_ataque == 38 and distancia < 28 and not atacando and bicho_invulnerable == 0 then
+    bicho_vida -= 15
+    bicho_invulnerable = 45
+    
+    local bicho_berria_x = bicho_x + cosd(h.angulo) * 20
+    local bicho_berria_y = bicho_y + sind(h.angulo) * 20
+    if not hormarekin_talka_hegalari(bicho_berria_x, bicho_berria_y) and abs(bicho_berria_x) < 140 and abs(bicho_berria_y) < 82 then
+      bicho_x = bicho_berria_x
+      bicho_y = bicho_berria_y
+    end
+    
+    if bicho_vida <= 0 then
+      bicho_vida = 0
+      juego_terminado = true
+    end
+  end
+end
+
+dibujar_hegalaria = function()
+  for h in lista_hegalari
+    local itzal_tam = 18 - (h.altuera * 0.4)
+    screen.fillRound(h.x, h.y - 10, itzal_tam, itzal_tam * 0.5, "rgba(0, 0, 0, 0.45)")
+    
+    if h.golpeado == 0 or (h.golpeado % 4 < 2) then
+      if h.egoera == "airean" then
+        screen.setDrawRotation(h.angulo - 90)
+        screen.drawSprite("hegalari" + h.frame, h.x, h.y + h.altuera, 36, 36)
+        screen.setDrawRotation(0)
+      else
+        screen.setDrawScale(h.dir, 1)
+        screen.drawSprite("hegalari" + h.frame, h.x, h.y + h.altuera, 34, 34)
+        screen.setDrawScale(1, 1)
+      end
+    end
+  end
+end
+
+end()
+
+
+
+// file: kurtsorea.ms
+function()
+iniciar_kurtsorea = function()
+  screen.setCursorVisible(0)
+  kurtsore_prev_x = mouse.x
+  kurtsore_prev_y = mouse.y
+  kurtsore_timer = 60
+  kurtsore_alpha = 1
+  kurtsore_klik_anim = 0
+end
+
+actualizar_kurtsorea = function()
+  screen.setCursorVisible(0)
+  
+  // Sagua mugitzen bada edo klik egiten bada, erakutsi 1 segundoz (60 frame)
+  if abs(mouse.x - kurtsore_prev_x) > 0.2 or abs(mouse.y - kurtsore_prev_y) > 0.2 or mouse.press or mouse.pressed then
+    kurtsore_timer = 60
+    kurtsore_alpha = 1
+  end
+  
+  kurtsore_prev_x = mouse.x
+  kurtsore_prev_y = mouse.y
+  
+  if mouse.press then
+    kurtsore_klik_anim = 6
+  end
+  if kurtsore_klik_anim > 0 then
+    kurtsore_klik_anim -= 1
+  end
+  
+  if kurtsore_timer > 0 then
+    kurtsore_timer -= 1
+    if kurtsore_timer <= 18 then
+      kurtsore_alpha = kurtsore_timer / 18
+    else
+      kurtsore_alpha = 1
+    end
+  else
+    kurtsore_alpha = 0
+  end
+end
+
+dibujar_kurtsorea = function()
+  if kurtsore_alpha <= 0 then return end
+  
+  screen.setAlpha(kurtsore_alpha)
+  
+  local mx = round(mouse.x)
+  local my = round(mouse.y)
+  local p = 1
+  if kurtsore_klik_anim > 0 then p = 0.85 end
+  
+  // 1. Borrokan tirachinas munizioa badugu: pixel-art mira ( |  -- · --  | )
+  if not en_menu and not en_bestiario and not dendan_gaude and not juego_terminado and bicho_munizioa > 0 then
+    local d = round(4 * p)
+    local l = round(6 * p)
+    
+    screen.fillRect(mx, my + d + l / 2, 3, l + 2, "rgb(0, 0, 0)")
+    screen.fillRect(mx, my - d - l / 2, 3, l + 2, "rgb(0, 0, 0)")
+    screen.fillRect(mx - d - l / 2, my, l + 2, 3, "rgb(0, 0, 0)")
+    screen.fillRect(mx + d + l / 2, my, l + 2, 3, "rgb(0, 0, 0)")
+    
+    screen.fillRect(mx, my + d + l / 2, 1, l, "rgb(255, 255, 255)")
+    screen.fillRect(mx, my - d - l / 2, 1, l, "rgb(255, 255, 255)")
+    screen.fillRect(mx - d - l / 2, my, l, 1, "rgb(255, 255, 255)")
+    screen.fillRect(mx + d + l / 2, my, l, 1, "rgb(255, 255, 255)")
+    
+    screen.fillRect(mx, my, 3, 3, "rgb(0, 0, 0)")
+    screen.fillRect(mx, my, 1, 1, "rgb(255, 80, 80)")
+    
+  // 2. Gainerako lekuetan: pixel-art gezi retroa (punta zehatza mx, my-n)
+  else
+    local pix = [
+      [0, 0, "b"],
+      [0, -1, "b"], [1, -1, "b"],
+      [0, -2, "b"], [1, -2, "w"], [2, -2, "b"],
+      [0, -3, "b"], [1, -3, "w"], [2, -3, "w"], [3, -3, "b"],
+      [0, -4, "b"], [1, -4, "w"], [2, -4, "w"], [3, -4, "w"], [4, -4, "b"],
+      [0, -5, "b"], [1, -5, "w"], [2, -5, "w"], [3, -5, "w"], [4, -5, "w"], [5, -5, "b"],
+      [0, -6, "b"], [1, -6, "w"], [2, -6, "w"], [3, -6, "w"], [4, -6, "w"], [5, -6, "w"], [6, -6, "b"],
+      [0, -7, "b"], [1, -7, "w"], [2, -7, "w"], [3, -7, "w"], [4, -7, "w"], [5, -7, "w"], [6, -7, "w"], [7, -7, "b"],
+      [0, -8, "b"], [1, -8, "w"], [2, -8, "w"], [3, -8, "w"], [4, -8, "w"], [5, -8, "b"], [6, -8, "b"], [7, -8, "b"],
+      [0, -9, "b"], [1, -9, "w"], [2, -9, "w"], [3, -9, "b"], [4, -9, "w"], [5, -9, "w"], [6, -9, "b"],
+      [0, -10, "b"], [1, -10, "w"], [2, -10, "b"], [4, -10, "b"], [5, -10, "w"], [6, -10, "w"], [7, -10, "b"],
+      [0, -11, "b"], [1, -11, "b"], [5, -11, "b"], [6, -11, "w"], [7, -11, "w"], [8, -11, "b"],
+      [0, -12, "b"], [6, -12, "b"], [7, -12, "b"], [8, -12, "b"]
+    ]
+    
+    for px in pix
+      local kol = "rgb(0, 0, 0)"
+      if px[2] == "w" then kol = "rgb(255, 255, 255)" end
+      screen.fillRect(mx + px[0] * p, my + px[1] * p, 1, 1, kol)
+    end
+  end
+  
+  screen.setAlpha(1)
+end
+end()
+
+
+
+// file: levitar.ms
+function()
+iniciar_levitar = function()
+  temporizador_levitar = 0
+  frame_levitar = 0
+  sprite_actual = "bicho0"
+end
+
+actualizar_levitar = function()
+  // Solo levita (bicho0 y bicho1) si no está atacando
+  if not atacando then
+    temporizador_levitar += 1
+    if temporizador_levitar >= 12 then
+      frame_levitar = 1 - frame_levitar
+      temporizador_levitar = 0
+    end
+    sprite_actual = "bicho" + frame_levitar
+  end
+end
+
+end()
+
+
+
+// file: limites.ms
+function()
+iniciar_limites = function()
+  // 1. Hormaren posizioa (goian ezkerrean)
+  pared_x = 60
+  pared_y = 5
+  
+  // 2. Hormaren posizioa (behean eskuinean)
+  pared2_x = -67
+  pared2_y = -28
+end
+
+actualizar_limites = function()
+  // 1. Kanpoko mugak bicho-rentzat (320x208)
+  if bicho_x < -144 then bicho_x = -144 end
+  if bicho_x > 144 then bicho_x = 144 end
+  if bicho_y < -88 then bicho_y = -88 end
+  if bicho_y > 88 then bicho_y = 88 end
+  
+  // Errege Ogroaren 2. fasean ez dago hormarik (ez talkarik)!
+  if boss_aktibo and boss_mota == 5 and boss_fasea == 2 then return end
+  
+  // --- BICHO HORMEKIN ---
+  local dist_x = bicho_x - pared_x
+  local dist_y = bicho_y - pared_y
+  if abs(dist_x) < 24 and abs(dist_y) < 24 then
+    if abs(dist_x) > abs(dist_y) then
+      if dist_x > 0 then bicho_x = pared_x + 24 else bicho_x = pared_x - 24 end
+    else
+      if dist_y > 0 then bicho_y = pared_y + 24 else bicho_y = pared_y - 24 end
+    end
+  end
+  
+  local dist2_x = bicho_x - pared2_x
+  local dist2_y = bicho_y - pared2_y
+  if abs(dist2_x) < 24 and abs(dist2_y) < 24 then
+    if abs(dist2_x) > abs(dist2_y) then
+      if dist2_x > 0 then bicho_x = pared2_x + 24 else bicho_x = pared2_x - 24 end
+    else
+      if dist2_y > 0 then bicho_y = pared2_y + 24 else bicho_y = pared2_y - 24 end
+    end
+  end
+  
+  // --- DEVILBASICO GUZTIAK HORMEKIN ---
+  for d in lista_devil
+    // 1. Horma
+    local d_x = d.x - pared_x
+    local d_y = d.y - pared_y
+    if abs(d_x) < 24 and abs(d_y) < 24 then
+      if abs(d_x) > abs(d_y) then
+        if d_x > 0 then d.x = pared_x + 24 else d.x = pared_x - 24 end
+      else
+        if d_y > 0 then d.y = pared_y + 24 else d.y = pared_y - 24 end
+      end
+    end
+    // 2. Horma
+    local d2_x = d.x - pared2_x
+    local d2_y = d.y - pared2_y
+    if abs(d2_x) < 24 and abs(d2_y) < 24 then
+      if abs(d2_x) > abs(d2_y) then
+        if d2_x > 0 then d.x = pared2_x + 24 else d.x = pared2_x - 24 end
+      else
+        if d2_y > 0 then d.y = pared2_y + 24 else d.y = pared2_y - 24 end
+      end
+    end
+  end
+  
+  // --- OGRO GUZTIAK HORMEKIN ---
+  for o in lista_ogro
+    // 1. Horma
+    local o_x = o.x - pared_x
+    local o_y = o.y - pared_y
+    if abs(o_x) < 28 and abs(o_y) < 28 then
+      if abs(o_x) > abs(o_y) then
+        if o_x > 0 then o.x = pared_x + 28 else o.x = pared_x - 28 end
+      else
+        if o_y > 0 then o.y = pared_y + 28 else o.y = pared_y - 28 end
+      end
+    end
+    // 2. Horma
+    local o2_x = o.x - pared2_x
+    local o2_y = o.y - pared2_y
+    if abs(o2_x) < 28 and abs(o2_y) < 28 then
+      if abs(o2_x) > abs(o2_y) then
+        if o2_x > 0 then o.x = pared2_x + 28 else o.x = pared2_x - 28 end
+      else
+        if o2_y > 0 then o.y = pared2_y + 28 else o.y = pared2_y - 28 end
+      end
+    end
+  end
+end
+
+dibujar_pared = function()
+  if boss_aktibo and boss_mota == 5 and boss_fasea == 2 then return end
+  screen.drawSprite("pared", pared_x, pared_y, 32, 32)
+  screen.drawSprite("pared", pared2_x, pared2_y, 32, 32)
+end
+
+end()
+
+
+
+// file: mailak_eta_dendak.ms
+function()
+iniciar_mailak_eta_denda = function()
+  maila_aktuala = 1
+  dendan_gaude = false
+  denda_mezua = ""
+  denda_mezua_timer = 0
+  denda_itxaroten = false
+  denda_itxaron_timer = 0
+  
+  garaipen_pantaila = false
+  garaipen_itxaron_timer = 0
+  lista_garaipen_txinpartak = []
+  
+  modo_dios_denda = false
+  modo_dios_egoera = ""
+  modo_dios_timer = 0
+  bicho_modo_dios = false
+  
+  bicho_indarra = 1
+  prezio_indarra = 4
+  prezio_abiadura = 3
+  
+  respawn_aktibatuta = false
+  denda_respawn_aukeratuta = false
+  respawn_maila = 1
+  respawn_monedas = 0
+  respawn_indarra = 1
+  respawn_abiadura = 1.6
+  respawn_cooldown = 28
+  respawn_prezio_indarra = 4
+  respawn_prezio_abiadura = 3
+  
+  cargar_respawn_de_storage()
+  sortu_maila(maila_aktuala)
+end
+
+ireki_modo_dios_denda = function()
+  dendan_gaude = true
+  modo_dios_denda = true
+  modo_dios_egoera = "fusioa"
+  modo_dios_timer = 0
+  denda_mezua = ""
+end
+
+gorde_respawnpoint = function()
+  respawn_aktibatuta = true
+  respawn_maila = maila_aktuala + 1
+  respawn_monedas = monedas
+  respawn_indarra = bicho_indarra
+  respawn_abiadura = velocidad
+  respawn_cooldown = bicho_ataque_cooldown_max
+  respawn_prezio_indarra = prezio_indarra
+  respawn_prezio_abiadura = prezio_abiadura
+  guardar_respawn_en_storage()
+end
+
+kargatu_respawnpoint = function()
+  maila_aktuala = respawn_maila
+  monedas = respawn_monedas
+  bicho_indarra = respawn_indarra
+  velocidad = respawn_abiadura
+  bicho_ataque_cooldown_max = respawn_cooldown
+  prezio_indarra = respawn_prezio_indarra
+  prezio_abiadura = respawn_prezio_abiadura
+  
+  bicho_vida = bicho_vida_max
+  bicho_x = 0
+  bicho_y = 0
+  juego_terminado = false
+  dendan_gaude = false
+  denda_itxaroten = false
+  modo_dios_denda = false
+  garaipen_pantaila = false
+  sortu_maila(maila_aktuala)
+end
+
+sortu_maila = function(m)
+  lista_devil = []
+  lista_ogro = []
+  lista_sniper = []
+  lista_hegalari = []
+  lista_suicida = []
+  lista_bomber = []
+  lista_minidino = []
+  lista_minidino_arrastoa = []
+  lista_sua = []
+  lista_laba = []
+  lista_devilnobasico = []
+  lista_ogrotocho = []
+  lista_bonbak = []
+  lista_leherketak = []
+  lista_harriak = []
+  lista_objetos = []
+  lista_tirachinas_lurrean = []
+  bicho_munizioa = 0
+  boss_aktibo = false
+  
+  if m == 1 then
+    gehitu_devil(90, 40)
+  elsif m == 2 then
+    gehitu_devil(95, 50)
+    gehitu_devil(95, -50)
+  elsif m == 3 then
+    gehitu_devil(95, 50)
+    gehitu_ogro(-95, -45)
+  elsif m == 4 then
+    gehitu_devil(100, 55)
+    gehitu_devil(100, -55)
+    gehitu_ogro(-100, 55)
+    gehitu_ogro(-100, -55)
+  elsif m % 5 == 0 then
+    sortu_boss()
+  elsif m == 6 then
+    gehitu_hegalari(100, 50)
+    gehitu_sniper(-110, -50)
+  elsif m == 7 then
+    gehitu_hegalari(100, 55)
+    gehitu_hegalari(100, -55)
+    gehitu_sniper(-110, 0)
+  elsif m == 8 then
+    gehitu_hegalari(100, 55)
+    gehitu_hegalari(100, -55)
+    gehitu_sniper(-110, 0)
+    gehitu_ogro(95, 0)
+  elsif m == 9 then
+    gehitu_sniper(-115, 60)
+    gehitu_sniper(-115, -60)
+    gehitu_hegalari(105, 55)
+    gehitu_ogro(95, -55)
+    gehitu_devil(0, 75)
+  elsif m == 11 then
+    gehitu_bomber(-105, 65)
+    gehitu_suicida(0, 72)
+    gehitu_devil(-105, 60)
+    gehitu_devil(-105, -60)
+    gehitu_devil(105, 60)
+    gehitu_devil(105, -60)
+    gehitu_ogro(-115, 0)
+    gehitu_ogro(115, 0)
+  elsif m == 12 then
+    gehitu_bomber(105, 65)
+    gehitu_suicida(0, -72)
+    gehitu_ogro(-105, 55)
+    gehitu_ogro(-105, -55)
+    gehitu_ogro(105, -55)
+    gehitu_sniper(-120, 0)
+    gehitu_sniper(120, 55)
+    gehitu_devil(0, 72)
+    gehitu_devil(105, 0)
+  elsif m == 13 then
+    gehitu_bomber(-110, 65)
+    gehitu_bomber(110, -65)
+    gehitu_suicida(0, 72)
+    gehitu_hegalari(-105, 60)
+    gehitu_hegalari(105, 60)
+    gehitu_devil(-115, 0)
+    gehitu_devil(-105, -60)
+    gehitu_devil(105, -60)
+    gehitu_ogro(115, 0)
+    gehitu_ogro(-45, 55)
+  elsif m == 14 then
+    gehitu_bomber(-110, 65)
+    gehitu_bomber(110, 65)
+    gehitu_suicida(0, -72)
+    gehitu_sniper(-120, 60)
+    gehitu_sniper(-120, -60)
+    gehitu_hegalari(105, -55)
+    gehitu_hegalari(0, 72)
+    gehitu_ogro(-105, 0)
+    gehitu_ogro(105, 0)
+    gehitu_ogro(105, 55)
+    gehitu_devil(-55, 60)
+    gehitu_devil(55, -60)
+    gehitu_devil(-35, -60)
+  elsif m == 16 then
+    gehitu_minidino(105, 55)
+    gehitu_minidino(-105, -55)
+    gehitu_sua(0, 68)
+    gehitu_ogro(115, 0)
+    gehitu_ogro(-115, 0)
+    gehitu_hegalari(0, -70)
+    gehitu_devil(105, -55)
+    gehitu_devil(-105, 55)
+    gehitu_devil(-45, 60)
+    gehitu_devil(45, -60)
+  elsif m == 17 then
+    gehitu_minidino(105, 55)
+    gehitu_minidino(-105, -55)
+    gehitu_sua(-100, 65)
+    gehitu_sua(100, -65)
+    gehitu_ogro(115, 0)
+    gehitu_ogro(-115, 0)
+    gehitu_ogro(0, 70)
+    gehitu_hegalari(105, -55)
+    gehitu_hegalari(-105, 55)
+    gehitu_devil(45, 62)
+    gehitu_devil(-45, -62)
+    gehitu_devil(0, -72)
+    gehitu_sniper(-120, 45)
+  elsif m == 18 then
+    gehitu_minidino(105, 55)
+    gehitu_minidino(-105, 55)
+    gehitu_minidino(0, -68)
+    gehitu_sua(-105, -60)
+    gehitu_sua(105, -60)
+    gehitu_ogro(115, 0)
+    gehitu_ogro(-115, 0)
+    gehitu_ogro(-45, 62)
+    gehitu_ogro(45, 62)
+    gehitu_hegalari(115, 50)
+    gehitu_hegalari(-115, -45)
+    gehitu_hegalari(0, 72)
+    gehitu_devil(105, -45)
+    gehitu_devil(-105, 45)
+    gehitu_devil(35, -65)
+    gehitu_devil(-35, -65)
+    gehitu_bomber(0, 70)
+  elsif m == 19 then
+    gehitu_minidino(105, 55)
+    gehitu_minidino(-105, 55)
+    gehitu_minidino(105, -55)
+    gehitu_sua(-105, -60)
+    gehitu_sua(0, 70)
+    gehitu_ogro(-115, 0)
+    gehitu_ogro(115, 0)
+    gehitu_ogro(-45, 62)
+    gehitu_ogro(45, -62)
+    gehitu_hegalari(-110, 48)
+    gehitu_hegalari(110, 48)
+    gehitu_hegalari(0, -72)
+    gehitu_devil(-105, -45)
+    gehitu_devil(105, -45)
+    gehitu_devil(-45, -62)
+    gehitu_devil(45, 62)
+    gehitu_devil(0, 72)
+    gehitu_bomber(110, 65)
+    gehitu_suicida(0, -72)
+    gehitu_sniper(120, 0)
+  elsif m == 21 then
+    gehitu_devilnobasico(105, 55)
+    gehitu_devilnobasico(-105, -55)
+    gehitu_devilnobasico(105, -55)
+    gehitu_ogrotocho(-115, 0)
+  elsif m == 22 then
+    gehitu_devilnobasico(105, 55)
+    gehitu_devilnobasico(-105, 55)
+    gehitu_devilnobasico(105, -55)
+    gehitu_devilnobasico(-105, -55)
+    gehitu_ogrotocho(-115, 0)
+    gehitu_ogrotocho(115, 0)
+    gehitu_sua(0, 70)
+    gehitu_minidino(-45, -65)
+    gehitu_minidino(45, 65)
+  elsif m == 23 then
+    gehitu_devil(-45, 65)
+    gehitu_ogro(45, 65)
+    gehitu_sniper(-120, 45)
+    gehitu_hegalari(115, 50)
+    gehitu_suicida(0, -72)
+    gehitu_bomber(0, 72)
+    gehitu_minidino(-105, -55)
+    gehitu_sua(105, -55)
+    gehitu_devilnobasico(115, 0)
+    gehitu_ogrotocho(-115, 0)
+  elsif m >= 24 then
+    gehitu_devilnobasico(105, 55)
+    gehitu_devilnobasico(-105, 55)
+    gehitu_devilnobasico(105, -55)
+    gehitu_devilnobasico(-105, -55)
+    gehitu_ogrotocho(-115, 0)
+    gehitu_ogrotocho(115, 0)
+    gehitu_ogrotocho(0, 72)
+    gehitu_sua(-100, 65)
+    gehitu_sua(100, -65)
+    gehitu_minidino(-45, 65)
+    gehitu_minidino(45, -65)
+    gehitu_bomber(-110, -65)
+    gehitu_bomber(110, 65)
+    gehitu_suicida(0, -72)
+    gehitu_sniper(-120, 45)
+    gehitu_sniper(120, -45)
+    gehitu_hegalari(-45, -65)
+    gehitu_hegalari(45, 65)
+    gehitu_ogro(-35, 65)
+    gehitu_devil(35, -65)
+    gehitu_devil(0, 72)
+  end
+end
+
+actualizar_mailak_eta_denda = function()
+  if garaipen_pantaila then
+    for i = lista_garaipen_txinpartak.length - 1 to 0 by -1
+      local t = lista_garaipen_txinpartak[i]
+      t.x += t.vx
+      t.y += t.vy
+      t.timer -= 1
+      if t.timer <= 0 then
+        lista_garaipen_txinpartak.removeAt(i)
+      end
+    end
+    if random.next() < 0.45 then
+      local txp = object
+        x = (random.next() - 0.5) * 300
+        y = 104
+        vx = (random.next() - 0.5) * 0.6
+        vy = -0.7 - random.next() * 0.9
+        timer = 160
+      end
+      lista_garaipen_txinpartak.push(txp)
+    end
+    
+    if mouse.press then
+      if abs(mouse.x - 0) < 85 and abs(mouse.y - (-72)) < 16 then
+        init()
+      end
+    end
+    return
+  end
+
+  if jokoa_irabazita and not boss_aktibo then
+    if garaipen_itxaron_timer == 0 then
+      garaipen_itxaron_timer = 360
+    else
+      garaipen_itxaron_timer -= 1
+      if garaipen_itxaron_timer <= 0 then
+        garaipen_pantaila = true
+        dendan_gaude = true
+        lista_garaipen_txinpartak = []
+        soinua_garaipena()
+      end
+    end
+    return
+  end
+
+  if not dendan_gaude then
+    if lista_devil.length == 0 and lista_ogro.length == 0 and lista_sniper.length == 0 and lista_hegalari.length == 0 and lista_suicida.length == 0 and lista_bomber.length == 0 and lista_minidino.length == 0 and lista_sua.length == 0 and lista_devilnobasico.length == 0 and lista_ogrotocho.length == 0 and not boss_aktibo then
+      if not denda_itxaroten then
+        denda_itxaroten = true
+        denda_itxaron_timer = 240
+      else
+        denda_itxaron_timer -= 1
+        if denda_itxaron_timer <= 0 then
+          denda_itxaroten = false
+          dendan_gaude = true
+          denda_mezua = txt("gordeta")
+          denda_mezua_timer = 75
+          gorde_respawnpoint()
+        end
+      end
+    end
+    return
+  end
+
+  if modo_dios_denda then
+    modo_dios_timer += 1
+    if modo_dios_egoera == "fusioa" then
+      if modo_dios_timer > 35 and (modo_dios_timer % 4 == 0) then
+        local p = (modo_dios_timer - 35) / 50
+        if p > 1 then p = 1 end
+        soinua_modo_dios_fusioa(p)
+      end
+      if modo_dios_timer >= 85 then
+        modo_dios_egoera = "prest"
+        modo_dios_timer = 0
+      end
+    elsif modo_dios_egoera == "prest" then
+      if mouse.press then
+        if abs(mouse.x) < 105 and abs(mouse.y - 8) < 32 then
+          modo_dios_egoera = "aktibatzen"
+          modo_dios_timer = 0
+          bicho_modo_dios = true
+          soinua_modo_dios_laser()
+          desbloquear_bestiario("bicho_dios")
+          bicho_vida_max = 200
+          bicho_vida = 200
+          bicho_indarra += 2
+velocidad += 0.5
+bicho_ataque_cooldown_max -= 4
+if bicho_ataque_cooldown_max < 6 then bicho_ataque_cooldown_max = 6 end
+end
+end
+elsif modo_dios_egoera == "aktibatzen" then
+if modo_dios_timer >= 85 then
+modo_dios_denda = false
+dendan_gaude = false
+bicho_x = 0
+bicho_y = -45
+end
+end
+return
+end
+if denda_mezua_timer > 0 then
+denda_mezua_timer -= 1
+else
+denda_mezua = ""
+end
+if mouse.press then
+if abs(mouse.x - (-75)) < 45 and abs(mouse.y - 12) < 20 then
+if monedas >= 2 and bicho_vida < bicho_vida_max then
+monedas -= 2
+bicho_vida += 40
+if bicho_vida > bicho_vida_max then bicho_vida = bicho_vida_max end
+soinua_erosi()
+denda_mezua = txt("msg_curado")
+denda_mezua_timer = 60
+else
+soinua_errorea()
+denda_mezua = txt("msg_sin_curar")
+denda_mezua_timer = 60
+end
+end
+if abs(mouse.x - 0) < 45 and abs(mouse.y - 12) < 20 then
+if monedas >= prezio_indarra then
+monedas -= prezio_indarra
+bicho_indarra += 1
+prezio_indarra = prezio_indarra * 2
+soinua_erosi()
+denda_mezua = txt("msg_fuerza")
+denda_mezua_timer = 60
+else
+soinua_errorea()
+denda_mezua = txt("msg_sin_monedas")
+denda_mezua_timer = 60
+end
+end
+if abs(mouse.x - 75) < 45 and abs(mouse.y - 12) < 20 then
+if monedas >= prezio_abiadura then
+monedas -= prezio_abiadura
+velocidad += 0.4
+bicho_ataque_cooldown_max -= 6
+if bicho_ataque_cooldown_max < 6 then bicho_ataque_cooldown_max = 6 end
+prezio_abiadura = prezio_abiadura * 2
+soinua_erosi()
+denda_mezua = txt("msg_velocidad")
+denda_mezua_timer = 60
+else
+soinua_errorea()
+denda_mezua = txt("msg_sin_monedas")
+denda_mezua_timer = 60
+end
+end
+if abs(mouse.x - 0) < 75 and abs(mouse.y - (-68)) < 15 then
+soinua_txanpona()
+gorde_respawnpoint()
+maila_aktuala += 1
+dendan_gaude = false
+bicho_x = 0
+bicho_y = 0
+sortu_maila(maila_aktuala)
+end
+end
+end
+dibujar_mailak_eta_denda = function()
+if garaipen_pantaila then
+screen.fillRect(0, 0, 320, 208, "rgba(10, 12, 18, 0.94)")
+for t in lista_garaipen_txinpartak
+screen.fillRect(t.x, t.y, 3, 3, "rgb(255, 225, 65)")
+screen.fillRect(t.x + 1, t.y + 1, 1, 1, "rgb(255, 255, 220)")
+end
+local pultsu = sin(system.time() / 160) * 1.5
+screen.drawRect(0, 0, 304, 192, "rgb(255, 210, 60)")
+screen.drawRect(0, 0, 298, 186, "rgba(255, 240, 150, 0.45)")
+local txapeldun_spr = "bicho0"
+if bicho_modo_dios then txapeldun_spr = "dios0" end
+screen.fillRound(0, 66, 28, 10, "rgba(255, 225, 60, 0.45)")
+screen.drawSprite(txapeldun_spr, 0, 76 + pultsu, 34, 34)
+screen.drawText(txt("victoria"), 0, 38, 15, "rgb(255, 230, 75)")
+screen.drawSprite("coin0", -24, 15, 14, 14)
+screen.drawText("x " + monedas, 4, 15, 11, "rgb(255, 235, 120)")
+screen.drawText("If you want more say me on", 0, -10, 9, "rgb(220, 225, 235)")
+screen.fillRect(0, -28, 220, 18, "rgba(255, 45, 45, 0.18)")
+screen.drawRect(0, -28, 220, 18, "rgba(255, 90, 90, 0.7)")
+screen.drawText("youtube.com", 0, -28, 9, "rgb(255, 110, 110)")
+screen.fillRect(0, -72, 165, 24, "rgb(40, 160, 80)")
+screen.drawRect(0, -72, 165, 24, "rgb(255, 255, 255)")
+screen.drawText(txt("menu_inicio"), 0, -72, 10, "rgb(255, 255, 255)")
+return
+end
+screen.drawText(txt("nivel"), 0, 90, 12, "rgb(255, 255, 255)")
+if jokoa_irabazita and not boss_aktibo and garaipen_itxaron_timer > 0 then
+screen.drawText(txt("espera_victoria"), 0, 72, 8, "rgb(255, 230, 80)")
+return
+end
+if denda_itxaroten then
+screen.drawText(txt("espera_tienda"), 0, 72, 9, "rgb(255, 230, 100)")
+end
+if not dendan_gaude then return end
+if modo_dios_denda then
+screen.fillRect(0, 0, 320, 208, "rgba(0, 0, 0, 0.88)")
+if modo_dios_egoera == "fusioa" then
+local t = 0
+if modo_dios_timer > 35 then
+t = (modo_dios_timer - 35) / 50
+if t > 1 then t = 1 end
+end
+local ezker_x = -75 * (1 - t)
+local eskuin_x = 75 * (1 - t)
+local dardara = 0
+if t > 0.2 then
+dardara = (random.next() - 0.5) * (t * 6)
+end
+if t > 0 then
+screen.drawText("BOTEREAK ELKARTZEN...", 0, 72, 13, "rgb(255, 230, 90)")
+else
+screen.drawText("DENDA - 1. FASEA OSATUTA!", 0, 72, 13, "rgb(100, 255, 150)")
+end
+screen.fillRect(ezker_x + dardara, 12, 68, 42, "rgb(35, 65, 45)")
+screen.drawRect(ezker_x + dardara, 12, 68, 42, "rgb(120, 255, 150)")
+screen.drawSprite("pocion0", ezker_x + dardara, 20, 16, 16)
+screen.drawText(txt("curar"), ezker_x + dardara, 4, 8, "rgb(255, 255, 255)")
+screen.drawText(txt("monedas_2"), ezker_x + dardara, -6, 8, "rgb(255, 225, 80)")
+screen.fillRect(eskuin_x - dardara, 12, 68, 42, "rgb(35, 50, 75)")
+screen.drawRect(eskuin_x - dardara, 12, 68, 42, "rgb(120, 180, 255)")
+screen.drawSprite("bicho0", eskuin_x - dardara, 20, 18, 18)
+screen.drawText(txt("velocidad"), eskuin_x - dardara, 4, 8, "rgb(255, 255, 255)")
+screen.drawText(prezio_abiadura + " " + txt("monedas_word"), eskuin_x - dardara, -6, 8, "rgb(255, 225, 80)")
+screen.fillRect(dardara, 12, 68, 42, "rgb(65, 40, 40)")
+screen.drawRect(dardara, 12, 68, 42, "rgb(255, 120, 120)")
+screen.drawSprite("sprite_3", dardara, 20, 18, 18)
+screen.drawText(txt("fuerza"), dardara, 4, 8, "rgb(255, 255, 255)")
+screen.drawText(prezio_indarra + " " + txt("monedas_word"), dardara, -6, 8, "rgb(255, 225, 80)")
+if t > 0.4 then
+screen.fillRound(0, 12, (t - 0.4) * 260, (t - 0.4) * 120, "rgba(255, 235, 120, " + ((t - 0.4) * 1.1) + ")")
+end
+elsif modo_dios_egoera == "prest" then
+local pultsu = sin(system.time() / 110) * 3
+for k = 0 to 7
+local ang = (system.time() / 22) + (k * 45)
+screen.drawLine(0, 8, cosd(ang) * 115, 8 + sind(ang) * 58, "rgba(255, 215, 60, 0.3)")
+end
+screen.drawText("BOTERE GORENA ESNATU DA!", 0, 74, 13, "rgb(255, 235, 90)")
+screen.fillRect(0, 8, 196 + pultsu, 58 + pultsu, "rgb(55, 42, 12)")
+screen.drawRect(0, 8, 196 + pultsu, 58 + pultsu, "rgb(255, 225, 70)")
+screen.drawRect(0, 8, 188 + pultsu, 50 + pultsu, "rgb(255, 255, 200)")
+screen.drawSprite("pocion0", -58, 22, 16, 16)
+screen.drawSprite("sprite_3", 0, 22, 18, 18)
+screen.drawSprite("bicho0", 58, 22, 18, 18)
+screen.drawText("MODO DIOS!", 0, 2, 14, "rgb(255, 235, 80)")
+screen.drawText("200 HP + INDARRA + ABIADURA (DOAN!)", 0, -13, 8, "rgb(255, 255, 255)")
+screen.drawText("Egin klik aktibatzeko!", 0, -48, 10, "rgb(130, 255, 160)")
+elsif modo_dios_egoera == "aktibatzen" then
+local r = modo_dios_timer * 4.5
+screen.fillRound(0, 0, r * 2, r * 2, "rgba(255, 240, 140, 0.35)")
+screen.drawRound(0, 0, r * 2, r * 2, "rgb(255, 230, 80)")
+for k = 0 to 11
+local ang = (modo_dios_timer * 5) + (k * 30)
+screen.drawLine(0, 0, cosd(ang) * 200, sind(ang) * 200, "rgba(255, 245, 160, 0.7)")
+end
+screen.drawText("MODO DIOS AKTIBATUTA!", 0, 22, 14, "rgb(255, 240, 90)")
+screen.drawText("BIZITZA: 200 / 200 HP", 0, 0, 12, "rgb(120, 255, 150)")
+screen.drawText("PREST AZKEN BORROKARAKO!", 0, -22, 9, "rgb(255, 255, 255)")
+end
+return
+end
+screen.fillRect(0, 0, 320, 208, "rgba(0, 0, 0, 0.85)")
+screen.drawText(txt("tienda_titulo"), 0, 72, 11, "rgb(100, 255, 150)")
+screen.drawSprite("coin0", -20, 52, 14, 14)
+screen.drawText("x " + monedas, 5, 52, 12, "rgb(255, 225, 80)")
+screen.fillRect(-75, 12, 68, 42, "rgb(35, 65, 45)")
+screen.drawRect(-75, 12, 68, 42, "rgb(120, 255, 150)")
+screen.drawSprite("pocion0", -75, 20, 16, 16)
+screen.drawText(txt("curar"), -75, 4, 8, "rgb(255, 255, 255)")
+screen.drawText(txt("monedas_2"), -75, -6, 8, "rgb(255, 225, 80)")
+screen.fillRect(0, 12, 68, 42, "rgb(65, 40, 40)")
+screen.drawRect(0, 12, 68, 42, "rgb(255, 120, 120)")
+screen.drawSprite("sprite_3", 0, 20, 18, 18)
+screen.drawText(txt("fuerza"), 0, 4, 8, "rgb(255, 255, 255)")
+screen.drawText(prezio_indarra + " " + txt("monedas_word"), 0, -6, 8, "rgb(255, 225, 80)")
+screen.fillRect(75, 12, 68, 42, "rgb(35, 50, 75)")
+screen.drawRect(75, 12, 68, 42, "rgb(120, 180, 255)")
+screen.drawSprite("bicho0", 75, 20, 18, 18)
+screen.drawText(txt("velocidad"), 75, 4, 8, "rgb(255, 255, 255)")
+screen.drawText(prezio_abiadura + " " + txt("monedas_word"), 75, -6, 8, "rgb(255, 225, 80)")
+if denda_mezua != "" then
+screen.drawText(denda_mezua, 0, -24, 8, "rgb(255, 220, 100)")
+end
+screen.fillRect(0, -68, 150, 24, "rgb(40, 160, 80)")
+screen.drawRect(0, -68, 150, 24, "rgb(255, 255, 255)")
+screen.drawText(txt("ir_nivel"), 0, -68, 10, "rgb(255, 255, 255)")
+end
+end()
+
+
+
+// file: main.ms
+function()
+sortu_bicho_horia = function()
+end
+
+init = function()
+  bicho_modo_dios = false
+  lista_dios_txinpartak = []
+  
+  iniciar_guardado_y_idiomas()
+  iniciar_soinuak()
+  iniciar_kurtsorea()
+  iniciar_bestiario()
+  iniciar_menu()
+  iniciar_movimiento_y_ataque()
+  iniciar_levitar()
+  iniciar_limites()
+  iniciar_enemigo()
+  iniciar_ogro()
+  iniciar_sniper()
+  iniciar_hegalaria()
+  iniciar_suicida()
+  iniciar_bomber()
+  iniciar_minidino()
+  iniciar_sua()
+  iniciar_devilnobasico()
+  iniciar_ogrotocho()
+  iniciar_boss()
+  iniciar_vida()
+  iniciar_objetos()
+  iniciar_mailak_eta_denda()
+end
+
+update = function()
+  actualizar_musika()
+  actualizar_kurtsorea()
+  if en_bestiario then
+    actualizar_bestiario()
+  elsif en_menu then
+    actualizar_menu()
+  else
+    actualizar_vida()
+    actualizar_mailak_eta_denda()
+    if not juego_terminado and not dendan_gaude then
+      detectar_bestiario_en_partida()
+      actualizar_movimiento_y_ataque()
+      actualizar_limites()
+      actualizar_levitar()
+      actualizar_enemigo()
+      actualizar_ogro()
+      actualizar_sniper()
+      actualizar_hegalaria()
+      actualizar_suicida()
+      actualizar_bomber()
+      actualizar_minidino()
+      actualizar_sua()
+      actualizar_devilnobasico()
+      actualizar_ogrotocho()
+      actualizar_boss()
+      actualizar_objetos()
+      
+      for i = lista_dios_txinpartak.length - 1 to 0 by -1
+        local t = lista_dios_txinpartak[i]
+        t.x += t.vx
+        t.y += t.vy
+        t.timer -= 1
+        if t.timer <= 0 then
+          lista_dios_txinpartak.removeAt(i)
+        end
+      end
+      if bicho_modo_dios and random.next() < 0.4 then
+        local txp = object
+          x = bicho_x + (random.next() - 0.5) * 18
+          y = bicho_y - 10 + (random.next() - 0.5) * 14
+          vx = (random.next() - 0.5) * 0.6
+          vy = 0.8 + random.next() * 0.9
+          timer = 18
+        end
+        lista_dios_txinpartak.push(txp)
+      end
+    end
+  end
+  dibujar_kurtsorea()
+end
+
+draw = function()
+  screen.clear()
+  if en_bestiario then
+    dibujar_bestiario()
+  elsif en_menu then
+    dibujar_menu()
+  elsif boss_aktibo and boss_mota == 3 and boss_egoera == "mordisco" and not juego_terminado then
+    dibujar_escena_mordisco()
+    dibujar_vida()
+    dibujar_mailak_eta_denda()
+  else
+    dibujar_mapa()
+    if not (boss_aktibo and boss_mota == 5 and boss_fasea == 2) then
+      dibujar_pared()
+    end
+    dibujar_objetos()
+    dibujar_sua()
+    dibujar_minidino()
+    dibujar_boss()
+    dibujar_enemigo()
+    dibujar_devilnobasico()
+    dibujar_ogro()
+    dibujar_ogrotocho()
+    dibujar_sniper()
+    dibujar_suicida()
+    if bicho_modo_dios then
+      screen.fillRound(bicho_x, bicho_y - 11, 20, 8, "rgba(255, 225, 60, 0.5)")
+    end
+    if bicho_invulnerable == 0 or (bicho_invulnerable % 6 < 3) then
+      screen.setDrawScale(direccion, 1)
+      local marrazteko_sprite = sprite_actual
+      if bicho_modo_dios then
+        if sprite_actual == "bicho0" then
+          marrazteko_sprite = "dios0"
+        elsif sprite_actual == "bicho1" then
+          marrazteko_sprite = "dios1"
+        elsif sprite_actual == "sprite_2" then
+          marrazteko_sprite = "dios2"
+        elsif sprite_actual == "sprite_3" then
+          marrazteko_sprite = "dios3"
+        end
+      end
+      screen.drawSprite(marrazteko_sprite, bicho_x, bicho_y, 32, 32)
+      screen.setDrawScale(1, 1)
+    end
+    for t in lista_dios_txinpartak
+      screen.fillRect(t.x, t.y, 2, 2, "rgb(255, 240, 80)")
+    end
+    dibujar_hegalaria()
+    dibujar_bomber()
+    dibujar_vida()
+    dibujar_mailak_eta_denda()
+  end
+  dibujar_kurtsorea()
+end
+end()
+
+
+
+// file: mapa.ms
+function()
+dibujar_mapa = function()
+  // Dibuja el mapa llamado "map"
+  screen.drawMap("map", 0, 0, 320, 208)
+end
+
+end()
+
+
+
+// file: menu.ms
+function()
+iniciar_menu = function()
+  en_menu = true
+  anim_menu = 0
+  boton_hover = false
+  boton_cont_hover = false
+  boton_best_hover = false
+  boton_lang_hover = false
+  boton_snd_hover = false
+end
+
+actualizar_menu = function()
+  anim_menu += 1
+  
+  local btn_y = -18
+  if respawn_aktibatuta then btn_y = -6 end
+  
+  if abs(mouse.x - 0) < 62 and abs(mouse.y - btn_y) < 12 then
+    boton_hover = true
+    if mouse.press then
+      en_menu = false
+      soinua_botoia()
+      hasi_borroka_musika()
+    end
+  else
+    boton_hover = false
+  end
+  
+  if respawn_aktibatuta then
+    if abs(mouse.x - 0) < 75 and abs(mouse.y - (-34)) < 12 then
+      boton_cont_hover = true
+      if mouse.press then
+        en_menu = false
+        soinua_botoia()
+        kargatu_respawnpoint()
+        hasi_borroka_musika()
+      end
+    else
+      boton_cont_hover = false
+    end
+  end
+  
+  if abs(mouse.x - (-115)) < 28 and abs(mouse.y - (-55)) < 24 then
+    boton_best_hover = true
+    if mouse.press then
+      abrir_bestiario_animado()
+    end
+  else
+    boton_best_hover = false
+  end
+  
+  if abs(mouse.x - 102) < 52 and abs(mouse.y - 88) < 11 then
+    boton_lang_hover = true
+    if mouse.press then
+      cambiar_idioma()
+      soinua_botoia()
+    end
+  else
+    boton_lang_hover = false
+  end
+  
+  // Soinua ON/OFF botoia goian ezkerrean
+  if abs(mouse.x - (-118)) < 34 and abs(mouse.y - 88) < 11 then
+    boton_snd_hover = true
+    if mouse.press then
+      aldatu_soinua()
+    end
+  else
+    boton_snd_hover = false
+  end
+  
+  if keyboard.press.ENTER or keyboard.press.SPACE then
+    en_menu = false
+    soinua_botoia()
+    hasi_borroka_musika()
+  end
+end
+
+dibujar_menu = function()
+  dibujar_mapa()
+  screen.fillRect(0, 0, 320, 208, "rgba(0, 0, 0, 0.58)")
+  
+  local flotar = sind(anim_menu * 4) * 3
+  screen.drawSprite("bicho0", -90, 32 + flotar, 36, 36)
+  screen.drawSprite("ogro0", 90, 32 - flotar, 42, 42)
+  
+  screen.drawText("DEABRU ARENA", 0, 52, 22, "rgb(80, 255, 160)")
+  screen.drawText(txt("controles"), 0, -86, 8, "rgb(200, 220, 210)")
+  
+  // Soinu botoia goian ezkerrean
+  if boton_snd_hover then
+    screen.fillRect(-118, 88, 66, 18, "rgb(70, 90, 130)")
+  else
+    screen.fillRect(-118, 88, 64, 17, "rgb(35, 45, 70)")
+  end
+  screen.drawRect(-118, 88, 64, 17, "rgb(170, 200, 255)")
+  if soinua_aktibo then
+    screen.drawText("SFX: ON", -118, 88, 7, "rgb(110, 255, 150)")
+  else
+    screen.drawText("SFX: OFF", -118, 88, 7, "rgb(255, 110, 110)")
+  end
+  
+  // Hizkuntza botoia goian eskuinean
+  if boton_lang_hover then
+    screen.fillRect(102, 88, 102, 18, "rgb(70, 90, 130)")
+  else
+    screen.fillRect(102, 88, 100, 17, "rgb(35, 45, 70)")
+  end
+  screen.drawRect(102, 88, 100, 17, "rgb(170, 200, 255)")
+  screen.drawText(txt("idioma_nombre"), 102, 88, 7, "rgb(255, 255, 255)")
+  
+  local btn_y = -18
+  if respawn_aktibatuta then btn_y = -6 end
+  
+  if boton_hover then
+    screen.fillRect(0, btn_y, 126, 24, "rgb(60, 220, 110)")
+    screen.drawRect(0, btn_y, 126, 24, "rgb(255, 255, 255)")
+    screen.drawText(txt("jugar"), 0, btn_y, 10, "rgb(10, 30, 15)")
+  else
+    screen.fillRect(0, btn_y, 122, 22, "rgb(30, 150, 75)")
+    screen.drawRect(0, btn_y, 122, 22, "rgb(180, 255, 200)")
+    screen.drawText(txt("jugar"), 0, btn_y, 9, "rgb(255, 255, 255)")
+  end
+  
+  if respawn_aktibatuta then
+    if boton_cont_hover then
+      screen.fillRect(0, -34, 152, 22, "rgb(255, 215, 70)")
+      screen.drawRect(0, -34, 152, 22, "rgb(255, 255, 255)")
+      screen.drawText(txt("continuar"), 0, -34, 9, "rgb(30, 20, 0)")
+    else
+      screen.fillRect(0, -34, 148, 20, "rgb(180, 130, 30)")
+      screen.drawRect(0, -34, 148, 20, "rgb(255, 230, 140)")
+      screen.drawText(txt("continuar"), 0, -34, 8, "rgb(255, 255, 255)")
+    end
+  end
+  
+  local tam_libro = 36
+  if boton_best_hover then tam_libro = 42 end
+  screen.drawSprite("bestiario0", -115, -50 + flotar * 0.5, tam_libro, tam_libro)
+  screen.drawText(txt("bestiario"), -115, -72, 7, "rgb(210, 170, 255)")
+end
+end()
+
+
+
+// file: minidino.ms
+function()
+iniciar_minidino = function()
+  lista_minidino = []
+  lista_minidino_arrastoa = []
+end
+
+gehitu_minidino = function(px, py)
+  local d = object
+    x = px
+    y = py
+    vida = 10
+    golpeado = 0
+    egoera = "lurpean"
+    timer = 60 + random.next() * 70
+    frame = 0
+    indice = 0
+    anim_timer = 0
+    dir_x = -1
+    cooldown = 0
+    saihes_x = 1
+    saihes_y = 1
+  end
+  lista_minidino.push(d)
+end
+
+horma_barrukoa_minidino = function(px, py)
+  if abs(px - 60) < 20 and abs(py - 5) < 30 then return true end
+  if abs(px - (-67)) < 20 and abs(py - (-28)) < 30 then return true end
+  return false
+end
+
+actualizar_minidino = function()
+  for i = lista_minidino_arrastoa.length - 1 to 0 by -1
+    local a = lista_minidino_arrastoa[i]
+    a.timer -= 1
+    if a.timer <= 0 then
+      lista_minidino_arrastoa.removeAt(i)
+    end
+  end
+
+  for i = lista_minidino.length - 1 to 0 by -1
+    local d = lista_minidino[i]
+    local dx = bicho_x - d.x
+    local dy = bicho_y - d.y
+    local dist = sqrt(dx * dx + dy * dy)
+    
+    if d.cooldown > 0 then d.cooldown -= 1 end
+    
+    if d.egoera == "lurpean" then
+      local ang = atan2d(dy, dx)
+      local vx = cosd(ang) * 1.65
+      local vy = sind(ang) * 1.65
+      local nx = d.x + vx
+      local ny = d.y + vy
+      
+      if not horma_barrukoa_minidino(nx, ny) then
+        if abs(nx) < 138 then d.x = nx end
+        if abs(ny) < 80 then d.y = ny end
+      else
+        if abs(dy) > 6 then
+          if dy < 0 then d.saihes_y = -1 else d.saihes_y = 1 end
+        end
+        if not horma_barrukoa_minidino(d.x, d.y + d.saihes_y * 1.65) then
+          d.y += d.saihes_y * 1.65
+        else
+          d.saihes_y = -d.saihes_y
+        end
+      end
+      
+      d.timer -= 1
+      if d.timer % 3 == 0 then
+        local a = object
+          x = d.x
+          y = d.y - 5
+          timer = 35
+        end
+        lista_minidino_arrastoa.push(a)
+      end
+      
+      if (d.timer <= 0 or dist < 18) and not horma_barrukoa_minidino(d.x, d.y) then
+        d.egoera = "prestatu"
+        d.timer = 32
+      end
+      
+    elsif d.egoera == "prestatu" then
+      d.timer -= 1
+      if d.timer <= 0 then
+        d.egoera = "ateratzen"
+        d.timer = 18
+        d.frame = 4
+        if dx < 0 then d.dir_x = 1 else d.dir_x = -1 end
+        if dist < 22 and bicho_invulnerable == 0 then
+          bicho_vida -= 14
+          bicho_invulnerable = 40
+          local ang_b = atan2d(dy, dx)
+          local bx = bicho_x + cosd(ang_b) * 22
+          local by_pos = bicho_y + sind(ang_b) * 22
+          if abs(bx) < 140 then bicho_x = bx end
+          if abs(by_pos) < 82 then bicho_y = by_pos end
+          if bicho_vida <= 0 then
+            bicho_vida = 0
+            juego_terminado = true
+          end
+        end
+      end
+      
+    elsif d.egoera == "ateratzen" then
+      d.frame = 4
+      d.timer -= 1
+      if d.timer <= 0 then
+        d.egoera = "jarraitu"
+        d.timer = 135
+        d.frame = 0
+      end
+      
+    elsif d.egoera == "jarraitu" then
+      if dx < 0 then d.dir_x = 1 else d.dir_x = -1 end
+      d.timer -= 1
+      
+      if d.timer <= 0 then
+        d.egoera = "lurperatzen"
+        d.timer = 30
+        d.frame = 4
+      elsif dist > 18 then
+        local ang = atan2d(dy, dx)
+        local vx = cosd(ang) * 1.25
+        local vy = sind(ang) * 1.25
+        local bloq_x = horma_barrukoa_minidino(d.x + vx, d.y)
+        local bloq_y = horma_barrukoa_minidino(d.x, d.y + vy)
+        
+        if not bloq_x and not bloq_y then
+          d.x += vx
+          d.y += vy
+        elsif bloq_x then
+          if abs(dy) > 6 then
+            if dy < 0 then d.saihes_y = -1 else d.saihes_y = 1 end
+          end
+          d.y += d.saihes_y * 1.25
+        elsif bloq_y then
+          if abs(dx) > 6 then
+            if dx < 0 then d.saihes_x = -1 else d.saihes_x = 1 end
+          end
+          d.x += d.saihes_x * 1.25
+        end
+        
+        if d.x < -138 then d.x = -138 end
+        if d.x > 138 then d.x = 138 end
+        if d.y < -80 then d.y = -80 end
+        if d.y > 80 then d.y = 80 end
+        
+        d.anim_timer += 1
+        if d.anim_timer >= 7 then
+          d.indice = (d.indice + 1) % 4
+          if d.indice == 0 then d.frame = 0 end
+          if d.indice == 1 then d.frame = 1 end
+          if d.indice == 2 then d.frame = 0 end
+          if d.indice == 3 then d.frame = 2 end
+          d.anim_timer = 0
+        end
+      else
+        if d.cooldown == 0 and bicho_invulnerable == 0 then
+          d.egoera = "erasoa"
+          d.timer = 18
+          d.frame = 3
+          d.cooldown = 55
+          if not atacando then
+            bicho_vida -= 14
+            bicho_invulnerable = 40
+            local ang_b = atan2d(dy, dx)
+            local bx = bicho_x + cosd(ang_b) * 20
+            local by_pos = bicho_y + sind(ang_b) * 20
+            if abs(bx) < 140 then bicho_x = bx end
+            if abs(by_pos) < 82 then bicho_y = by_pos end
+            if bicho_vida <= 0 then
+              bicho_vida = 0
+              juego_terminado = true
+            end
+          end
+        else
+          d.frame = 0
+        end
+      end
+      
+    elsif d.egoera == "erasoa" then
+      d.frame = 3
+      d.timer -= 1
+      if d.timer <= 0 then
+        d.egoera = "lurperatzen"
+        d.timer = 30
+        d.frame = 4
+      end
+      
+    elsif d.egoera == "lurperatzen" then
+      d.frame = 4
+      d.timer -= 1
+      if d.timer <= 0 then
+        d.egoera = "lurpean"
+        d.timer = 95 + random.next() * 45
+      end
+    end
+    
+    // Kolpeak jaso (lurpean ez dagoenean bakarrik)
+    if d.golpeado > 0 then
+      d.golpeado -= 1
+    elsif d.egoera != "lurpean" and d.egoera != "prestatu" and atacando and temporizador_ataque >= 8 and dist < 28 then
+      d.vida -= bicho_indarra
+      d.golpeado = 14
+      local ang_k = atan2d(d.y - bicho_y, d.x - bicho_x)
+      local kx = d.x + cosd(ang_k) * 14
+      local ky = d.y + sind(ang_k) * 14
+      if not horma_barrukoa_minidino(kx, ky) and abs(kx) < 138 and abs(ky) < 80 then
+        d.x = kx
+        d.y = ky
+      end
+      if d.vida <= 0 then
+        soltar_recompensa(d.x, d.y)
+        lista_minidino.removeAt(i)
+      end
+    end
+  end
+end
+
+dibujar_minidino = function()
+  for a in lista_minidino_arrastoa
+    local tam = 8
+    if a.timer < 10 then tam = 5 end
+    screen.fillRect(a.x, a.y - 1, tam + 2, tam - 1, "rgb(72, 46, 26)")
+    screen.fillRect(a.x, a.y, tam, tam - 2, "rgb(112, 74, 42)")
+  end
+
+  for d in lista_minidino
+    if d.egoera == "lurpean" or d.egoera == "prestatu" then
+      local px = d.x
+      local py = d.y - 4
+      if d.egoera == "prestatu" then
+        px += (random.next() - 0.5) * 3
+        screen.fillRound(d.x, d.y - 2, 34, 22, "rgba(255, 45, 45, 0.28)")
+        screen.drawRound(d.x, d.y - 2, 34, 22, "rgba(255, 90, 90, 0.85)")
+      end
+      screen.fillRect(px, py - 2, 14, 4, "rgb(68, 42, 22)")
+      screen.fillRect(px, py, 12, 5, "rgb(115, 76, 42)")
+      screen.fillRect(px, py + 2, 8, 3, "rgb(155, 106, 62)")
+    else
+      screen.fillRound(d.x, d.y - 10, 24, 8, "rgba(0, 0, 0, 0.38)")
+      if d.golpeado == 0 or (d.golpeado % 4 < 2) then
+        screen.setDrawScale(d.dir_x, 1)
+        screen.drawSprite("dinosaurio" + d.frame, d.x, d.y, 34, 34)
+        screen.setDrawScale(1, 1)
+      end
+    end
+  end
+end
+
+end()
+
+
+
+// file: movimientoyataque.ms
+function()
+iniciar_movimiento_y_ataque = function()
+  //evil bekereke made this, if you are reading this, I am in nobember of 2026, hello!
+  bicho_x = 0
+  bicho_y = 0
+  velocidad = 1.6
+  direccion = 1
+  sprite_actual = "bicho0"
+  
+  frame_caminar = 0
+  temporizador_caminar = 0
+  
+  atacando = false
+  temporizador_ataque = 0
+  bicho_ataque_cooldown = 0
+  bicho_ataque_cooldown_max = 28
+end
+
+actualizar_movimiento_y_ataque = function()
+  if bicho_ataque_cooldown > 0 then
+    bicho_ataque_cooldown -= 1
+  end
+
+  local moviendo = false
+  
+  if not bicho_harrapatuta then
+    if keyboard.LEFT or keyboard.A then
+      bicho_x -= velocidad
+      direccion = -1
+      moviendo = true
+    end
+    if keyboard.RIGHT or keyboard.D then
+      bicho_x += velocidad
+      direccion = 1
+      moviendo = true
+    end
+    if keyboard.UP or keyboard.W then
+      bicho_y += velocidad
+      moviendo = true
+    end
+    if keyboard.DOWN or keyboard.S then
+      bicho_y -= velocidad
+      moviendo = true
+    end
+  end
+
+  if not atacando and keyboard.SPACE and bicho_ataque_cooldown == 0 then
+    atacando = true
+    temporizador_ataque = 0
+    sprite_actual = "sprite_3"
+    soinua_ukabilkada()
+  end
+
+  if atacando then
+    temporizador_ataque += 1
+    if temporizador_ataque < 8 then
+      sprite_actual = "sprite_3"
+    elsif temporizador_ataque < 16 then
+      sprite_actual = "sprite_2"
+    else
+      atacando = false
+      temporizador_ataque = 0
+      bicho_ataque_cooldown = bicho_ataque_cooldown_max
+      sprite_actual = "bicho0"
+    end
+  else
+    if moviendo then
+      temporizador_caminar += 1
+      if temporizador_caminar >= 7 then
+        frame_caminar = (frame_caminar + 1) % 2
+        temporizador_caminar = 0
+      end
+      sprite_actual = "bicho" + frame_caminar
+    else
+      frame_caminar = 0
+      temporizador_caminar = 0
+      sprite_actual = "bicho0"
+    end
+  end
+end
+
+end()
+
+
+
+// file: objetos.ms
+function()
+iniciar_objetos = function()
+  lista_objetos = []
+  monedas = 0
+end
+
+soltar_botin = function(pos_x, pos_y)
+  soinua_etsaia_hil()
+  local nueva_moneda = object
+    tipo = "moneda"
+    x = pos_x
+    y = pos_y
+  end
+  lista_objetos.push(nueva_moneda)
+  
+  if random.next() < 0.10 then
+    local nueva_pocion = object
+      tipo = "pocion"
+      x = pos_x + 12
+      y = pos_y
+    end
+    lista_objetos.push(nueva_pocion)
+  end
+end
+
+soltar_recompensa = function(pos_x, pos_y)
+  soltar_botin(pos_x, pos_y)
+end
+
+actualizar_objetos = function()
+  for i = lista_objetos.length - 1 to 0 by -1
+    local obj = lista_objetos[i]
+    local dx = bicho_x - obj.x
+    local dy = bicho_y - obj.y
+    local distancia = sqrt(dx * dx + dy * dy)
+    
+    if distancia < 18 then
+      if obj.tipo == "moneda" then
+        monedas += 1
+        soinua_txanpona()
+        lista_objetos.removeAt(i)
+        
+      elsif obj.tipo == "pocion" then
+        if bicho_vida < bicho_vida_max then
+          bicho_vida += 30
+          if bicho_vida > bicho_vida_max then
+            bicho_vida = bicho_vida_max
+          end
+          soinua_pozioa()
+          lista_objetos.removeAt(i)
+        end
+      end
+    end
+  end
+end
+
+dibujar_objetos = function()
+  for obj in lista_objetos
+    if obj.tipo == "moneda" then
+      screen.drawSprite("coin0", obj.x, obj.y, 16, 16)
+    elsif obj.tipo == "pocion" then
+      screen.drawSprite("pocion0", obj.x, obj.y, 18, 18)
+    end
+  end
+  
+  screen.drawSprite("coin0", 115, 90, 14, 14)
+  screen.drawText("x " + monedas, 135, 90, 11, "rgb(255, 225, 80)")
+end
+
+end()
+
+
+
+// file: ogro.ms
+function()
+iniciar_ogro = function()
+  lista_ogro = []
+end
+
+gehitu_ogro = function(px, py)
+  local o = object
+    x = px
+    y = py
+    velocidad = 0.32
+    vida = 8
+    dir = 1
+    frame = 0
+    indice_paso = 0
+    temporizador = 0
+    golpeado = 0
+    atacando = false
+    timer_ataque = 0
+  end
+  lista_ogro.push(o)
+end
+
+actualizar_ogro = function()
+  for i = lista_ogro.length - 1 to 0 by -1
+    local o = lista_ogro[i]
+    local dx = bicho_x - o.x
+    local dy = bicho_y - o.y
+    local distancia = sqrt(dx * dx + dy * dy)
+    local angulo = atan2d(dy, dx)
+    
+    // Beste ogro batengandik urrundu
+    for otro in lista_ogro
+      if otro != o then
+        local ox = o.x - otro.x
+        local oy = o.y - otro.y
+        local dist_otro = sqrt(ox * ox + oy * oy)
+        if dist_otro > 0 and dist_otro < 26 then
+          o.x += (ox / dist_otro) * 0.5
+          o.y += (oy / dist_otro) * 0.5
+        elsif dist_otro == 0 then
+          o.x += 0.5
+        end
+      end
+    end
+    
+    // Eraso-animazioa (ogro0..ogro3 bakarrik erabiliz)
+    if o.atacando then
+      o.timer_ataque += 1
+      if o.timer_ataque < 28 then
+        o.frame = 0 // Prestaketa (ogro0)
+      elsif o.timer_ataque < 48 then
+        o.frame = 3 // Makilarekin jotzen (ogro3)
+        if o.timer_ataque == 30 and distancia < 30 and not atacando and bicho_invulnerable == 0 then
+          bicho_vida -= 35
+          bicho_invulnerable = 50
+          bicho_x += cosd(angulo) * 28
+          bicho_y += sind(angulo) * 28
+          if bicho_vida <= 0 then
+            bicho_vida = 0
+            juego_terminado = true
+          end
+        end
+      else
+        o.atacando = false
+        o.timer_ataque = 0
+        o.frame = 0
+      end
+    else
+      if dx < 0 then o.dir = -1 else o.dir = 1 end
+      
+      if distancia > 22 then
+        o.x += cosd(angulo) * o.velocidad
+        o.y += sind(angulo) * o.velocidad
+        
+        // Oinezko zikloa: 0 -> 1 -> 0 -> 2
+        o.temporizador += 1
+        if o.temporizador >= 12 then
+          o.indice_paso = (o.indice_paso + 1) % 4
+          if o.indice_paso == 0 then o.frame = 0 end
+          if o.indice_paso == 1 then o.frame = 1 end
+          if o.indice_paso == 2 then o.frame = 0 end
+          if o.indice_paso == 3 then o.frame = 2 end
+          o.temporizador = 0
+        end
+      else
+        o.atacando = true
+        o.timer_ataque = 0
+      end
+    end
+    
+    // Bicho-ren ukabilkadak jaso
+    if o.golpeado > 0 then
+      o.golpeado -= 1
+    elsif atacando and temporizador_ataque >= 8 and distancia < 28 then
+      o.vida -= bicho_indarra
+      o.golpeado = 15
+      o.x -= cosd(angulo) * 12
+      o.y -= sind(angulo) * 12
+      
+      if o.vida <= 0 then
+        soltar_botin(o.x, o.y)
+        lista_ogro.removeAt(i)
+      end
+    end
+  end
+end
+
+dibujar_ogro = function()
+  for o in lista_ogro
+    screen.setDrawScale(o.dir, 1)
+    screen.drawSprite("ogro" + o.frame, o.x, o.y, 40, 40)
+    screen.setDrawScale(1, 1)
+  end
+end
+
+end()
+
+
+
+// file: ogrotocho.ms
+function()
+iniciar_ogrotocho = function()
+  lista_ogrotocho = []
+end
+
+gehitu_ogrotocho = function(px, py)
+  local o = object
+    x = px
+    y = py
+    velocidad = 0.52
+    vida = 43
+    dir = 1
+    frame = 0
+    indice_paso = 0
+    temporizador = 0
+    golpeado = 0
+    atacando = false
+    timer_ataque = 0
+    saihes_x = 1
+    saihes_y = 1
+  end
+  lista_ogrotocho.push(o)
+end
+
+horma_talka_ogrotocho = function(px, py)
+  if abs(px - 60) < 25 and abs(py - 5) < 42 then return true end
+  if abs(px - (-67)) < 25 and abs(py - (-28)) < 42 then return true end
+  if abs(px) > 134 or abs(py) > 74 then return true end
+  return false
+end
+
+soltar_botin_ogrotocho = function(px, py)
+  local m1 = object tipo = "moneda" x = px - 7 y = py end
+  local m2 = object tipo = "moneda" x = px + 7 y = py end
+  local m3 = object tipo = "moneda" x = px y = py + 6 end
+  lista_objetos.push(m1)
+  lista_objetos.push(m2)
+  lista_objetos.push(m3)
+end
+
+actualizar_ogrotocho = function()
+  for i = lista_ogrotocho.length - 1 to 0 by -1
+    local o = lista_ogrotocho[i]
+    local dx = bicho_x - o.x
+    local dy = bicho_y - o.y
+    local distancia = sqrt(dx * dx + dy * dy)
+    local angulo = atan2d(dy, dx)
+    
+    // Beste ogrotocho batengandik urrundu (horma errespetatuz!)
+    for otro in lista_ogrotocho
+      if otro != o then
+        local ox = o.x - otro.x
+        local oy = o.y - otro.y
+        local dist_otro = sqrt(ox * ox + oy * oy)
+        if dist_otro > 0 and dist_otro < 30 then
+          local bx = o.x + (ox / dist_otro) * 0.5
+          local by_pos = o.y + (oy / dist_otro) * 0.5
+          if not horma_talka_ogrotocho(bx, o.y) then o.x = bx end
+          if not horma_talka_ogrotocho(o.x, by_pos) then o.y = by_pos end
+        elsif dist_otro == 0 then
+          if not horma_talka_ogrotocho(o.x + 0.5, o.y) then o.x += 0.5 end
+        end
+      end
+    end
+    
+    // Eraso-animazioa (ogrotocho0..ogrotocho3)
+    if o.atacando then
+      o.timer_ataque += 1
+      if o.timer_ataque < 24 then
+        o.frame = 0
+      elsif o.timer_ataque < 44 then
+        o.frame = 3
+        if o.timer_ataque == 26 and distancia < 34 and not atacando and bicho_invulnerable == 0 then
+          bicho_vida -= 50
+          bicho_invulnerable = 50
+          local nx = bicho_x + cosd(angulo) * 32
+          local ny = bicho_y + sind(angulo) * 32
+          if not horma_talka_ogrotocho(nx, ny) then
+            bicho_x = nx
+            bicho_y = ny
+          end
+          if bicho_vida <= 0 then
+            bicho_vida = 0
+            juego_terminado = true
+          end
+        end
+      else
+        o.atacando = false
+        o.timer_ataque = 0
+        o.frame = 0
+      end
+    else
+      if dx < 0 then o.dir = -1 else o.dir = 1 end
+      
+      if distancia > 24 then
+        local vx = cosd(angulo) * o.velocidad
+        local vy = sind(angulo) * o.velocidad
+        local bloq_x = horma_talka_ogrotocho(o.x + vx, o.y)
+        local bloq_y = horma_talka_ogrotocho(o.x, o.y + vy)
+        
+        if not bloq_x and not bloq_y then
+          o.x += vx
+          o.y += vy
+          if dy < 0 then o.saihes_y = -1 else o.saihes_y = 1 end
+          if dx < 0 then o.saihes_x = -1 else o.saihes_x = 1 end
+        elsif bloq_x then
+          if abs(dy) > 8 then
+            if dy < 0 then o.saihes_y = -1 else o.saihes_y = 1 end
+          end
+          if not horma_talka_ogrotocho(o.x, o.y + o.saihes_y * o.velocidad) then
+            o.y += o.saihes_y * o.velocidad
+          else
+            o.saihes_y = -o.saihes_y
+          end
+        elsif bloq_y then
+          if abs(dx) > 8 then
+            if dx < 0 then o.saihes_x = -1 else o.saihes_x = 1 end
+          end
+          if not horma_talka_ogrotocho(o.x + o.saihes_x * o.velocidad, o.y) then
+            o.x += o.saihes_x * o.velocidad
+          else
+            o.saihes_x = -o.saihes_x
+          end
+        end
+        
+        // Oinezko zikloa: 0 -> 1 -> 0 -> 2
+        o.temporizador += 1
+        if o.temporizador >= 10 then
+          o.indice_paso = (o.indice_paso + 1) % 4
+          if o.indice_paso == 0 then o.frame = 0 end
+          if o.indice_paso == 1 then o.frame = 1 end
+          if o.indice_paso == 2 then o.frame = 0 end
+          if o.indice_paso == 3 then o.frame = 2 end
+          o.temporizador = 0
+        end
+      else
+        o.atacando = true
+        o.timer_ataque = 0
+      end
+    end
+    
+    // Bicho-ren ukabilkadak jaso
+    if o.golpeado > 0 then
+      o.golpeado -= 1
+    elsif atacando and temporizador_ataque >= 8 and distancia < 30 then
+      o.vida -= bicho_indarra
+      o.golpeado = 15
+      local kx = o.x - cosd(angulo) * 8
+      local ky = o.y - sind(angulo) * 8
+      if not horma_talka_ogrotocho(kx, o.y) then o.x = kx end
+      if not horma_talka_ogrotocho(o.x, ky) then o.y = ky end
+      
+      if o.vida <= 0 then
+        soltar_botin_ogrotocho(o.x, o.y)
+        lista_ogrotocho.removeAt(i)
+      end
+    end
+  end
+end
+
+dibujar_ogrotocho = function()
+  for o in lista_ogrotocho
+    if o.golpeado == 0 or (o.golpeado % 4 < 2) then
+      screen.setDrawScale(o.dir, 1)
+      screen.drawSprite("ogrotocho" + o.frame, o.x, o.y, 46, 46)
+      screen.setDrawScale(1, 1)
+    end
+  end
+end
+
+end()
+
+
+
+// file: sniper.ms
+function()
+iniciar_sniper = function()
+  lista_sniper = []
+  lista_harriak = []
+  lista_tirachinas_lurrean = []
+  bicho_munizioa = 0
+  tiro_cooldown = 0
+end
+
+gehitu_sniper = function(px, py)
+  local s = object
+    x = px
+    y = py
+    vida = 10
+    dir = 1
+    timer = 0
+    sprite = "sniper0"
+    golpeado = 0
+    knock_x = 0
+    knock_y = 0
+  end
+  lista_sniper.push(s)
+end
+
+actualizar_sniper = function()
+  for i = lista_sniper.length - 1 to 0 by -1
+    local s = lista_sniper[i]
+    local dx = bicho_x - s.x
+    local dy = bicho_y - s.y
+    local distancia = sqrt(dx * dx + dy * dy)
+    
+    if dx < 0 then s.dir = -1 else s.dir = 1 end
+    
+    s.x += s.knock_x
+    s.y += s.knock_y
+    s.knock_x *= 0.7
+    s.knock_y *= 0.7
+    
+    if s.x < -140 then s.x = -140 end
+    if s.x > 140 then s.x = 140 end
+    if s.y < -82 then s.y = -82 end
+    if s.y > 82 then s.y = 82 end
+    
+    s.timer += 1
+    if s.timer < 170 then
+      s.sprite = "sniper0"
+    elsif s.timer < 200 then
+      s.sprite = "sniper1"
+    elsif s.timer == 200 then
+      s.sprite = "sniper2"
+      local ang = atan2d(dy, dx)
+      local h = object
+        x = s.x
+        y = s.y
+        vx = cosd(ang) * 2.2
+        vy = sind(ang) * 2.2
+        nirea = false
+      end
+      lista_harriak.push(h)
+      soinua_tiroa()
+    elsif s.timer < 220 then
+      s.sprite = "sniper2"
+    else
+      s.timer = 0
+    end
+    
+    if s.golpeado > 0 then
+      s.golpeado -= 1
+    elsif atacando and temporizador_ataque >= 8 and distancia < 26 then
+      s.vida -= bicho_indarra
+      s.golpeado = 15
+      soinua_kolpea()
+      local ang_kolpe = atan2d(s.y - bicho_y, s.x - bicho_x)
+      s.knock_x = cosd(ang_kolpe) * 2.5
+      s.knock_y = sind(ang_kolpe) * 2.5
+      
+      if s.vida <= 0 then
+        soinua_etsaia_hil()
+        local t = object x = s.x y = s.y end
+        lista_tirachinas_lurrean.push(t)
+        lista_sniper.removeAt(i)
+      end
+    end
+  end
+  
+  for i = lista_tirachinas_lurrean.length - 1 to 0 by -1
+    local t = lista_tirachinas_lurrean[i]
+    local dx = bicho_x - t.x
+    local dy = bicho_y - t.y
+    if sqrt(dx * dx + dy * dy) < 20 then
+      bicho_munizioa += 2
+      soinua_txanpona()
+      lista_tirachinas_lurrean.removeAt(i)
+    end
+  end
+  
+  if tiro_cooldown > 0 then tiro_cooldown -= 1 end
+  
+  if bicho_munizioa > 0 and tiro_cooldown == 0 then
+    if keyboard.press.E or mouse.press then
+      local ang = 0
+      if mouse.press then
+        ang = atan2d(mouse.y - bicho_y, mouse.x - bicho_x)
+      else
+        if direccion == -1 then ang = 180 else ang = 0 end
+      end
+      
+      local h = object
+        x = bicho_x
+        y = bicho_y
+        vx = cosd(ang) * 3.5
+        vy = sind(ang) * 3.5
+        nirea = true
+      end
+      lista_harriak.push(h)
+      soinua_tiroa()
+      bicho_munizioa -= 1
+      tiro_cooldown = 20
+    end
+  end
+  
+  for i = lista_harriak.length - 1 to 0 by -1
+    local h = lista_harriak[i]
+    h.x += h.vx
+    h.y += h.vy
+    
+    local borratu = false
+    
+    if abs(h.x) > 152 or abs(h.y) > 96 then borratu = true end
+    if abs(h.x - 60) < 12 and abs(h.y - 5) < 34 then borratu = true end
+    if abs(h.x - (-67)) < 12 and abs(h.y - (-28)) < 34 then borratu = true end
+    
+    if h.nirea then
+      if boss_aktibo and boss_egoera != "kanpoan" and boss_altuera <= 10 then
+        local lurpean_dago = (boss_mota == 3 and (boss_egoera == "lurpean" or boss_egoera == "prestatu_atera"))
+        if not lurpean_dago and sqrt((h.x - boss_x)^2 + (h.y - boss_y)^2) < 32 then
+          boss_vida -= 8
+          boss_golpeado = 12
+          soinua_kolpea()
+          borratu = true
+          if boss_vida <= 0 then
+            boss_vida = 0
+            boss_aktibo = false
+            bicho_harrapatuta = false
+            soltar_botin_boss(boss_x, boss_y, 20, 3)
+          end
+        end
+      end
+      
+      for j = lista_bomber.length - 1 to 0 by -1
+        local bm = lista_bomber[j]
+        if sqrt((h.x - bm.x)^2 + (h.y - (bm.y + bm.altuera))^2) < 22 then
+          bm.vida -= 8
+          bm.golpeado = 12
+          soinua_kolpea()
+          borratu = true
+          if bm.vida <= 0 then
+            soltar_botin(bm.x, bm.y)
+            soltar_botin(bm.x + 8, bm.y)
+            lista_bomber.removeAt(j)
+          end
+        end
+      end
+      
+      for j = lista_suicida.length - 1 to 0 by -1
+        local su = lista_suicida[j]
+        if sqrt((h.x - su.x)^2 + (h.y - su.y)^2) < 18 then
+          borratu = true
+          sortu_leherketa(su.x, su.y)
+          lista_suicida.removeAt(j)
+        end
+      end
+      
+      for j = lista_sniper.length - 1 to 0 by -1
+        local s = lista_sniper[j]
+        if sqrt((h.x - s.x)^2 + (h.y - s.y)^2) < 18 then
+          s.vida -= 6
+          s.golpeado = 12
+          soinua_kolpea()
+          s.knock_x = h.vx * 0.8
+          s.knock_y = h.vy * 0.8
+          borratu = true
+          if s.vida <= 0 then
+            soinua_etsaia_hil()
+            local t = object x = s.x y = s.y end
+            lista_tirachinas_lurrean.push(t)
+            lista_sniper.removeAt(j)
+          end
+        end
+      end
+      
+      for j = lista_devil.length - 1 to 0 by -1
+        local d = lista_devil[j]
+        if sqrt((h.x - d.x)^2 + (h.y - d.y)^2) < 16 then
+          d.vida -= 6
+          soinua_kolpea()
+          borratu = true
+          if d.vida <= 0 then
+            soltar_botin(d.x, d.y)
+            lista_devil.removeAt(j)
+          end
+        end
+      end
+      
+      for j = lista_ogro.length - 1 to 0 by -1
+        local o = lista_ogro[j]
+        if sqrt((h.x - o.x)^2 + (h.y - o.y)^2) < 20 then
+          o.vida -= 6
+          soinua_kolpea()
+          borratu = true
+          if o.vida <= 0 then
+            soltar_botin(o.x, o.y)
+            lista_ogro.removeAt(j)
+          end
+        end
+      end
+      
+      for j = lista_hegalari.length - 1 to 0 by -1
+        local hg = lista_hegalari[j]
+        if sqrt((h.x - hg.x)^2 + (h.y - (hg.y + hg.altuera))^2) < 20 then
+          hg.vida -= 7
+          hg.golpeado = 12
+          soinua_kolpea()
+          borratu = true
+          if hg.vida <= 0 then
+            soltar_botin_hegalari(hg.x, hg.y)
+            lista_hegalari.removeAt(j)
+          end
+        end
+      end
+      
+      for j = lista_minidino.length - 1 to 0 by -1
+        local md = lista_minidino[j]
+        if md.egoera != "lurpean" and md.egoera != "prestatu" and sqrt((h.x - md.x)^2 + (h.y - md.y)^2) < 18 then
+          md.vida -= 6
+          md.golpeado = 12
+          soinua_kolpea()
+          borratu = true
+          if md.vida <= 0 then
+            soltar_recompensa(md.x, md.y)
+            lista_minidino.removeAt(j)
+          end
+        end
+      end
+      
+      for j = lista_sua.length - 1 to 0 by -1
+        local su_mago = lista_sua[j]
+        if sqrt((h.x - su_mago.x)^2 + (h.y - su_mago.y)^2) < 18 then
+          su_mago.vida -= 6
+          su_mago.golpeado = 12
+          soinua_kolpea()
+          borratu = true
+          if su_mago.vida <= 0 then
+            soltar_recompensa(su_mago.x, su_mago.y)
+            local pozioa = object tipo = "pocion" x = su_mago.x + 6 y = su_mago.y - 4 end
+            lista_objetos.push(pozioa)
+            lista_sua.removeAt(j)
+          end
+        end
+      end
+      
+      for j = lista_devilnobasico.length - 1 to 0 by -1
+        local dn = lista_devilnobasico[j]
+        if sqrt((h.x - dn.x)^2 + (h.y - dn.y)^2) < 18 then
+          dn.vida -= 6
+          dn.golpeado = 12
+          soinua_kolpea()
+          borratu = true
+          if dn.vida <= 0 then
+            soltar_botin_devilnobasico(dn.x, dn.y)
+            lista_devilnobasico.removeAt(j)
+          end
+        end
+      end
+      
+      for j = lista_ogrotocho.length - 1 to 0 by -1
+        local ot = lista_ogrotocho[j]
+        if sqrt((h.x - ot.x)^2 + (h.y - ot.y)^2) < 22 then
+          ot.vida -= 6
+          ot.golpeado = 12
+          soinua_kolpea()
+          borratu = true
+          if ot.vida <= 0 then
+            soltar_botin_ogrotocho(ot.x, ot.y)
+            lista_ogrotocho.removeAt(j)
+          end
+        end
+      end
+    else
+      if sqrt((h.x - bicho_x)^2 + (h.y - bicho_y)^2) < 14 and bicho_invulnerable == 0 then
+        bicho_vida -= 25
+        bicho_invulnerable = 45
+        borratu = true
+        if bicho_vida <= 0 then
+          bicho_vida = 0
+          juego_terminado = true
+        end
+      end
+    end
+    
+    if borratu then lista_harriak.removeAt(i) end
+  end
+end
+
+dibujar_sniper = function()
+  for t in lista_tirachinas_lurrean
+    screen.drawSprite("tirachinas", t.x, t.y, 16, 16)
+  end
+  
+  for s in lista_sniper
+    if s.golpeado == 0 or (s.golpeado % 4 < 2) then
+      screen.setDrawScale(s.dir, 1)
+      screen.drawSprite(s.sprite, s.x, s.y, 34, 34)
+      screen.setDrawScale(1, 1)
+    end
+  end
+  
+  for h in lista_harriak
+    screen.fillRect(h.x, h.y, 6, 6, "rgb(170, 175, 180)")
+    screen.drawRect(h.x, h.y, 6, 6, "rgb(90, 95, 100)")
+  end
+  
+  if bicho_munizioa > 0 then
+    screen.drawText("Tirachinas: " + bicho_munizioa + " (E / Klik)", -95, 75, 8, "rgb(120, 255, 140)")
+  end
+end
+
+end()
+
+
+
+// file: soinuak.ms
+function()
+iniciar_soinuak = function()
+  audio.cancelBeeps()
+  local gordeta = storage.get("deabru_soinua")
+  if gordeta == -1 then
+    soinua_aktibo = false
+  else
+    soinua_aktibo = true
+  end
+  musika_timer = 0
+  musika_konpasa = 0
+  kolpe_soinua_eginda = false
+  
+  prev_boss_egoera = ""
+  prev_boss_fasea = 1
+  prev_boss_ezkutua = false
+  prev_harrapatuta = false
+  prev_laba_kop = 0
+  prev_bonba_kop = 0
+  prev_dendan = false
+  lurpeko_soinu_timer = 0
+  dino_eraso_cooldown = 0
+  boss_karga_timer = 0
+end
+
+aldatu_soinua = function()
+  soinua_aktibo = not soinua_aktibo
+  if soinua_aktibo then
+    storage.set("deabru_soinua", 1)
+    soinua_txanpona()
+  else
+    storage.set("deabru_soinua", -1)
+    audio.cancelBeeps()
+  end
+end
+
+// --- OINARRIZKO SOINU EFEKTUAK ---
+soinua_botoia = function()
+  if not soinua_aktibo then return end
+  audio.beep("square duration 55 span 45 volume 55 E5 B5")
+end
+
+soinua_ukabilkada = function()
+  if not soinua_aktibo then return end
+  audio.beep("triangle duration 45 span 40 volume 45 G4 D4")
+end
+
+soinua_kolpea = function()
+  if not soinua_aktibo then return end
+  audio.beep("square duration 55 span 45 volume 75 C3 G2")
+end
+
+soinua_etsaia_hil = function()
+  if not soinua_aktibo then return end
+  audio.beep("saw duration 65 span 55 volume 65 E3 C3 A2")
+end
+
+soinua_txanpona = function()
+  if not soinua_aktibo then return end
+  audio.beep("square duration 55 span 50 volume 55 B5 E6")
+end
+
+soinua_pozioa = function()
+  if not soinua_aktibo then return end
+  audio.beep("triangle duration 65 span 55 volume 65 C4 E4 G4 C5")
+end
+
+soinua_tiroa = function()
+  if not soinua_aktibo then return end
+  audio.beep("triangle duration 50 span 45 volume 60 E4 B4 G4")
+end
+
+soinua_leherketa = function()
+  if not soinua_aktibo then return end
+  audio.beep("noise duration 90 span 75 volume 80 C2 G1 E1")
+end
+
+soinua_mina = function()
+  if not soinua_aktibo then return end
+  audio.beep("saw duration 75 span 65 volume 75 F3 B2")
+end
+
+soinua_bicho_hil = function()
+  if not soinua_aktibo then return end
+  audio.beep("saw duration 140 span 130 volume 75 E3 D3 C3 B2 A2")
+end
+
+soinua_erosi = function()
+  if not soinua_aktibo then return end
+  audio.beep("square duration 60 span 50 volume 60 E5 G5 C6")
+end
+
+soinua_errorea = function()
+  if not soinua_aktibo then return end
+  audio.beep("square duration 85 span 75 volume 55 C3 A2")
+end
+
+soinua_bestiario_ireki = function()
+  if not soinua_aktibo then return end
+  audio.beep("triangle duration 65 span 55 volume 55 A3 D4 F4 A4")
+end
+
+// Benetako paper/orri soinua bestiarioan
+soinua_bestiario_orria = function()
+  if not soinua_aktibo then return end
+  audio.beep("triangle duration 28 span 24 volume 40 A5 E6")
+end
+
+soinua_modo_dios_fusioa = function(progreso)
+  if not soinua_aktibo then return end
+  if progreso < 0.35 then
+    audio.beep("saw duration 50 span 45 volume 55 C3 E3")
+  elsif progreso < 0.7 then
+    audio.beep("saw duration 50 span 45 volume 60 G3 B3")
+  else
+    audio.beep("saw duration 50 span 45 volume 65 D4 G4")
+  end
+end
+
+soinua_modo_dios_laser = function()
+  if not soinua_aktibo then return end
+  audio.beep("square duration 55 span 45 volume 70 C4 E4 G4 C5 E5 G5 C6")
+end
+
+soinua_garaipena = function()
+  if not soinua_aktibo then return end
+  audio.beep("square duration 120 span 110 volume 70 C4 E4 G4 C5 G4 C5")
+end
+
+// --- ETSAI ETA BOSS SOINU BEREZIAK ---
+soinua_dash_karga = function()
+  if not soinua_aktibo then return end
+  audio.beep("saw duration 45 span 40 volume 50 D2 F2 A2")
+end
+
+soinua_dash_joan = function()
+  if not soinua_aktibo then return end
+  audio.beep("triangle duration 55 span 45 volume 65 A3 E4 A4")
+end
+
+soinua_horma_talka = function()
+  if not soinua_aktibo then return end
+  audio.beep("noise duration 110 span 90 volume 85 G1 D1 A0")
+end
+
+soinua_saltoa = function()
+  if not soinua_aktibo then return end
+  audio.beep("triangle duration 60 span 50 volume 55 C3 G3 C4")
+end
+
+soinua_lurrikara = function()
+  if not soinua_aktibo then return end
+  audio.beep("saw duration 95 span 80 volume 80 E1 C1 G0")
+end
+
+soinua_lurpean = function()
+  if not soinua_aktibo then return end
+  audio.beep("triangle duration 55 span 50 volume 32 D2 C2")
+end
+
+soinua_dino_erasoa = function()
+  if not soinua_aktibo then return end
+  audio.beep("saw duration 55 span 45 volume 68 F3 B3 E4")
+end
+
+soinua_hozkada = function()
+  if not soinua_aktibo then return end
+  audio.beep("square duration 50 span 45 volume 70 F4 C4 F4")
+end
+
+soinua_sua_bota = function()
+  if not soinua_aktibo then return end
+  audio.beep("noise duration 55 span 45 volume 45 G4 D4")
+end
+
+soinua_bonba_bota = function()
+  if not soinua_aktibo then return end
+  audio.beep("triangle duration 55 span 45 volume 50 G5 D5 A4")
+end
+
+soinua_sorginkeria = function()
+  if not soinua_aktibo then return end
+  audio.beep("sine duration 65 span 55 volume 60 E4 G4 B4 E5")
+end
+
+soinua_ezkutua_apurtu = function()
+  if not soinua_aktibo then return end
+  audio.beep("square duration 65 span 55 volume 70 C6 G5 E5 C5")
+end
+
+soinua_boss_furia = function()
+  if not soinua_aktibo then return end
+  audio.beep("saw duration 110 span 95 volume 85 A2 F2 D2 A1")
+end
+
+// --- EKINTZA ETA ETSAI GUZTIEN DETEKZIO AUTOMATIKOA ---
+egiaztatu_soinu_bereziak = function()
+  if not soinua_aktibo then return end
+  if juego_terminado or dendan_gaude or en_menu or en_bestiario then return end
+
+  if atacando and not kolpe_soinua_eginda and temporizador_ataque >= 8 then
+    local jo_du = false
+    for d in lista_devil
+      if sqrt((bicho_x - d.x)^2 + (bicho_y - d.y)^2) < 28 then jo_du = true end
+    end
+    for o in lista_ogro
+      if sqrt((bicho_x - o.x)^2 + (bicho_y - o.y)^2) < 30 then jo_du = true end
+    end
+    for s in lista_sniper
+      if sqrt((bicho_x - s.x)^2 + (bicho_y - s.y)^2) < 28 then jo_du = true end
+    end
+    for hg in lista_hegalari
+      if hg.altuera <= 4 and sqrt((bicho_x - hg.x)^2 + (bicho_y - hg.y)^2) < 28 then jo_du = true end
+    end
+    for bm in lista_bomber
+      if bm.altuera <= 4 and sqrt((bicho_x - bm.x)^2 + (bicho_y - bm.y)^2) < 28 then jo_du = true end
+    end
+    for md in lista_minidino
+      if md.egoera != "lurpean" and md.egoera != "prestatu" and sqrt((bicho_x - md.x)^2 + (bicho_y - md.y)^2) < 28 then jo_du = true end
+    end
+    for su in lista_sua
+      if sqrt((bicho_x - su.x)^2 + (bicho_y - su.y)^2) < 28 then jo_du = true end
+    end
+    for dn in lista_devilnobasico
+      if sqrt((bicho_x - dn.x)^2 + (bicho_y - dn.y)^2) < 28 then jo_du = true end
+    end
+    for ot in lista_ogrotocho
+      if sqrt((bicho_x - ot.x)^2 + (bicho_y - ot.y)^2) < 30 then jo_du = true end
+    end
+    if boss_aktibo and boss_altuera <= 10 and sqrt((bicho_x - boss_x)^2 + (bicho_y - boss_y)^2) < 36 then
+      jo_du = true
+    end
+    if jo_du then
+      soinua_kolpea()
+      kolpe_soinua_eginda = true
+    end
+  elsif not atacando then
+    kolpe_soinua_eginda = false
+  end
+
+  if dino_eraso_cooldown > 0 then dino_eraso_cooldown -= 1 end
+  local norbait_lurpean = false
+  for md in lista_minidino
+    if md.egoera == "lurpean" then
+      norbait_lurpean = true
+    elsif md.egoera == "eraso" and md.timer == 1 and dino_eraso_cooldown == 0 then
+      soinua_dino_erasoa()
+      dino_eraso_cooldown = 18
+    end
+  end
+
+  if lista_laba.length > prev_laba_kop then
+    soinua_sua_bota()
+  end
+  prev_laba_kop = lista_laba.length
+
+  if lista_bonbak.length > prev_bonba_kop then
+    soinua_bonba_bota()
+  end
+  prev_bonba_kop = lista_bonbak.length
+
+  if bicho_harrapatuta and not prev_harrapatuta then
+    soinua_hozkada()
+  end
+  prev_harrapatuta = bicho_harrapatuta
+
+  if boss_aktibo then
+    if prev_boss_ezkutua and not boss_ezkutua then
+      soinua_ezkutua_apurtu()
+    end
+    prev_boss_ezkutua = boss_ezkutua
+
+    if boss_mota == 5 and boss_fasea == 2 and prev_boss_fasea == 1 then
+      soinua_boss_furia()
+    end
+    prev_boss_fasea = boss_fasea
+
+    if boss_egoera == "prestatu_dash" then
+      boss_karga_timer += 1
+      if boss_karga_timer % 12 == 1 then
+        soinua_dash_karga()
+      end
+    else
+      boss_karga_timer = 0
+    end
+
+    if boss_egoera != prev_boss_egoera then
+      if boss_egoera == "dash" then
+        soinua_dash_joan()
+      elsif prev_boss_egoera == "dash" and (boss_egoera == "zorabiatuta" or boss_egoera == "oinez") then
+        soinua_horma_talka()
+      elsif boss_egoera == "salto" then
+        soinua_saltoa()
+      elsif prev_boss_egoera == "salto" then
+        soinua_lurrikara()
+      elsif boss_egoera == "atera" or boss_egoera == "eraso" then
+        soinua_dino_erasoa()
+      elsif boss_egoera == "deitu" or boss_egoera == "sendatu" then
+        soinua_sorginkeria()
+      end
+      prev_boss_egoera = boss_egoera
+    end
+
+    if boss_mota == 3 and boss_egoera == "lurpean" then
+      norbait_lurpean = true
+    end
+  else
+    prev_boss_egoera = ""
+    prev_boss_fasea = 1
+    prev_boss_ezkutua = false
+  end
+
+  if norbait_lurpean then
+    lurpeko_soinu_timer += 1
+    if lurpeko_soinu_timer >= 22 then
+      lurpeko_soinu_timer = 0
+      soinua_lurpean()
+    end
+  else
+    lurpeko_soinu_timer = 0
+  end
+end
+
+// --- BORROKA MUSIKA BEREHALA HASTEKO FUNTZIOA ---
+hasi_borroka_musika = function()
+  if not soinua_aktibo then return end
+  musika_timer = 0
+  if musika_konpasa % 2 == 0 then
+    audio.beep("triangle duration 145 span 165 volume 16 E2 G2 A2 E2 B2 A2 G2 E2")
+  else
+    audio.beep("triangle duration 145 span 165 volume 16 C2 E2 G2 C3 B2 G2 F#2 D2")
+  end
+  musika_konpasa += 1
+end
+
+// --- CHIPTUNE MUSIKA ---
+actualizar_musika = function()
+  egiaztatu_soinu_bereziak()
+  
+  if not soinua_aktibo then return end
+  if juego_terminado or garaipen_pantaila then return end
+  
+  // Dendatik irtetean (HURRENGO MAILA botoia sakatzean) musika berehala hasi!
+  if prev_dendan and not dendan_gaude and not en_menu then
+    prev_dendan = false
+    hasi_borroka_musika()
+    return
+  end
+  prev_dendan = dendan_gaude
+  
+  // Dendan ez da kantarik egongo
+  if dendan_gaude then
+    musika_timer = 0
+    return
+  end
+musika_timer += 1
+// 1. Lobbya (Menua eta Bestiarioa)
+if en_menu or en_bestiario then
+if musika_timer >= 115 then
+musika_timer = 0
+if musika_konpasa % 2 == 0 then
+audio.beep("triangle duration 160 span 180 volume 20 A3 C4 E4 A4 G4 E4 C4 E4")
+else
+audio.beep("triangle duration 160 span 180 volume 20 F3 A3 C4 F4 E4 C4 B3 G3")
+end
+musika_konpasa += 1
+end
+// 2. Borroka (Baxua)
+else
+if musika_timer >= 98 then
+musika_timer = 0
+if musika_konpasa % 2 == 0 then
+audio.beep("triangle duration 145 span 165 volume 16 E2 G2 A2 E2 B2 A2 G2 E2")
+else
+audio.beep("triangle duration 145 span 165 volume 16 C2 E2 G2 C3 B2 G2 F#2 D2")
+end
+musika_konpasa += 1
+end
+end
+end
+end()
+
+
+
+// file: sua.ms
+function()
+iniciar_sua = function()
+  lista_sua = []
+  lista_laba = []
+  sua_id_kontagailua = 0
+  bicho_aurreko_x = 0
+  bicho_aurreko_y = 0
+  bicho_vel_x = 0
+  bicho_vel_y = 0
+end
+
+gehitu_sua = function(px, py)
+  sua_id_kontagailua += 1
+  local s = object
+    id = sua_id_kontagailua
+    x = px
+    y = py
+    vida = 12
+    golpeado = 0
+    egoera = "erabaki"
+    timer = 0
+    pasabide_id = -1
+    hasi_x = px
+    hasi_y = py
+    amaiera_x = px
+    amaiera_y = py
+    azken_laba_x = -999
+    azken_laba_y = -999
+    bide_cooldown = 35
+    ihes_cooldown = 0
+    frame = 0
+    anim_timer = 0
+    dir_x = 1
+    saihes_x = 1
+    saihes_y = 1
+  end
+  lista_sua.push(s)
+end
+
+horma_barrukoa_sua = function(px, py)
+  if abs(px - 60) < 20 and abs(py - 5) < 32 then return true end
+  if abs(px - (-67)) < 20 and abs(py - (-28)) < 32 then return true end
+  return false
+end
+
+sortu_laba_putzua = function(px, py, jabe_id)
+  // Gehienez 11 bloke aktibo mago bakoitzeko (pasabide oso bat hormatik hormara ixteko!)
+  local kont = 0
+  local zaharrena_idx = -1
+  for idx = 0 to lista_laba.length - 1
+    if lista_laba[idx].jabea == jabe_id then
+      kont += 1
+      if zaharrena_idx == -1 then zaharrena_idx = idx end
+    end
+  end
+  if kont >= 11 and zaharrena_idx != -1 then
+    lista_laba.removeAt(zaharrena_idx)
+  end
+  
+  local l = object
+    x = px
+    y = py - 8
+    jabea = jabe_id
+    piztu_timer = 24
+    bizitza_timer = 280
+    anim = floor(random.next() * 20)
+    eskala_x = 1
+    txinparta_x = (random.next() - 0.5) * 14
+    txinparta_y = 0
+  end
+  if random.next() < 0.5 then l.eskala_x = -1 end
+  lista_laba.push(l)
+end
+
+// --- IA TAKTIKOA: Mapako 7 pasabide estuak aztertu eta onena aukeratu ---
+aukeratu_pasabide_taktikoa = function(magoa)
+  // 1. Etorkizuneko Bicho-ren posizioa aurreikusi (25 frame aurrerago)
+  local pred_x = bicho_x + bicho_vel_x * 25
+  local pred_y = bicho_y + bicho_vel_y * 25
+  if pred_x < -130 then pred_x = -130 end
+  if pred_x > 130 then pred_x = 130 end
+  if pred_y < -75 then pred_y = -75 end
+  if pred_y > 75 then pred_y = 75 end
+  
+  // 2. Beste etsaien zentroa kalkulatu (nondik ari den ihes egiten Bicho)
+  local etsai_x = 0
+  local etsai_y = 0
+  local etsai_kop = 0
+  for e in lista_devil
+    etsai_x += e.x
+    etsai_y += e.y
+    etsai_kop += 1
+  end
+  for e in lista_ogro
+    etsai_x += e.x
+    etsai_y += e.y
+    etsai_kop += 1
+  end
+  for e in lista_minidino
+    etsai_x += e.x
+    etsai_y += e.y
+    etsai_kop += 1
+  end
+  for e in lista_sniper
+    etsai_x += e.x
+    etsai_y += e.y
+    etsai_kop += 1
+  end
+  
+  local ihes_norabide_x = 0
+  local ihes_norabide_y = 0
+  if etsai_kop > 0 then
+    etsai_x = etsai_x / etsai_kop
+    etsai_y = etsai_y / etsai_kop
+    local ang_ihes = atan2d(bicho_y - etsai_y, bicho_x - etsai_x)
+    ihes_norabide_x = cosd(ang_ihes)
+    ihes_norabide_y = sind(ang_ihes)
+  end
+  
+  // 3. Mapako 7 pasabide estuak definitu (hormatik hormara!)
+  // Pasabide 0: Eskuineko pasabidea (eskuineko horma -> eskuineko ertza)
+  // Pasabide 1: Ezkerreko pasabidea (ezkerreko horma -> ezkerreko ertza)
+  // Pasabide 2: Erdiko pasabidea (ezkerreko horma -> eskuineko horma)
+  // Pasabide 3: Goiko eskuineko pasabidea (eskuineko horma -> goiko ertza)
+  // Pasabide 4: Beheko eskuineko pasabidea (eskuineko horma -> beheko ertza)
+  // Pasabide 5: Goiko ezkerreko pasabidea (ezkerreko horma -> goiko ertza)
+  // Pasabide 6: Beheko ezkerreko pasabidea (ezkerreko horma -> beheko ertza)
+  local zentroak_x = [108, -108, 0, 60, 60, -67, -67]
+  local zentroak_y = [5, -28, -12, 58, -55, 42, -70]
+  
+  local puntuazio_onena = -99999
+  local pasabide_onena = 0
+  
+  for p = 0 to 6
+    local zx = zentroak_x[p]
+    local zy = zentroak_y[p]
+    local puntuak = 0
+    
+    // Zenbat eta gertuago egon Bicho-ren aurreikusitako posiziotik, puntu gehiago!
+    local dist_pred = sqrt((pred_x - zx) * (pred_x - zx) + (pred_y - zy) * (pred_y - zy))
+    puntuak += (220 - dist_pred) * 1.4
+    
+    // Ez jarri Bicho-ren gainean bertan (15-95 px arteko distantzia idealena mozteko)
+    local dist_orain = sqrt((bicho_x - zx) * (bicho_x - zx) + (bicho_y - zy) * (bicho_y - zy))
+    if dist_orain < 22 then
+      puntuak -= 90
+    elsif dist_orain < 105 then
+      puntuak += 65
+    end
+    
+    // Bicho etsaien aurka ihes egiten ari den norabidean badago pasabidea -> BONUS HANDIA!
+    if etsai_kop > 0 then
+      local ang_pasabidera = atan2d(zy - bicho_y, zx - bicho_x)
+      local lerrokatzea = cosd(ang_pasabidera) * ihes_norabide_x + sind(ang_pasabidera) * ihes_norabide_y
+      puntuak += lerrokatzea * 95
+    end
+    
+    // Magoak berak iristeko erraztasuna
+    local dist_mago = sqrt((magoa.x - zx) * (magoa.x - zx) + (magoa.y - zy) * (magoa.y - zy))
+    puntuak -= dist_mago * 0.35
+    
+    // Beste mago bat dagoeneko pasabide horretan badago -> saihestu (bi bide ezberdin ixteko!)
+    for beste in lista_sua
+      if beste.id != magoa.id and beste.pasabide_id == p then
+        puntuak -= 250
+      end
+    end
+    
+    // Pasabide horretan dagoeneko laba asko badago -> saihestu
+    local laba_kop = 0
+    for l in lista_laba
+      if sqrt((l.x - zx) * (l.x - zx) + (l.y - zy) * (l.y - zy)) < 38 then
+        laba_kop += 1
+      end
+    end
+    puntuak -= laba_kop * 45
+    
+    if puntuak > puntuazio_onena then
+      puntuazio_onena = puntuak
+      pasabide_onena = p
+    end
+  end
+  
+  magoa.pasabide_id = pasabide_onena
+  
+  // Pasabidearen hasiera eta amaiera koordenatu zehatzak ezarri (hormatik hormara!)
+  if pasabide_onena == 0 then
+    magoa.hasi_x = 80
+    magoa.hasi_y = 5
+    magoa.amaiera_x = 135
+    magoa.amaiera_y = 5
+  elsif pasabide_onena == 1 then
+    magoa.hasi_x = -87
+    magoa.hasi_y = -28
+    magoa.amaiera_x = -135
+    magoa.amaiera_y = -28
+  elsif pasabide_onena == 2 then
+    magoa.hasi_x = -46
+    magoa.hasi_y = -12
+    magoa.amaiera_x = 39
+    magoa.amaiera_y = -12
+  elsif pasabide_onena == 3 then
+    magoa.hasi_x = 60
+    magoa.hasi_y = 38
+    magoa.amaiera_x = 60
+    magoa.amaiera_y = 77
+  elsif pasabide_onena == 4 then
+    magoa.hasi_x = 60
+    magoa.hasi_y = -28
+    magoa.amaiera_x = 60
+    magoa.amaiera_y = -77
+  elsif pasabide_onena == 5 then
+    magoa.hasi_x = -67
+    magoa.hasi_y = 5
+    magoa.amaiera_x = -67
+    magoa.amaiera_y = 77
+  elsif pasabide_onena == 6 then
+    magoa.hasi_x = -67
+    magoa.hasi_y = -61
+    magoa.amaiera_x = -67
+    magoa.amaiera_y = -78
+  end
+  
+  // Magoa amaieratik gertuago badago hasieratik baino, alderantziz marraztu denborarik ez galtzeko!
+  local d_hasi = sqrt((magoa.x - magoa.hasi_x) * (magoa.x - magoa.hasi_x) + (magoa.y - magoa.hasi_y) * (magoa.y - magoa.hasi_y))
+  local d_amaiera = sqrt((magoa.x - magoa.amaiera_x) * (magoa.x - magoa.amaiera_x) + (magoa.y - magoa.amaiera_y) * (magoa.y - magoa.amaiera_y))
+  if d_amaiera < d_hasi then
+    local tx = magoa.hasi_x
+    local ty = magoa.hasi_y
+    magoa.hasi_x = magoa.amaiera_x
+    magoa.hasi_y = magoa.amaiera_y
+    magoa.amaiera_x = tx
+    magoa.amaiera_y = ty
+  end
+end
+
+mugitu_sua_helburura = function(s, tx, ty, abiadura)
+  local hdx = tx - s.x
+  local hdy = ty - s.y
+  local hdist = sqrt(hdx * hdx + hdy * hdy)
+  if hdist > 2 then
+    local ang = atan2d(hdy, hdx)
+    local vx = cosd(ang) * abiadura
+    local vy = sind(ang) * abiadura
+    if vx < 0 then s.dir_x = -1 else s.dir_x = 1 end
+    
+    local bloq_x = horma_barrukoa_sua(s.x + vx, s.y)
+    local bloq_y = horma_barrukoa_sua(s.x, s.y + vy)
+    if not bloq_x and not bloq_y then
+      s.x += vx
+      s.y += vy
+    elsif bloq_x then
+      if abs(hdy) > 6 then
+        if hdy < 0 then s.saihes_y = -1 else s.saihes_y = 1 end
+      end
+      s.y += s.saihes_y * abiadura
+    elsif bloq_y then
+      if abs(hdx) > 6 then
+        if hdx < 0 then s.saihes_x = -1 else s.saihes_x = 1 end
+      end
+      s.x += s.saihes_x * abiadura
+    end
+    
+    if s.x < -135 then s.x = -135 end
+    if s.x > 135 then s.x = 135 end
+    if s.y < -77 then s.y = -77 end
+    if s.y > 77 then s.y = 77 end
+  end
+end
+
+actualizar_sua = function()
+  // 0. Bicho-ren abiadura erreala neurtu IA-k aurreikusteko
+  bicho_vel_x = bicho_x - bicho_aurreko_x
+  bicho_vel_y = bicho_y - bicho_aurreko_y
+  bicho_aurreko_x = bicho_x
+  bicho_aurreko_y = bicho_y
+
+  // 1. Laba bideak eguneratu
+  for i = lista_laba.length - 1 to 0 by -1
+    local l = lista_laba[i]
+    l.anim += 1
+    l.txinparta_y += 0.35
+    if l.txinparta_y > 10 then
+      l.txinparta_y = 0
+      l.txinparta_x = (random.next() - 0.5) * 14
+    end
+    
+    if l.piztu_timer > 0 then
+      l.piztu_timer -= 1
+    else
+      l.bizitza_timer -= 1
+      local dist_bicho = sqrt((bicho_x - l.x) * (bicho_x - l.x) + (bicho_y - l.y) * (bicho_y - l.y))
+      if dist_bicho < 15 and bicho_invulnerable == 0 then
+        bicho_vida -= 12
+        bicho_invulnerable = 38
+        if bicho_vida <= 0 then
+          bicho_vida = 0
+          juego_terminado = true
+        end
+      end
+      if l.bizitza_timer <= 0 then
+        lista_laba.removeAt(i)
+      end
+    end
+  end
+
+  // 2. Suaren magoen IA taktikoa eguneratu
+  for i = lista_sua.length - 1 to 0 by -1
+    local s = lista_sua[i]
+    local dx = bicho_x - s.x
+    local dy = bicho_y - s.y
+    local dist = sqrt(dx * dx + dy * dy)
+    
+    if s.bide_cooldown > 0 then s.bide_cooldown -= 1 end
+    if s.ihes_cooldown > 0 then s.ihes_cooldown -= 1 end
+    
+    // EGOERA 1: ERABAKI (IA-k pasabide estrategiko onena hautatzen du)
+    if s.egoera == "erabaki" then
+      if dist < 36 and s.ihes_cooldown == 0 then
+        s.egoera = "ihes"
+        s.timer = 55
+        s.ihes_cooldown = 270
+        s.azken_laba_x = -999
+        s.azken_laba_y = -999
+      elsif s.bide_cooldown == 0 then
+        aukeratu_pasabide_taktikoa(s)
+        s.egoera = "posizionatu"
+        s.timer = 150
+      else
+        // Cooldown bitartean, distantzia segurua mantendu
+        local tx = -bicho_x * 0.5
+        local ty = -bicho_y * 0.5
+        mugitu_sua_helburura(s, tx, ty, 0.78)
+        s.anim_timer += 1
+        if s.anim_timer >= 9 then
+if s.frame == 2 then s.frame = 3 else s.frame = 2 end
+s.anim_timer = 0
+end
+end
+// EGOERA 2: POSIZIONATU (Aukeratutako pasabidearen muturrera korrika joan)
+elsif s.egoera == "posizionatu" then
+if dist < 34 and s.ihes_cooldown == 0 then
+s.egoera = "ihes"
+s.timer = 55
+s.ihes_cooldown = 270
+s.azken_laba_x = -999
+s.azken_laba_y = -999
+else
+mugitu_sua_helburura(s, s.hasi_x, s.hasi_y, 1.15)
+s.anim_timer += 1
+if s.anim_timer >= 7 then
+if s.frame == 2 then s.frame = 3 else s.frame = 2 end
+s.anim_timer = 0
+end
+local d_mutur = sqrt((s.x - s.hasi_x) * (s.x - s.hasi_x) + (s.y - s.hasi_y) * (s.y - s.hasi_y))
+s.timer -= 1
+if d_mutur < 10 or s.timer <= 0 then
+// Muturrera iritsi da! Orain hormatik hormara laba bidea marraztu!
+s.egoera = "itxi_bidea"
+s.timer = 110
+s.azken_laba_x = -999
+s.azken_laba_y = -999
+sortu_laba_putzua(s.x, s.y, s.id)
+s.azken_laba_x = s.x
+s.azken_laba_y = s.y
+end
+end
+// EGOERA 3: ITXI_BIDEA (Pasabidea zeharkatzen du laba harresi jarraitua jarriz!)
+elsif s.egoera == "itxi_bidea" then
+mugitu_sua_helburura(s, s.amaiera_x, s.amaiera_y, 1.1)
+// 12 pixelero laba bloke bat utzi (hutsunerik gabeko horma egiteko!)
+local dist_azkena = sqrt((s.x - s.azken_laba_x) * (s.x - s.azken_laba_x) + (s.y - s.azken_laba_y) * (s.y - s.azken_laba_y))
+if dist_azkena >= 12 then
+sortu_laba_putzua(s.x, s.y, s.id)
+s.azken_laba_x = s.x
+s.azken_laba_y = s.y
+end
+s.anim_timer += 1
+if s.anim_timer >= 7 then
+if s.frame == 2 then s.frame = 3 else s.frame = 2 end
+s.anim_timer = 0
+end
+local d_amaiera = sqrt((s.x - s.amaiera_x) * (s.x - s.amaiera_x) + (s.y - s.amaiera_y) * (s.y - s.amaiera_y))
+s.timer -= 1
+if d_amaiera < 10 or s.timer <= 0 then
+// Azken blokea jarri eta atseden hartu (nerfeatua: harrapatu ahal izateko!)
+sortu_laba_putzua(s.x, s.y, s.id)
+s.egoera = "atsedena"
+s.timer = 115
+s.bide_cooldown = 140
+s.pasabide_id = -1
+s.frame = 0
+end
+// EGOERA 4: IHES LABURRA (Hurbiltzean bide bat atzean utziz)
+elsif s.egoera == "ihes" then
+local ang_ihes = atan2d(s.y - bicho_y, s.x - bicho_x)
+local tx = s.x + cosd(ang_ihes) * 40
+local ty = s.y + sind(ang_ihes) * 40
+mugitu_sua_helburura(s, tx, ty, 1.2)
+local dist_azkena = sqrt((s.x - s.azken_laba_x) * (s.x - s.azken_laba_x) + (s.y - s.azken_laba_y) * (s.y - s.azken_laba_y))
+if dist_azkena >= 12 then
+sortu_laba_putzua(s.x, s.y, s.id)
+s.azken_laba_x = s.x
+s.azken_laba_y = s.y
+end
+s.anim_timer += 1
+if s.anim_timer >= 7 then
+if s.frame == 2 then s.frame = 3 else s.frame = 2 end
+s.anim_timer = 0
+end
+s.timer -= 1
+if s.timer <= 0 then
+s.egoera = "atsedena"
+s.timer = 90
+s.frame = 0
+end
+// EGOERA 5: ATSEDENA (Nekatuta: idle animazioa sua0 - sua1)
+elsif s.egoera == "atsedena" then
+s.anim_timer += 1
+if s.anim_timer >= 14 then
+if s.frame == 0 then s.frame = 1 else s.frame = 0 end
+s.anim_timer = 0
+end
+s.timer -= 1
+if s.timer <= 0 then
+s.egoera = "erabaki"
+end
+end
+// Kolpeak jaso eta hiltzean BETI pozio 1 + saria utzi
+if s.golpeado > 0 then
+s.golpeado -= 1
+elsif atacando and temporizador_ataque >= 8 and dist < 28 then
+s.vida -= bicho_indarra
+s.golpeado = 14
+local ang_k = atan2d(s.y - bicho_y, s.x - bicho_x)
+local kx = s.x + cosd(ang_k) * 16
+local ky = s.y + sind(ang_k) * 16
+if not horma_barrukoa_sua(kx, ky) and abs(kx) < 135 and abs(ky) < 76 then
+s.x = kx
+s.y = ky
+end
+if s.vida <= 0 then
+soltar_recompensa(s.x, s.y)
+local pozioa = object tipo = "pocion" x = s.x + 6 y = s.y - 4 end
+lista_objetos.push(pozioa)
+lista_sua.removeAt(i)
+end
+end
+end
+end
+dibujar_sua = function()
+// 1. Laba harresiak marraztu
+for l in lista_laba
+if l.piztu_timer > 0 then
+screen.fillRound(l.x, l.y, 24, 14, "rgba(255, 70, 0, 0.25)")
+screen.setDrawScale(l.eskala_x * 0.7, 0.7)
+screen.drawSprite("laba0", l.x, l.y, 26, 26)
+screen.setDrawScale(1, 1)
+else
+local tam = 26
+if l.bizitza_timer < 35 then tam = 18 end
+local distira = 0.22 + (l.anim % 10) * 0.015
+screen.fillRound(l.x, l.y - 1, tam + 6, (tam + 6) * 0.65, "rgba(255, 80, 0, " + distira + ")")
+screen.setDrawScale(l.eskala_x, 1)
+screen.drawSprite("laba0", l.x, l.y, tam, tam)
+screen.setDrawScale(1, 1)
+screen.fillRect(l.x + l.txinparta_x, l.y + l.txinparta_y, 2, 2, "rgb(255, 230, 70)")
+screen.fillRect(l.x - l.txinparta_x * 0.6, l.y + (l.txinparta_y * 0.7), 2, 2, "rgb(255, 130, 20)")
+end
+end
+// 2. Suaren magoak
+for s in lista_sua
+screen.fillRound(s.x, s.y - 12, 22, 8, "rgba(0, 0, 0, 0.4)")
+if s.golpeado == 0 or (s.golpeado % 4 < 2) then
+screen.setDrawScale(s.dir_x, 1)
+screen.drawSprite("sua" + s.frame, s.x, s.y, 32, 32)
+screen.setDrawScale(1, 1)
+end
+end
+end
+end()
+
+
+
+// file: suicida.ms
+function()
+iniciar_suicida = function()
+  lista_suicida = []
+  lista_leherketak = []
+end
+
+gehitu_suicida = function(px, py)
+  local s = object
+    x = px
+    y = py
+    velocidad = 1.65
+    vida = 4
+    dir = 1
+    frame = 0
+    indice_paso = 0
+    temporizador = 0
+    piztuta = false
+    timer_bonba = 0
+    knock_x = 0
+    knock_y = 0
+  end
+  lista_suicida.push(s)
+end
+
+hormarekin_talka_suicida = function(px, py)
+  if abs(px - 60) < 18 and abs(py - 5) < 32 then return true end
+  if abs(px - (-67)) < 18 and abs(py - (-28)) < 32 then return true end
+  if abs(px) > 140 or abs(py) > 82 then return true end
+  return false
+end
+
+sortu_leherketa = function(lx, ly)
+soinua_leherketa()
+local l = object
+x = lx
+y = ly
+timer = 18
+end
+lista_leherketak.push(l)
+if sqrt((bicho_x - lx)^2 + (bicho_y - ly)^2) < 42 and bicho_invulnerable == 0 then
+bicho_vida -= 35
+bicho_invulnerable = 50
+local ang = atan2d(bicho_y - ly, bicho_x - lx)
+local bx = bicho_x + cosd(ang) * 30
+local by_berria = bicho_y + sind(ang) * 30
+if not hormarekin_talka_suicida(bx, by_berria) then
+bicho_x = bx
+bicho_y = by_berria
+end
+if bicho_vida <= 0 then
+bicho_vida = 0
+juego_terminado = true
+end
+end
+for j = lista_devil.length - 1 to 0 by -1
+local d = lista_devil[j]
+if sqrt((d.x - lx)^2 + (d.y - ly)^2) < 48 then
+d.vida -= 15
+if d.vida <= 0 then
+soltar_botin(d.x, d.y)
+lista_devil.removeAt(j)
+end
+end
+end
+for j = lista_ogro.length - 1 to 0 by -1
+local o = lista_ogro[j]
+if sqrt((o.x - lx)^2 + (o.y - ly)^2) < 52 then
+o.vida -= 15
+if o.vida <= 0 then
+soltar_botin(o.x, o.y)
+lista_ogro.removeAt(j)
+end
+end
+end
+for j = lista_sniper.length - 1 to 0 by -1
+local sn = lista_sniper[j]
+if sqrt((sn.x - lx)^2 + (sn.y - ly)^2) < 48 then
+sn.vida -= 15
+if sn.vida <= 0 then
+soinua_etsaia_hil()
+local t = object x = sn.x y = sn.y end
+lista_tirachinas_lurrean.push(t)
+lista_sniper.removeAt(j)
+end
+end
+end
+for j = lista_hegalari.length - 1 to 0 by -1
+local hg = lista_hegalari[j]
+if sqrt((hg.x - lx)^2 + (hg.y - ly)^2) < 50 then
+hg.vida -= 15
+if hg.vida <= 0 then
+soltar_botin_hegalari(hg.x, hg.y)
+lista_hegalari.removeAt(j)
+end
+end
+end
+for j = lista_minidino.length - 1 to 0 by -1
+local md = lista_minidino[j]
+if sqrt((md.x - lx)^2 + (md.y - ly)^2) < 50 then
+md.vida -= 15
+if md.vida <= 0 then
+soltar_recompensa(md.x, md.y)
+lista_minidino.removeAt(j)
+end
+end
+end
+for j = lista_sua.length - 1 to 0 by -1
+local su_mago = lista_sua[j]
+if sqrt((su_mago.x - lx)^2 + (su_mago.y - ly)^2) < 50 then
+su_mago.vida -= 15
+if su_mago.vida <= 0 then
+soltar_recompensa(su_mago.x, su_mago.y)
+local pozioa = object tipo = "pocion" x = su_mago.x + 6 y = su_mago.y - 4 end
+lista_objetos.push(pozioa)
+lista_sua.removeAt(j)
+end
+end
+end
+for j = lista_devilnobasico.length - 1 to 0 by -1
+local dn = lista_devilnobasico[j]
+if sqrt((dn.x - lx)^2 + (dn.y - ly)^2) < 50 then
+dn.vida -= 15
+if dn.vida <= 0 then
+soltar_botin_devilnobasico(dn.x, dn.y)
+lista_devilnobasico.removeAt(j)
+end
+end
+end
+for j = lista_ogrotocho.length - 1 to 0 by -1
+local ot = lista_ogrotocho[j]
+if sqrt((ot.x - lx)^2 + (ot.y - ly)^2) < 54 then
+ot.vida -= 15
+if ot.vida <= 0 then
+soltar_botin_ogrotocho(ot.x, ot.y)
+lista_ogrotocho.removeAt(j)
+end
+end
+end
+end
+actualizar_suicida = function()
+for i = lista_leherketak.length - 1 to 0 by -1
+local l = lista_leherketak[i]
+l.timer -= 1
+if l.timer <= 0 then
+lista_leherketak.removeAt(i)
+end
+end
+for i = lista_suicida.length - 1 to 0 by -1
+local s = lista_suicida[i]
+local dx = bicho_x - s.x
+local dy = bicho_y - s.y
+local distancia = sqrt(dx * dx + dy * dy)
+local angulo = atan2d(dy, dx)
+if not hormarekin_talka_suicida(s.x + s.knock_x, s.y) then
+s.x += s.knock_x
+else
+s.knock_x = 0
+end
+if not hormarekin_talka_suicida(s.x, s.y + s.knock_y) then
+s.y += s.knock_y
+else
+s.knock_y = 0
+end
+s.knock_x *= 0.85
+s.knock_y *= 0.85
+if not s.piztuta then
+if dx < 0 then s.dir = -1 else s.dir = 1 end
+if distancia > 26 then
+local vx = cosd(angulo) * s.velocidad
+local vy = sind(angulo) * s.velocidad
+local mugitu_x = false
+local mugitu_y = false
+if not hormarekin_talka_suicida(s.x + vx, s.y) then
+s.x += vx
+mugitu_x = true
+end
+if not hormarekin_talka_suicida(s.x, s.y + vy) then
+s.y += vy
+mugitu_y = true
+end
+if not mugitu_x and abs(vy) < 0.5 then
+local dir_y = 1
+if dy < 0 then dir_y = -1 end
+if not hormarekin_talka_suicida(s.x, s.y + dir_y * s.velocidad) then
+s.y += dir_y * s.velocidad
+end
+end
+if not mugitu_y and abs(vx) < 0.5 then
+local dir_x = 1
+if dx < 0 then dir_x = -1 end
+if not hormarekin_talka_suicida(s.x + dir_x * s.velocidad, s.y) then
+s.x += dir_x * s.velocidad
+end
+end
+s.temporizador += 1
+if s.temporizador >= 6 then
+s.indice_paso = (s.indice_paso + 1) % 4
+if s.indice_paso == 0 then s.frame = 0 end
+if s.indice_paso == 1 then s.frame = 1 end
+if s.indice_paso == 2 then s.frame = 0 end
+if s.indice_paso == 3 then s.frame = 2 end
+s.temporizador = 0
+end
+else
+s.piztuta = true
+s.timer_bonba = 72
+s.frame = 3
+end
+else
+s.timer_bonba -= 1
+if (s.timer_bonba % 8) < 4 then
+s.frame = 3
+else
+s.frame = 4
+end
+if s.timer_bonba <= 0 then
+sortu_leherketa(s.x, s.y)
+lista_suicida.removeAt(i)
+continue
+end
+end
+if atacando and temporizador_ataque >= 8 and distancia < 28 then
+s.piztuta = true
+soinua_kolpea()
+if s.timer_bonba == 0 or s.timer_bonba > 45 then
+s.timer_bonba = 45
+end
+local ang_bultza = atan2d(s.y - bicho_y, s.x - bicho_x)
+s.knock_x = cosd(ang_bultza) * 8.5
+s.knock_y = sind(ang_bultza) * 8.5
+end
+end
+end
+dibujar_suicida = function()
+for s in lista_suicida
+screen.setDrawScale(s.dir, 1)
+screen.drawSprite("suicida" + s.frame, s.x, s.y, 34, 34)
+screen.setDrawScale(1, 1)
+end
+for l in lista_leherketak
+local tam = 68 - (18 - l.timer)
+screen.drawSprite("suicida5", l.x, l.y, tam, tam)
+end
+end
+end()
+
+
+
+// file: vida.ms
+function()
+iniciar_vida = function()
+  bicho_vida_max = 100
+  bicho_vida = 100
+  bicho_invulnerable = 0
+  bicho_aurreko_vida = 100
+  juego_terminado = false
+end
+
+actualizar_vida = function()
+  if bicho_invulnerable > 0 then
+    bicho_invulnerable -= 1
+  end
+  
+  // Bicho-k mina hartzen duenean edo hiltzen denean soinua automatikoki jo!
+  if bicho_vida < bicho_aurreko_vida then
+    if bicho_vida <= 0 then
+      soinua_bicho_hil()
+    else
+      soinua_mina()
+    end
+  end
+  bicho_aurreko_vida = bicho_vida
+  
+  if juego_terminado then
+    if keyboard.press.R then
+      if respawn_aktibatuta then
+        kargatu_respawnpoint()
+      else
+        init()
+      end
+    end
+    if keyboard.press.N then
+      init()
+    end
+  end
+end
+
+dibujar_vida = function()
+  local ancho_max = 80
+  local ancho_actual = (bicho_vida / bicho_vida_max) * ancho_max
+  local x_barra = -110
+  local y_barra = 88
+  
+  screen.fillRect(x_barra, y_barra, ancho_max, 10, "rgb(80, 20, 20)")
+  if ancho_actual > 0 then
+    local desplazamiento = (ancho_max - ancho_actual) / 2
+    screen.fillRect(x_barra - desplazamiento, y_barra, ancho_actual, 10, "rgb(40, 220, 80)")
+  end
+  screen.drawRect(x_barra, y_barra, ancho_max, 10, "rgb(255, 255, 255)")
+  screen.drawText(bicho_vida + " / " + bicho_vida_max, x_barra, y_barra, 7, "rgb(255, 255, 255)")
+  
+  if juego_terminado then
+    screen.fillRect(0, 0, 320, 208, "rgba(0, 0, 0, 0.8)")
+    screen.drawText(txt("game_over"), 0, 30, 24, "rgb(255, 60, 60)")
+    
+    if respawn_aktibatuta then
+      screen.drawText(txt("reintentar_respawn"), 0, -5, 8, "rgb(120, 255, 150)")
+      screen.drawText(txt("reintentar_cero"), 0, -25, 8, "rgb(200, 200, 200)")
+    else
+      screen.drawText(txt("reintentar_normal"), 0, -10, 10, "rgb(255, 255, 255)")
+    end
+  end
+end
+
+end()
+
+
+</script></html>
